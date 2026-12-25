@@ -1,0 +1,2 @@
+# Cold boot past the content warning to the title menu (up by frame 600).
+900 -
