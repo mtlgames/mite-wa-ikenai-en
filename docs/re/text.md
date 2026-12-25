@@ -18,12 +18,29 @@ story introduction. kanlist and evt_event_test_list are not loaded by the game (
 A choice takes 2 or 3 labels (routine 0x2027d7c, r1-r3; verified with `tools/debug/view.py`). The text a box draws is
 set by 0x200503c(context, string).
 
-**EDT script** (`EDT\0` entry, little-endian header: size, ?, code start, string area start, section count): choice
-labels are NUL-terminated Shift-JIS in the string area at the end of the file, 4-byte aligned, outside the text
-blocks. 35 EDT entries carry strings (e.g. 入る / 入らない). How the bytecode addresses them is **not yet known**:
-phase 4.
+**EDT script** (`tools/edt.py`; verified on all scripts: `tests/test_extract.py`). `EDT\0`, then little-endian u32:
+size, code start, operand start, string area start, section count, one offset per section (from the code start). A
+section is u32 kind, byte length, count, then count (opcode, operand) u32 pairs; operand is a word index into the
+operand area. The opcode indexes the handler table at 0x204623c (8 bytes: flag, handler). **Opcode 31** (handler
+0x2025660) is a two-way choice and **33** (0x20256f0) a three-way one: their operand words are word offsets into the
+string area. Labels are NUL-terminated Shift-JIS, each padded to 4 bytes. 34 entries of evt_eventlist carry 84
+labels; every label is referenced by exactly one of those opcodes, so they can be laid out again freely (set the
+operand words and the header size). The game loading a grown script is not yet proven (phase 5 marker build).
 
 Each EDT entry is followed by its text block (**guess**, from the ordering).
+
+## Text outside the archives (verified: `tests/test_extract.py`)
+
+ARM9, NUL-terminated, each referenced by one literal: 0x2045dc0 and 0x2046044 時間切れです…, 0x2045e14 次は…,
+0x2045f3c 呪ってやる, 0x2046168 ・・・・・・・・. Room in place: the string plus its padding to the next word
+(`insert.arm9_room`). Not extracted, for the phase 5 engine work: the digit table 〇一二…九 at 0x204575c and ？ at
+0x20458ac (number insertion, code 0E). The NDS banner title is Japanese too (phase 7).
+
+## Script format (`tools/extract.py` writes, `tools/insert.py` puts back)
+
+`script/{story,choices,menu,system}.json`: one entry per distinct string of a box group, `slots` lists every place
+it goes. Control codes are tokens (`textfmt.NAMES`): `[n]` new line, `[p]` page break (05 + 04), `[y]` yield, other
+bytes `[xNN]`. The end marker (`textfmt.TAIL`) is not in the script; the insert keeps the ROM's.
 
 ## Encoding (verified: decoded strings match the screen)
 

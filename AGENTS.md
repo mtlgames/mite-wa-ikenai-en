@@ -5,6 +5,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 ## Commands (run from repo root)
 - Build:    `python -X utf8 tools/build.py`        -> build/mitehaikenai_en.nds (checks the dump against `rom.sha1` first)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
+- Extract:  `python -X utf8 tools/extract.py`  (writes only missing `script/*.json`; format: `docs/re/text.md`)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/mitehaikenai_en.nds --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/mitehaikenai_en.nds --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --frames 900 --sheet` (scenes: `tools/debug/scenes.tsv`, or `ev<N>`, `photo<N>`; `docs/debug.md`; never ask the user to play to a scene)
 - Strings:  `python -X utf8 tools/debug/view.py <rom> mainlist:45:54` (any string id in the game's own box)
