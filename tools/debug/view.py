@@ -62,7 +62,7 @@ def main():
         out = Path(args.out) / ident.replace(':', '_')
         cmd = [sys.executable, '-X', 'utf8', emu, args.rom, '--out', str(out), '--script', 'tools/debug/warp.lua',
                '--var', f"SCENE='{scene}'", '--var', var, '--debugger', '--frames', str(args.frames), '--smoke']
-        code = subprocess.run(cmd, capture_output=True).returncode
+        code = subprocess.run(cmd, capture_output=True, stdin=subprocess.DEVNULL).returncode
         drawn = (out / 'log.txt').exists() and any(
             line.startswith(proof + ' ') for line in (out / 'log.txt').read_text().splitlines())
         print(f'{ident}: {"ok" if code == 0 and drawn else "FAIL"} {out / "final.png"}', flush=True)

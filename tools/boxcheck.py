@@ -74,8 +74,9 @@ def pixels(text, font, x, y):
 
 
 def run(command):
+    # stdin=DEVNULL: a harness may start this without a valid stdin handle, which breaks Popen here and in emu.py
     done = subprocess.run([sys.executable, '-X', 'utf8', *map(str, command)], cwd=ROOT, capture_output=True, text=True,
-                          encoding='utf-8', errors='replace')
+                          encoding='utf-8', errors='replace', stdin=subprocess.DEVNULL)
     return done.returncode, (done.stdout + done.stderr).strip()
 
 

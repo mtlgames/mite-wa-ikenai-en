@@ -46,7 +46,8 @@ def main():
         work = out / 'runs' / label
         cmd = [sys.executable, '-X', 'utf8', str(Path(SKILL) / 'scripts/emu.py'), args.rom, '--out', str(work),
                '--script', 'tools/debug/warp.lua', '--var', f"SCENE='{scene}'", '--frames', str(budget), '--smoke']
-        done = subprocess.run(cmd, capture_output=True, text=True, encoding='utf-8', errors='replace', cwd=ROOT)
+        done = subprocess.run(cmd, capture_output=True, text=True, encoding='utf-8', errors='replace', cwd=ROOT,
+                              stdin=subprocess.DEVNULL)  # a harness may give no valid stdin handle
         log = work / 'log.txt'
         reached = log.exists() and re.search(r'^REACHED ', log.read_text(errors='replace'), re.M)
         if (work / 'final.png').exists():
@@ -61,7 +62,8 @@ def main():
         print(f'FAIL {label}: {" ".join(why)}')
     shots = [str(out / f'{label}.png') for label, _, _ in results if (out / f'{label}.png').exists()]
     subprocess.run([sys.executable, '-X', 'utf8', str(Path(SKILL) / 'scripts/sheet.py'), *shots, '--div', '1',
-                    '--cols', str(args.cols), '--max', '12', '--out', str(out / 'sheet.png')], cwd=ROOT)
+                    '--cols', str(args.cols), '--max', '12', '--out', str(out / 'sheet.png')], cwd=ROOT,
+                   stdin=subprocess.DEVNULL)
     print(f'{len(results) - len(bad)} of {len(results)} scenes ok')
     sys.exit(1 if bad else 0)
 

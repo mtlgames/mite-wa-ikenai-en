@@ -22,7 +22,8 @@ VIEW_IDS = ['evt_eventlist:1965:2', 'edt:1354:0', 'edt:570:0', 'mainlist:44:54',
 
 def start(*args):
     print('>', ' '.join(args[:3]), flush=True)
-    return subprocess.Popen([sys.executable, '-X', 'utf8', *args], cwd=ROOT)
+    # stdin=DEVNULL: a harness may start this without a valid stdin handle, which breaks Popen here and in emu.py
+    return subprocess.Popen([sys.executable, '-X', 'utf8', *args], cwd=ROOT, stdin=subprocess.DEVNULL)
 
 
 def finish(process):

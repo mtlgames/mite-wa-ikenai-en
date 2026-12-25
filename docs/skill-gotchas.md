@@ -11,5 +11,6 @@ One line each: the skill reference file it belongs in, then the fact.
 - platform-nds.md: a font and the per-character draw records can share one fixed heap: English pages (3 times the characters) ran it out and the screen went all white, long after the scene had opened. Subset the NFTR to the glyphs in use.
 - pipeline.md §Marker: fill marker lines to the last pixel and compare the frame with the string rendered from the font tables: that proves each box limit without anyone looking at sheets (`tools/boxcheck.py`).
 - pipeline.md §Marker: a voiced text can wait for its narration and the narration for the text (`[y]`): keep the count of such codes, as a test.
+- pipeline.md §Checks: a harness may run a check without a valid stdin handle; on Windows every `subprocess` call that redirects output then dies with `WinError 6`. Pass `stdin=subprocess.DEVNULL` in each repo tool that starts a process (the children, `emu.py` too, inherit it).
 - setup.md: a bare `python -` hangs in Git Bash with an interactive prompt: use `python -c` or a script file.
 - setup.md: context-mode trims Bash output above ~4 KB to a stub; read references with Read + limit, or cut output with `head -c 3900`.

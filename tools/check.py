@@ -10,7 +10,8 @@ PY = [sys.executable, "-X", "utf8"]
 
 
 def run(args):
-    done = subprocess.run([*PY, *args], cwd=ROOT, capture_output=True, text=True, encoding="utf-8", errors="replace")
+    done = subprocess.run([*PY, *args], cwd=ROOT, capture_output=True, text=True, encoding="utf-8", errors="replace",
+                          stdin=subprocess.DEVNULL)  # a harness may give no valid stdin handle
     return args, done.returncode, (done.stdout + done.stderr).strip()
 
 
