@@ -12,4 +12,6 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| <text.md> | <encoding, control codes, pointer tables> | <verified / partly guessed> |
+| files.md | ROM layout, packfile archives, free space | verified (free-space plan is a guess) |
+| text.md | text blocks, EDT choices, encoding, control codes, drawing, fonts | verified; EDT addressing open |
+| graphics.md | every tile-drawn Japanese element | from the static render of all archives |

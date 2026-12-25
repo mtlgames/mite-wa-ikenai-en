@@ -1,0 +1,68 @@
+# Text encoding, containers, control codes, fonts
+
+## Containers (verified: `tools/recon_check.py` tokenises every block)
+
+**Text block** (one packfile entry): big-endian u32 offset table, whose length is the first offset, then the strings.
+Offsets are absolute within the block, ascending; each string runs to the next offset.
+
+| Archive | Blocks | Strings |
+|---|---|---|
+| evt_eventlist | 1013 | 2124 |
+| mainlist (entries 44-51) | 8 | 474 |
+| kanlist (entries 7-9) | 3 | 129 |
+| evt_event_test_list (developer test) | 5 | 29 |
+
+mainlist 44: photo titles. 45, 47: photo stories. 46: whisper lines. 48: map directions. 49-51: endings, how to play,
+story introduction.
+
+**EDT script** (`EDT\0` entry, little-endian header: size, ?, code start, string area start, section count): choice
+labels are NUL-terminated Shift-JIS in the string area at the end of the file, 4-byte aligned, outside the text
+blocks. 35 EDT entries carry strings (e.g. 入る / 入らない). How the bytecode addresses them is **not yet known**:
+phase 4.
+
+Each EDT entry is followed by its text block (**guess**, from the ordering).
+
+## Encoding (verified: decoded strings match the screen)
+
+Shift-JIS (cp932), 1,451 distinct two-byte characters in the text blocks. Single bytes 0x20-0x7E draw from the font's
+ASCII glyphs (the draw routine has a 0x20 branch; glyphs exist). A few stray single bytes are authoring slips (`[`,
+a `0F 09` with no argument in kanlist): keep them byte for byte.
+
+## Control codes (verified: ARM9 handler table 0x2045774, interpreter loop 0x2005258-0x2005424)
+
+`0F xx [arg]`. A second-byte index into the table; each handler advances the pointer itself.
+
+| Code | Arg | Meaning |
+|---|---|---|
+| 00 | - | end of string |
+| 01 | 1 | move pen by XX pixels |
+| 02 | - | small space (6 px horizontal, 5 px vertical) |
+| 03 | - | 10 px space |
+| 04 | - | new line |
+| 05, 11 | - | wait for input, then clear; also skips the code pair that follows |
+| 06 | - | wait for input |
+| 07 | 1 | wait variant |
+| 08 | - | wait the default time |
+| 09 | 1 | wait XX frames |
+| 0A | - | clear the text area (also skips a following code pair) |
+| 0B | 1 | colour XX |
+| 0C | - | speed 1 |
+| 0D | 1 | speed XX |
+| 0E | - | insert a number (RAM value) |
+| 0F | - | flag / yield |
+| 10 | - | no effect |
+
+12-1E point to a handler that stops without advancing. Single-argument codes are in `tools/textfmt.py` `ONE_ARG`.
+
+## Drawing (verified by read hook, frame 1036 of the story introduction)
+
+Interpreter `0x20052ec` reads the string; `0x200542c` draws one character (font context at r0+4, pen x at +0x1c,
+y at +0x20, flags +0x10: bit 0 = vertical). The story screens are **vertical** Japanese; the engine also has a
+horizontal mode. Vertical to horizontal is a phase 5 decision (switch the flag or the layout).
+
+## Fonts (verified header parse)
+
+`font/font_yoko.NFTR` (horizontal) and `font_tate.NFTR` (rotated): 16x16 cells, 1 bpp. `sjisCode.NFTR`: 11 px.
+All have ASCII 0x20-0x7E. ASCII CWDH advance is 8 px for every glyph (monospace half-width), with left bearing and
+width per glyph: rewriting CWDH should give proportional spacing (**guess** until a phase 5 marker shot proves the
+draw uses it).
