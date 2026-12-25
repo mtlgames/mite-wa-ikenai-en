@@ -14,6 +14,12 @@ Big-endian table of `(u32 offset, u32 stored size, u32 type)` at offset 0; the t
 (entries = first_offset / 12). Type 2 = LZ10, type 0 = raw. Zero padding between entries. Unread bytes after the last
 entry: 6 to 151, 23,822 in `testlist.dat` (unused test data; keep as is).
 
+**Repacking (verified: `tests/test_identity.py` repacks every entry and gets the dump back).** The packer's LZ10 is
+greedy longest match, ties to the farthest one, distance >= 2 (`packfile.compress`; `ndspy.lz10.compress` differs).
+Each entry has a slot of stored size x 6/5 plus 0 to 3 bytes, even, zero-filled; `write_packfile` keeps the original
+slot while the data fits and only then moves later entries. **guess**: the game reads offsets and sizes from the
+table, so a moved or grown entry loads (prove with the phase 5 marker build).
+
 | Archive | Entries | Content |
 |---|---|---|
 | mainlist | 890 | menu graphics, photos and their sprites; text blocks 44-51 |
