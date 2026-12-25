@@ -1,0 +1,62 @@
+# scene	proof (warp.lua sets 0x2007d00 when the scene's condition holds)	frames
+# Menus and system screens
+title	0x2007d00=1	260
+mainmenu	0x2007d00=1	600
+mainmenu_done	0x2007d00=1	600
+option	0x2007d00=1	600
+credits	0x2007d00=1	1500
+saveinit	0x2007d00=1	600
+tutorial	0x2007d00=1	900
+story_intro	0x2007d00=1	900
+# Ghost photo mode
+photo_tutorial	0x2007d00=1	900
+photo_title	0x2007d00=1	600
+photo_story	0x2007d00=1	800
+photo_daub	0x2007d00=1	1100
+photo_giveup	0x2007d00=1	1250
+photo_next	0x2007d00=1	1700
+photo_timeup	0x2007d00=1	9500
+photo_solved	0x2007d00=1	900
+photo_askanswer	0x2007d00=1	900
+photo_answer	0x2007d00=1	900
+photo_end	0x2007d00=1	900
+photo_congrats	0x2007d00=1	900
+photo_whisper	0x2007d00=1	600
+photo50	0x2007d00=1	600
+photo98	0x2007d00=1	600
+place0	0x2007d00=1	600
+place1	0x2007d00=1	600
+place2	0x2007d00=1	600
+place3	0x2007d00=1	600
+place4	0x2007d00=1	600
+place5	0x2007d00=1	600
+place6	0x2007d00=1	600
+place7	0x2007d00=1	600
+place8	0x2007d00=1	600
+place9	0x2007d00=1	600
+# Story events (haunted house): the intro, one per room, and every choice
+ev6	0x2007d00=1	600
+ev8	0x2007d00=1	600
+ev208	0x2007d00=1	600
+ev308	0x2007d00=1	600
+ev410	0x2007d00=1	600
+ev612	0x2007d00=1	600
+ev784	0x2007d00=1	600
+ev808	0x2007d00=1	600
+ev1016	0x2007d00=1	600
+ev1132	0x2007d00=1	600
+ev1156	0x2007d00=1	600
+ev1218	0x2007d00=1	600
+ev1420	0x2007d00=1	600
+ev1622	0x2007d00=1	600
+# Story screens: floor plan, quit confirm, the two choices reached by tapping alone
+floorplan	0x2007d00=1	900
+quit_confirm	0x2007d00=1	900
+choice58	0x2007d00=1	900
+choice70	0x2007d00=1	900
+# Save error windows and the save erase
+error_load	0x2007d00=1	600
+error_save	0x2007d00=1	600
+error_broken	0x2007d00=1	600
+saveinit_again	0x2007d00=1	400
+saveinit_run	0x2007d00=1	600

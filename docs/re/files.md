@@ -19,7 +19,7 @@ entry: 6 to 151, 23,822 in `testlist.dat` (unused test data; keep as is).
 | mainlist | 890 | menu graphics, photos and their sprites; text blocks 44-51 |
 | evt_eventlist | 2026 | event scripts (EDT) and their text blocks, the haunted-house story |
 | evt_imglist | 582 | story backgrounds, silhouettes, item icons, floor plan |
-| kanlist | 11 | photo-story text blocks 7-9 and their graphics |
+| kanlist | 11 | photo-story text blocks 7-9 and their graphics; **not loaded** (ARM9 has no `kanlist` string: unused) |
 | evt_event_test_list | 10 | developer test events (not expected in game) |
 | testlist, samplesList, ksTest, w_DataList | 54, 17, 1, 1 | unused test and SDK sample data (guess) |
 

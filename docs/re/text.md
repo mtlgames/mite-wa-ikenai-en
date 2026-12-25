@@ -13,7 +13,10 @@ Offsets are absolute within the block, ascending; each string runs to the next o
 | evt_event_test_list (developer test) | 5 | 29 |
 
 mainlist 44: photo titles. 45, 47: photo stories. 46: whisper lines. 48: map directions. 49-51: endings, how to play,
-story introduction.
+story introduction. kanlist and evt_event_test_list are not loaded by the game (no kanlist path in ARM9; verified).
+
+A choice takes 2 or 3 labels (routine 0x2027d7c, r1-r3; verified with `tools/debug/view.py`). The text a box draws is
+set by 0x200503c(context, string).
 
 **EDT script** (`EDT\0` entry, little-endian header: size, ?, code start, string area start, section count): choice
 labels are NUL-terminated Shift-JIS in the string area at the end of the file, 4-byte aligned, outside the text
