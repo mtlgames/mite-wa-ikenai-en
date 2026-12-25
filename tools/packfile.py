@@ -4,6 +4,7 @@ Big-endian table of (offset, stored size, type) triples at 0; the table's length
 LZ10, type 0 is raw. Entries are stored in order, each in a slot of about 1.2 x its stored size, zero padded.
 """
 import struct
+from collections.abc import Sequence
 from concurrent.futures import ProcessPoolExecutor
 
 from ndspy import lz10
@@ -48,16 +49,30 @@ def table(data):
     return [struct.unpack_from('>III', data, i * 12) for i in range(count)]
 
 
+class Archive(Sequence):
+    """An archive's entries, each unpacked on first use: most callers need a few of mainlist's 800."""
+
+    def __init__(self, data):
+        self.data, self.table, self.unpacked = data, table(data), {}
+
+    def __len__(self):
+        return len(self.table)
+
+    def __getitem__(self, i):
+        i = range(len(self.table))[i]
+        if i not in self.unpacked:
+            off, size, typ = self.table[i]
+            raw = bytes(self.data[off:off + size])
+            if typ == 2:
+                raw = bytes(lz10.decompress(raw))
+            elif typ != 0:
+                raise ValueError(f'unknown entry type {typ}')
+            self.unpacked[i] = raw
+        return self.unpacked[i]
+
+
 def read_packfile(data):
-    out = []
-    for off, size, typ in table(data):
-        raw = bytes(data[off:off + size])
-        if typ == 2:
-            raw = bytes(lz10.decompress(raw))
-        elif typ != 0:
-            raise ValueError(f'unknown entry type {typ}')
-        out.append(raw)
-    return out
+    return list(Archive(data))
 
 
 def write_packfile(orig, changes=None, recompress=False):

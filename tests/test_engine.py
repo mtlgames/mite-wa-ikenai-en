@@ -71,6 +71,20 @@ def test_wrap_breaks_at_spaces_and_counts_codes():
     assert layout.width('[x=10]a[col=02]b', 'serif') == 16 + layout.width('ab', 'serif')
 
 
+def test_a_clearing_code_is_followed_by_the_two_bytes_it_skips():
+    for text in ('a[clr]b', 'a[clr][n]b'):
+        assert layout.render(text, 'story') == 'a[clr][n]b'
+    assert layout.render('a[clr][p]b', 'story') == 'a[clr][n][p]b'
+    assert layout.render('a[wc][x00]', 'story') == 'a[wc][x00]'
+    assert layout.render('a[wc2]', 'story') == 'a[wc2]'
+
+
+def test_centre_mark():
+    left = (206 - layout.width('Thud', 'sans')) // 2
+    assert layout.render('[n][c][col=04]Thud', 'story') == f'[n][x={left:02x}][col=04]Thud'
+    assert any('unknown' in p or 'token' in p for p in layout.problems('Thud [c]thud', 'story'))
+
+
 @pytest.mark.parametrize('box, text, word', [
     ('choice', 'W' * 40, 'px of'),
     ('story', 'word ' * 60, 'lines'),
@@ -114,5 +128,5 @@ def test_the_english_build_changes_no_other_file():
     import ndspy.rom
     old, new = extract.load_rom(), ndspy.rom.NintendoDSRom(build.english())
     changed = {old.filenames.filenameOf(i) for i, (a, b) in enumerate(zip(old.files, new.files)) if a != b}
-    assert changed == {'packfile/evt_eventlist.dat', 'packfile/mainlist.dat', 'font/font_tate.NFTR',
+    assert changed == {'packfile/evt_eventlist.dat', 'packfile/evt_imglist.dat', 'packfile/mainlist.dat', 'font/font_tate.NFTR',
                        'font/font_yoko.NFTR', 'font/sjisCode.NFTR'}

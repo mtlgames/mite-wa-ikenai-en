@@ -12,6 +12,7 @@ import ndspy.rom
 
 import engine
 import fonts
+import gfxsheet
 import insert
 import layout
 import ndsrom
@@ -55,6 +56,10 @@ def english(entries=None):
     entries = insert.script() if entries is None else entries
     rom = ndspy.rom.NintendoDSRom(ORIGINAL.read_bytes())
     changes, _ = insert.insert(rom, 'en', entries)
+    for archive, pictures in gfxsheet.redrawn().items():
+        if clash := set(pictures) & set(changes.setdefault(archive, {})):
+            raise ValueError(f'{archive} {sorted(clash)}: both text and graphics')
+        changes[archive].update(pictures)
     system = {int(slot[3:], 16): e['en'] for e in entries if e['box'] == 'system' for slot in e['slots']}
     curse = re.fullmatch(r'(.*)\[col=02\](.*)\[col=0f\](.*)', system[CURSE])
     if not curse:

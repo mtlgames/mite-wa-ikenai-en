@@ -14,3 +14,9 @@ One line each: the skill reference file it belongs in, then the fact.
 - pipeline.md §Checks: a harness may run a check without a valid stdin handle; on Windows every `subprocess` call that redirects output then dies with `WinError 6`. Pass `stdin=subprocess.DEVNULL` in each repo tool that starts a process (the children, `emu.py` too, inherit it).
 - setup.md: a bare `python -` hangs in Git Bash with an interactive prompt: use `python -c` or a script file.
 - setup.md: context-mode trims Bash output above ~4 KB to a stub; read references with Read + limit, or cut output with `head -c 3900`.
+- graphics.md §Survey: a dump index that pairs tiles with the *next* palette or screen can be off by one: here the screen and (in evt_imglist) the palette come *before* the tiles. Check a pairing by the screen's highest tile number = tile count - 1.
+- graphics.md §Edit and re-import: a screen map may fill the area around a text with that sheet's "blank" tiles; English ink in one of them repeats all over the screen. Point every cell outside the text at a tile that is blank in the new sheet, and test for inked tiles used twice.
+- graphics.md §Survey: the survey missed two sheets (command icons, a map's exit button): tour the menus in the original ROM and tick each drawn word against the table.
+- pipeline.md §Marker: an engine may skip a fixed number of bytes after a clear or wait code (here two after `[clr]`, `[wc]`, `[wc2]`): English that starts right after it loses its first letters. Look at what always follows the code in the Japanese.
+- pipeline.md §Identity: an archive reader that unpacks every entry made each build 11 s longer; unpack on first use.
+- translation.md §Batches: colour and speed codes inside a phrase break the glossary match; drop them before matching.

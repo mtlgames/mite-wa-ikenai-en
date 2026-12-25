@@ -65,3 +65,9 @@ screen has 8 lines from (8,10) before the red gradient. The opcodes that would m
 
 The photo list runs in two places: the title menu's `これは?` item (bonus photos 100-107) and a story event (photos
 0-99). It shows the text between 「 and 」 of the photo's title, or `・・・・・・・・` while the photo is unsolved.
+
+## Codes that skip what follows
+
+After `[clr]`, `[wc]` and `[wc2]` the text engine skips the next two bytes unless the next byte is 0 (handlers 0x20058bc and
+0x200579c): the Japanese always has a line break there. `layout.render` puts one `[n]` after each of them, so scripts leave
+it out.

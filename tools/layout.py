@@ -13,7 +13,9 @@ import textfmt
 ENGLISH = str.maketrans({'\u201c': '「', '\u201d': '」', '\u2014': '―'})
 SPLIT = re.compile(r'(\[[^\]]*\])')
 PAGE = {'[p]', '[wc]', '[wc2]', '[clr]'}  # each starts the box again at its first line
-TITLE_WIDTH = 172  # px of a photo title's text in the photo list
+SKIPS = {'[wc]', '[wc2]', '[clr]'}  # the engine drops the two bytes after these: render() always puts an [n] there
+CENTRE = '[c]'  # at the start of a line: centre it (sound effects, room names); not a game code
+TITLE_WIDTH = 172 # px of a photo title's text in the photo list
 
 
 @dataclass(frozen=True)
@@ -75,7 +77,8 @@ def wrap_line(line, box):
 
 
 def pages(text):
-    """[(the code that starts the page or '', its lines)]."""
+    """[(the code that starts the page or '', its lines)]. The [n] right after a clearing code is not a line: the
+    engine skips the two bytes there (docs/re/engine.md)."""
     out, code, page = [], '', ''
     for part in SPLIT.split(text):
         if part in PAGE:
@@ -84,18 +87,21 @@ def pages(text):
         else:
             page += part
     out.append((code, page))
-    return [(c, p.split('[n]')) for c, p in out]
+    return [(c, (p.removeprefix('[n]') if c in SKIPS else p).split('[n]')) for c, p in out]
 
 
 def render(text, box_name):
     """The text with its line breaks and centring, ready to encode."""
     box = BOXES[box_name]
     out = ''
-    for code, lines in pages(text):
+    split = pages(text)
+    for n, (code, lines) in enumerate(split):
+        last = n == len(split) - 1 and lines in ([''], ['[x00]'])
         lines = [w for line in lines for w in (wrap_line(line, box) if box.lines > 1 else [line])]
         if box.centre:
             lines = [centred(line, box) for line in lines]
-        out += code + '[n]'.join(lines)
+        lines = [centred(line.removeprefix(CENTRE), box) if line.startswith(CENTRE) else line for line in lines]
+        out += code + ('[n]' if code in SKIPS and not last else '') + '[n]'.join(lines)
     return out
 
 
@@ -124,7 +130,7 @@ def problems(text, box_name):
                 out.append('the title needs one pair of \u201c\u201d with no codes inside (the photo list reads it)')
             elif width(quoted[0], box.font) > TITLE_WIDTH:
                 out.append(f'title {width(quoted[0], box.font)} px, the photo list has {TITLE_WIDTH}')
-        encode(text)
+        encode(render(text, box_name))
     except ValueError as e:
         out.append(str(e))
     return out

@@ -17,7 +17,7 @@ import ndspy.rom
 import edt
 import textfmt
 from check_rom import check as check_rom
-from packfile import read_packfile
+from packfile import Archive
 
 ROOT = Path(__file__).resolve().parents[1]
 ORIGINAL = ROOT / 'rom/Mite wa Ikenai.nds'
@@ -41,7 +41,7 @@ def load_rom():
 
 
 def archive(rom, name):
-    return read_packfile(rom.getFileByName(f'packfile/{name}.dat'))
+    return Archive(rom.getFileByName(f'packfile/{name}.dat'))
 
 
 def arm9_string(code, address):

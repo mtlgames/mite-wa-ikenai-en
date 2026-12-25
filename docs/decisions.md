@@ -23,3 +23,7 @@ asked: the owner may overrule them.
 | D12 | 2026-12-26 | Fonts | the game's 8 px monospace ASCII, new proportional glyphs | Times 14 for the top screen (keeps the brush-script gravity), Helvetica 10 for the message box; licences in `fonts.md` |
 | D13 | 2026-12-26 | Typing speed | as in the original, 3 times | 3 times per character, so a page takes about as long as in Japanese and stays with the voice |
 | D14 | 2026-12-26 | Ending's last line | keep in place, retype | Kept as in the original: `Congratulations` is wiped and typed again as the curse, so it must stay the sixth line |
+| D15 | 2026-12-26 | How the family addresses the nameless narrator | "Bro", "Big Brother", "Onii-chan" | Yukari: "Onii-chan" (as D1 keeps honorifics; one form from teasing to dying). Mom: "honey"/"sweetie", often dropped. Dad: "son" |
+| D16 | 2026-12-26 | Submitters and masked places | unmask, keep the letters | Masked as in the original: "A.T., O Prefecture", "T*kyo Tower" |
+| D17 | 2026-12-26 | Drawn text | keep the brush style, plain font | Brush lettering (Kaushan Script) in the original's ink, glow and place; small labels in a pixel font. The title logo stays Japanese (survey, phase 1) |
+| D18 | 2026-12-26 | Review agent | the skill's default, the harness's | `antigravity:gemini-4-neon-high`, set by the harness prompt |

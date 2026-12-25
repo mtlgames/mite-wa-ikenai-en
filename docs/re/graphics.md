@@ -7,11 +7,18 @@ linear (bitmap) flag. Status column is filled in phase 6/7.
 
 ## Must be redrawn in English
 
+All rows are redrawn: `tools/gfx.py` draws each sheet from the ROM's own picture to `gfx/<archive>_<entry>.png` (indexed,
+same size and palette), `tools/build.py` puts them in, `tests/test_gfx.py` fails when a row has no picture.
+The palette of an `evt_imglist` picture is the entry *before* its tiles; the screen of a mainlist dialog overlay
+(64, 67, 70, 113, 116, 119) is also the entry *before* them (63, 66, 69, 112, 115, 118), and fills the space around the
+text with tiles that are blank only in the Japanese: `gfxsheet.overlay_screen` points those cells at a blank tile.
+
 | Id | Text | Notes |
 |---|---|---|
 | mainlist 5 | ゲームデータをロードできませんでした... | load failure screen |
 | mainlist 8 | ゲームデータをセーブできませんでした... | save failure screen |
 | mainlist 11 | ゲームのバックアップデータが壊れています... | corrupt save screen |
+| mainlist 23 | 諦メル (give up), ヤメル (stop) | command icons on the photo screen; missed by the first survey |
 | mainlist 27 | ちがう... | story card |
 | mainlist 30 | そこでは... | story card |
 | mainlist 33 | たりない... | story card |
@@ -35,9 +42,13 @@ linear (bitmap) flag. Status column is filled in phase 6/7.
 | mainlist 802 | 二回連続タッチで..., 拡大縮小されます | tutorial |
 | mainlist 811, 814, 817, 820 | コマンドボタン, 拡大/縮小ボタン, 塗りつぶしボタン, あきらめるボタン, 諦 icon | tutorial |
 | mainlist 823 | 本当にいいの? はい/いいえ | |
-| evt_imglist 533, 558, 559 | 本当に? はい/いいえ | |
-| evt_imglist 563, 571, 573 | floor plan: room names, 間取り図, 行きたい場所はどこですか? | |
-| NDS banner | game title | ROM icon banner, not a packfile |
+| evt_imglist 558, 559 | 本当に? はい/いいえ | 559 is 558's top 256x192 cut into twelve 64x64 sprites |
+| evt_imglist 571, 573 | floor plan: room names, 間取り図, 行きたい場所はどこですか? | |
+| evt_imglist 577 | 終了 | the floor plan's exit splat; missed by the first survey |
+| NDS banner | game title | ROM icon banner, not a packfile: phase 7, in `tools/build.py` |
+
+Not redrawn: evt_imglist 533 (an earlier 本当に? dialog) and 563 (an earlier floor plan, with 洋室 and LDK) are drafts. No code
+or event refers to them (the table at 0x2046554 lists 557-561; the plan code loads 571, 573 and 577).
 
 ## Kept as part of the picture (not redrawn)
 
