@@ -88,9 +88,10 @@ SCENES.saveinit_again = { mod = MODULE.saveinit, input = { { 200, 95, 122 } } }
 SCENES.saveinit_run = { mod = MODULE.saveinit, input = { { 200, 95, 122 }, { 420, 95, 122 } } }
 -- the story: ev8 is the player's room. Tap the message away, then the command button opens the floor plan;
 -- its "end" button (top right) asks to confirm. flag: a global that is non-zero while that screen is up
-local TO_PLAN = { { 200, 128, 30 }, { 400, 240, 176 } }
+-- (one tap shows a long message whole, the next clears it)
+local TO_PLAN = { { 200, 128, 30 }, { 260, 128, 30 }, { 320, 128, 30 }, { 460, 240, 176 } }
 SCENES.floorplan = { mod = MODULE.event, event = 8, input = TO_PLAN, flag = 0x204c924 }
-SCENES.quit_confirm = { mod = MODULE.event, event = 8, input = after(TO_PLAN, { { 600, 232, 16 } }),
+SCENES.quit_confirm = { mod = MODULE.event, event = 8, input = after(TO_PLAN, { { 660, 232, 16 } }),
   flag = 0x204c61c }
 -- the save error windows, which only a failing cartridge shows: call their openers
 SCENES.error_save = { call = { 0x2004244, 0 }, flag = 0x204c4d8 }
@@ -98,6 +99,19 @@ SCENES.error_load = { call = { 0x2004244, 1 }, flag = 0x204c4d8 }
 SCENES.error_broken = { call = { 0x2003dc0, 0 }, flag = 0x204c4d4 }
 -- the whisper (mainlist 46) a solved photo shows: successDirect.c's opener
 SCENES.photo_whisper = { call = { 0x20131bc, 0 }, flag = 0x204c580 }
+-- the "time's up" screen alone (timeUp.c)
+SCENES.time_up = { call = { 0x201fc28, 0 }, flag = 0x204c64c }
+-- the photo list (plistCtrl.c), five titles a page: the album in the story (photos 0-99), and the menu's locked
+-- "What's this?" item (the bonus photos 100-107), with every photo solved
+local BONUS = {}
+for bit = 0x76 + 100, 0x76 + 107 do
+  local at = 8 + math.floor(bit / 8)
+  BONUS[at] = (BONUS[at] or 0) + 2 ^ (bit % 8)
+end
+SCENES.photolist = { call = { 0x2021d6c, 0 }, flag = 0x204c66c, save = ALL_SOLVED }
+SCENES.bonuslist = { call = { 0x2021d6c, 1 }, flag = 0x204c66c, save = BONUS }
+-- picking a title opens the photo's viewer (viewerEx.c)
+SCENES.photoviewer = { call = { 0x200a52c, 0 }, flag = 0x204c544, save = ALL_SOLVED }
 -- the ten famous-place map screens: shown before photo number 10, 20, .. 100
 for k = 0, 9 do
   SCENES["place" .. k] = photo({ photo = 9 + 10 * k, step = WAIT.place })

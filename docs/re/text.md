@@ -25,7 +25,8 @@ operand area. The opcode indexes the handler table at 0x204623c (8 bytes: flag, 
 0x2025660) is a two-way choice and **33** (0x20256f0) a three-way one: their operand words are word offsets into the
 string area. Labels are NUL-terminated Shift-JIS, each padded to 4 bytes. 34 entries of evt_eventlist carry 84
 labels; every label is referenced by exactly one of those opcodes, so they can be laid out again freely (set the
-operand words and the header size). The game loading a grown script is not yet proven (phase 5 marker build).
+operand words and the header size). The game
+loads grown scripts: the six largest, at 2.5 times their Japanese size, play (**verified**: `tools/boxcheck.py`).
 
 Each EDT entry is followed by its text block (**guess**, from the ordering).
 
@@ -33,7 +34,7 @@ Each EDT entry is followed by its text block (**guess**, from the ordering).
 
 ARM9, NUL-terminated, each referenced by one literal: 0x2045dc0 and 0x2046044 時間切れです…, 0x2045e14 次は…,
 0x2045f3c 呪ってやる, 0x2046168 ・・・・・・・・. Room in place: the string plus its padding to the next word
-(`insert.arm9_room`). Not extracted, for the phase 5 engine work: the digit table 〇一二…九 at 0x204575c and ？ at
+(`insert.arm9_room`). Not extracted, patched by `tools/engine.py`: the digit table 〇一二…九 at 0x204575c and ？ at
 0x20458ac (number insertion, code 0E). The NDS banner title is Japanese too (phase 7).
 
 ## Script format (`tools/extract.py` writes, `tools/insert.py` puts back)
@@ -69,7 +70,7 @@ a `0F 09` with no argument in kanlist): keep them byte for byte.
 | 0C | - | speed 1 |
 | 0D | 1 | speed XX |
 | 0E | - | insert a number (RAM value) |
-| 0F | - | flag / yield |
+| 0F | - | yield: text and voice wait for each other (`engine.md`); keep the count |
 | 10 | - | no effect |
 
 12-1E point to a handler that stops without advancing. Single-argument codes are in `tools/textfmt.py` `ONE_ARG`.
@@ -77,12 +78,11 @@ a `0F 09` with no argument in kanlist): keep them byte for byte.
 ## Drawing (verified by read hook, frame 1036 of the story introduction)
 
 Interpreter `0x20052ec` reads the string; `0x200542c` draws one character (font context at r0+4, pen x at +0x1c,
-y at +0x20, flags +0x10: bit 0 = vertical). The story screens are **vertical** Japanese; the engine also has a
-horizontal mode. Vertical to horizontal is a phase 5 decision (switch the flag or the layout).
+y at +0x20, flags +0x10: bit 0 = vertical). The top screen's Japanese is **vertical**; the English build
+clears that flag and draws horizontally. The rest of the engine: `engine.md`.
 
 ## Fonts (verified header parse)
 
 `font/font_yoko.NFTR` (horizontal) and `font_tate.NFTR` (rotated): 16x16 cells, 1 bpp. `sjisCode.NFTR`: 11 px.
-All have ASCII 0x20-0x7E. ASCII CWDH advance is 8 px for every glyph (monospace half-width), with left bearing and
-width per glyph: rewriting CWDH should give proportional spacing (**guess** until a phase 5 marker shot proves the
-draw uses it).
+All have ASCII 0x20-0x7E, monospace (8 px). The draw advances by CWDH, so the build's own glyphs are proportional
+(**verified**: `tools/boxcheck.py`; `docs/fonts.md`).

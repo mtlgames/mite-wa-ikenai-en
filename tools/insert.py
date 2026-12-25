@@ -6,6 +6,7 @@ keeps its Japanese.
 import json
 
 import edt
+import layout
 import textfmt
 from extract import ARM9_BASE, ARM9_STRINGS, FILES, MAINLIST, SCRIPT, archive, arm9_string
 
@@ -18,7 +19,7 @@ def slot_bytes(entries, field):
     """{slot id: bytes without the end marker}."""
     out = {}
     for e in entries:
-        data = textfmt.encode((e['en'] if field == 'en' else '') or e['jp'])
+        data = layout.english(e) if field == 'en' and e['en'] else textfmt.encode(e['jp'])
         for slot in e['slots']:
             if slot in out:
                 raise ValueError(f'slot {slot} is in two entries')

@@ -1,26 +1,30 @@
-"""check.py: the one-command check (the pre-commit hook runs it). Every test in tests/, then the text lint once
-tools/batches.py exists. Exit 1 on any failure."""
+"""check.py: the one-command check (the pre-commit hook runs it). Every test in tests/ (one process per file, side by
+side), and the text lint once tools/batches.py exists. Exit 1 on any failure."""
 import subprocess
 import sys
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 PY = [sys.executable, "-X", "utf8"]
 
 
-def run(*args):
-    print("$", *args, flush=True)
-    return subprocess.run([*PY, *args], cwd=ROOT).returncode
+def run(args):
+    done = subprocess.run([*PY, *args], cwd=ROOT, capture_output=True, text=True, encoding="utf-8", errors="replace")
+    return args, done.returncode, (done.stdout + done.stderr).strip()
 
 
 def main():
-    failed = []
-    if any((ROOT / "tests").glob("test_*.py")):
-        if run("-m", "pytest", "-q", "tests"):
-            failed.append("tests")
+    jobs = [["-m", "pytest", "-q", f"tests/{path.name}"] for path in sorted((ROOT / "tests").glob("test_*.py"))]
     if (ROOT / "tools/batches.py").exists():
-        if run("tools/batches.py", "check"):
-            failed.append("batches check")
+        jobs.append(["tools/batches.py", "check"])
+    failed = []
+    with ThreadPoolExecutor(4) as pool:
+        for args, code, text in pool.map(run, jobs):
+            print("$", *args)
+            print(text if code else text.splitlines()[-1] if text else "", flush=True)
+            if code:
+                failed.append(args[-1])
     if failed:
         sys.exit("check failed: " + ", ".join(failed))
     print("check ok")

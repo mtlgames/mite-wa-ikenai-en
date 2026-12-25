@@ -2,7 +2,7 @@
 
 Reach any screen from a cold boot; never ask the user to play there. `tools/debug/warp.lua` writes RAM only (a module
 table entry, a few instructions), so it works under the JIT. Prove it all: `python -X utf8 tools/debug/check.py [ROM]`
-(about 4 minutes).
+(about a minute).
 
 ## Warp
 
@@ -18,6 +18,10 @@ shot per row in `work/states/`). Beyond that list:
   player to touch a spot in the room.
 - `photo<N>`: photo N (0-99): title, story, daub screen. N = 9, 19 .. 99 shows the map screen first (`place0`-`9`).
 
+Several scenes at once, on one sheet: `python -X utf8 tools/tour.py ROM --out DIR SCENE[:FRAMES] ..` (or `--all`).
+Test ROMs: `python -X utf8 tools/marker.py` (every string shows its id and fills its box: build/marker.nds),
+`--torture` (every glyph: torture.nds), `--stress` (2.5 times the Japanese length: stress.nds).
+
 ## String viewer
 
 ```
@@ -25,8 +29,8 @@ python -X utf8 tools/debug/view.py ROM evt_eventlist:1965:2 mainlist:45:54 edt:5
 ```
 
 Each id is shown in the game's own box (`work/qa/view/<id>/final.png`): story text in the message box, mainlist 44-51
-on the screen that draws that entry, EDT choice labels as buttons. The viewer writes the string's bytes into unused
-code (`viewerEx.c`, 0x200a600, 1 KB) and points the box at them, so it needs `--debugger` (view.py passes it).
+on the screen that draws that entry, EDT choice labels as buttons. The viewer writes the string's bytes over
+code no text screen runs (`viewerEx.c`, 0x200a600, 1 KB) and points the box at them, so it needs `--debugger` (view.py passes it).
 On the photo screens every string of the page is replaced (the title and the story both show the chosen one).
 
 ## Edited saves
@@ -48,7 +52,9 @@ set `check.py` boots. BASE is a save the game wrote (any run's `<out>/<rom>.dsv`
 - **Story endings** and most choices sit behind touch spots and story flags. Their text shows through the viewer; the
   ending card (evt_imglist 7, `FIN`) is already English.
 - **Module 7** (blood fade) is a transition with no text.
-- `photolist.c` and `viewerEx.c` are compiled in but nothing creates them.
+
+The photo lists are the scenes `photolist` (album, photos 0-99) and `bonuslist` (title menu, `これは?`); `photoviewer`
+is the photo a list entry opens. That screen's code is where the string viewer puts its text, so use the two apart.
 
 ## Engine facts behind it
 

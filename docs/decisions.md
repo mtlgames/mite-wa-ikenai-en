@@ -4,7 +4,8 @@ The user's rulings on scope, style and trade-offs, newest last. Read before aski
 decision replaces one, mark the old one "replaced by D<n>" instead of deleting it. Binding term spellings live in
 `glossary.md`; this file holds the why.
 
-D1-D9 are the owner's standing answers, given in the run's prompt.
+D1-D9 are the owner's standing answers, given in the run's prompt. D11-D14 were chosen by the agent under D6, not
+asked: the owner may overrule them.
 
 | # | Date | Question | Options offered | Decision and reason |
 |---|---|---|---|---|
@@ -18,3 +19,7 @@ D1-D9 are the owner's standing answers, given in the run's prompt.
 | D8 | 2026-12-26 | Review agent for independent reviews | agent:model:effort | `antigravity:gemini-4-neon-high` through the skill's `review_agent.py` / `vqa.py` |
 | D9 | 2026-12-26 | Publishing | release, stop before | Push commits to main. Never run `gh release create` or change the repo's visibility; stop at a verified release zip |
 | D10 | 2026-12-26 | Slow commands | | Run independent slow parts side by side, keep check scripts to about a minute; never at the cost of a check or its reliability |
+| D11 | 2026-12-26 | Direction of the top-screen text | vertical (letters turned or stacked), horizontal | Horizontal, 8 lines of 240 px: English does not read vertically |
+| D12 | 2026-12-26 | Fonts | the game's 8 px monospace ASCII, new proportional glyphs | Times 14 for the top screen (keeps the brush-script gravity), Helvetica 10 for the message box; licences in `fonts.md` |
+| D13 | 2026-12-26 | Typing speed | as in the original, 3 times | 3 times per character, so a page takes about as long as in Japanese and stays with the voice |
+| D14 | 2026-12-26 | Ending's last line | keep in place, retype | Kept as in the original: `Congratulations` is wiped and typed again as the curse, so it must stay the sixth line |

@@ -10,6 +10,8 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 - Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/mitehaikenai_en.nds --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --frames 900 --sheet` (scenes: `tools/debug/scenes.tsv`, or `ev<N>`, `photo<N>`; `docs/debug.md`; never ask the user to play to a scene)
 - Strings:  `python -X utf8 tools/debug/view.py <rom> mainlist:45:54` (any string id in the game's own box)
 - Debug check: `python -X utf8 tools/debug/check.py [rom]` (every scene, edited saves, viewer; regenerates `work/states/`)
+- Boxes:    `python -X utf8 tools/boxcheck.py` (width gate, 40 s: marker ROM shots against the font tables, English against `tools/layout.py`; `--no-emu` for the text half)
+- Tour:     `python -X utf8 tools/tour.py <rom> --out work/qa/tour SCENE[:FRAMES] ..` (one sheet; test ROMs: `tools/marker.py [--torture|--stress]`)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (patch + verify; written in phase 9; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 - Hooks:    `git config core.hooksPath tools/hooks` (once per clone)
@@ -17,7 +19,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 
 ## Paths
 - Original ROM: `rom/Mite wa Ikenai.nds` (game code CNLJ; gitignored; SHA-1 in `rom.sha1`, checked by `tools/check_rom.py`). Emulator: this repo's own DeSmuME QA fork in `tools/desmume/` (release `qa-6`, URL in its `SOURCE.txt`; `"$(python tools/skill.py)/scripts/fetch_emu.py" desmume --version qa-6`; gitignored; default settings). Savestates: `work/states/`. Proof shots: `work/qa/shots/`; `docs/screenshots/` holds only the 4 project-page images.
-- Text: `script/`. Tables: `tbl/`. Glossary: `glossary.md`. RE notes index: `docs/re/README.md`. Fonts and their licences: `docs/fonts.md`.
+- Text: `script/`. Engine patches: `tools/engine.py`, `docs/re/engine.md`. Glossary: `glossary.md`. RE notes index: `docs/re/README.md`. Fonts and their licences: `docs/fonts.md`.
 
 ## Rulings
 - Edit source files (.py .lua .asm .tbl .json) only with the file-edit tool; scripts here read and analyse, never `.replace()` and write back.

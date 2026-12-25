@@ -1,0 +1,16 @@
+# group	wrap	line_max	shot	note (px limits: tools/layout.py; tools/boxcheck.py retakes and verifies every shot)
+story	px	206	work/qa/shots/box_story.png	message box, lower screen, 3 lines of 206 px (the page arrow is right of the third)
+choice_2	px	216	work/qa/shots/box_choice_2.png	one line per button
+choice_3	px	216	work/qa/shots/box_choice_3.png	one line per button
+photo_title	px	240	work/qa/shots/box_photo_title.png	top screen, 8 lines of 240 px, centred
+photo_list	px	172	work/qa/shots/box_photo_list.png	the title between the quotes, one line, no codes
+photo_story	px	240	work/qa/shots/box_photo_story.png	top screen, 8 lines; keep every [y] (voice sync)
+photo_after	px	240	work/qa/shots/box_photo_after.png	top screen, 8 lines
+whisper	px	240	work/qa/shots/box_whisper.png	top screen, 8 lines, centred
+map	px	240	work/qa/shots/box_map.png	top screen, 8 lines; keep every [y] (voice sync)
+howto	px	240	work/qa/shots/box_howto.png	top screen, 8 lines
+intro	px	240	work/qa/shots/box_intro.png	top screen, 8 lines
+ending	px	240	work/qa/shots/box_ending.png	top screen; line 6 is wiped and typed again (tools/engine.py ENDING_Y)
+curse	px	240	work/qa/shots/box_curse.png	the ending's red word, and the same line over the game-over screen
+next	px	240	work/qa/shots/box_next.png	first line of the next photo's title page
+time_up	px	240	work/qa/shots/box_time_up.png	one centred line drawn by code

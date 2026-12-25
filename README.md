@@ -37,7 +37,8 @@ Known issues: <none known / see [Issues](../../issues)>.
 
 ## Build your own patched ROM
 
-Needs Python 3.12+ and your own dump of the Japanese game.
+Needs Python 3.12+ with `pip install ndspy pillow keystone-engine capstone pytest`, and your own dump of the Japanese
+game.
 
 ```sh
 git clone https://github.com/minhnhattonthat/<repo>
@@ -59,5 +60,9 @@ If you enjoy this translation, you can support my work on Ko-fi:
 Tools and English translation: MIT. The original Japanese text in `script/` is <publisher>'s and is included only so
 the translation can be checked against it. <Game title> is (c) <publisher>; this project is not affiliated with them.
 Do not share patched ROMs.
+
+The English fonts are Times 14 and Helvetica 10 from the X.Org adobe-75dpi set, Copyright 1984-1989, 1994 Adobe
+Systems Incorporated, Copyright 1988, 1994 Digital Equipment Corporation; full notice in
+`fonts/COPYING-adobe-75dpi.txt`.
 
 The translation was made with extensive AI assistance (Claude by Anthropic). Corrections are very welcome.

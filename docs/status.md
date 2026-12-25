@@ -2,23 +2,27 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Engine spike and marker build, not started. The build makes no edits yet (output = the dump).
-- **Done:** Phase 0 (setup). Phase 1 (recon): `docs/re/`, `tools/packfile.py`, `tools/textfmt.py`, `tools/gfxdump.py`.
-  Phase 2 (debug tool): `tools/debug/` (warp, scene list, string viewer, save editor, `check.py`), `docs/debug.md`;
-  RE helpers `tools/arm9dis.py`, `tools/arm9xref.py`.
-  Phase 3 (identity build): `tools/build.py` (`build(changes)` takes `{archive: {entry: bytes}}`), `tools/packfile.py`
-  writes archives back, `tools/ndsrom.py` saves; `tests/test_identity.py`.
-  Phase 4 (extract): `script/*.json` (1,348 entries for 2,685 places; the dummy event lines are already English),
-  `tools/extract.py`, `tools/insert.py` (puts the script back: returns archive changes for `build.build` and ARM9
-  strings), `tools/edt.py`; `tests/test_extract.py`.
-- **Next:** Phase 5: font/VWF decision, then a marker build (`insert.insert(rom, 'en', marked entries)`) wired into
-  `tools/build.py`, and the width gate.
-  - Story text is drawn vertically (horizontal mode exists): decide. The insert rebuilds grown text blocks and EDT
-    label areas, but no grown one has been booted yet. ARM9 strings (4 entries, 5 places) have only their own slot
-    (`insert.arm9_room`); longer English needs relocation. The number-insert digits are fullwidth/kanji tables in the
-    ARM9 (`docs/re/text.md`). The title menu has a second look once every photo is solved (scene `mainmenu_done`).
-    The save-error screens are `mainlist` graphics (scenes `error_*`).
+- **Phase:** 6. Translate, not started. 12 short engine lines are in English (`script/system.json`, the ending in
+  `script/menu.json`, dummy event lines); everything else in the build is still Japanese.
+- **Done:** Phase 0 (setup). Phase 1 (recon): `docs/re/`. Phase 2 (debug tool): `tools/debug/`, `docs/debug.md`.
+  Phase 3 (identity build): `tools/build.py`, `tests/test_identity.py`. Phase 4 (extract): `script/*.json`,
+  `tools/extract.py`, `tools/insert.py`.
+  Phase 5 (engine and marker build): horizontal text, proportional fonts, number and list patches
+  (`tools/engine.py`, `tools/fonts.py`, `tools/nftr.py`; notes in `docs/re/engine.md`), wrapping and limits
+  (`tools/layout.py`), test ROMs (`tools/marker.py`), scene sheets (`tools/tour.py`), width gate
+  (`tools/boxcheck.py`, `docs/boxes.tsv`).
+- **Next:** Phase 6.
+  - Copy the skill's `assets/batches.py` into `tools/` and fit it to `script/*.json`; its lint should call
+    `layout.problems` and compare the `[y]` counts. Once `tools/batches.py` exists, `tools/check.py` runs it.
+  - The rules the engine sets for translators are in `glossary.md` ("Text rules the engine sets").
+  - At 2.3 times the Japanese length no page overflows its box. The tight spot is the photo list: titles have 172 px.
+    If good titles don't fit, move the list left (its x = 80, `docs/re/engine.md`) before shortening them.
+  - Redraw the graphics text beside the script batches (`docs/re/graphics.md`): menus, buttons, floor plan, error
+    screens, credits. mainlist 64 and 67 are the confirm-dialog questions (本当にいいの？, 答えをみたい？).
+- **Not proven yet:** the narrated pages were checked for layout, not by listening that voice and English text stay in
+  step (phase 8).
 - **Open bugs:** none.
 - **Waiting on the user:** (not blocking) keyboard input in the DeSmuME window was not tried: it needs real window
   focus, which an unattended run must not take. To check: open `tools/desmume/desmume-qa/DeSmuME.exe`, load the ROM and
   press the mapped keys; the title menu itself only reacts to touch (mouse click on the lower screen).
+  D11-D14 in `docs/decisions.md` (horizontal text, fonts, typing speed, ending) were chosen without asking.

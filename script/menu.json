@@ -3951,7 +3951,7 @@
   "id": "m49.000",
   "box": "ending",
   "jp": "…果たして本当に[n]全ての霊が救われたの[n]でしょうか…[w=14][n]全てを救っていない[n]貴方は必ず呪われます。[w=28][n][nop][n]おめでとうご[x00]",
-  "en": "",
+  "en": "…But were all the spirits[n]really saved…?[w=14][n]You did not save them all,[n]so you will surely be cursed.[w=28][n][n]Congratulat",
   "slots": [
    "m49.000"
   ]
@@ -3960,7 +3960,7 @@
   "id": "m49.001",
   "box": "ending",
   "jp": "おめ[x00]",
-  "en": "",
+  "en": "Cong",
   "slots": [
    "m49.001"
   ]
@@ -3969,7 +3969,7 @@
   "id": "m49.002",
   "box": "ending",
   "jp": "おめで[w=14]とうござい[x00]",
-  "en": "",
+  "en": "Congrat[w=14]ulation",
   "slots": [
    "m49.002"
   ]
@@ -3978,7 +3978,7 @@
   "id": "m49.003",
   "box": "ending",
   "jp": "おめでとう[x00]",
-  "en": "",
+  "en": "Congratulations",
   "slots": [
    "m49.003"
   ]
@@ -3987,7 +3987,7 @@
   "id": "m49.004",
   "box": "ending",
   "jp": "お前を[col=02]呪[col=0f]ってやる[x00]",
-  "en": "",
+  "en": "I'll [col=02]curse[col=0f] you",
   "slots": [
    "m49.004"
   ]
@@ -3996,7 +3996,7 @@
   "id": "m49.005",
   "box": "ending",
   "jp": "[col=02]呪[col=0f]ってやる[x00]",
-  "en": "",
+  "en": "I'll [col=02]curse[col=0f] you",
   "slots": [
    "m49.005"
   ]
@@ -4005,7 +4005,7 @@
   "id": "m49.006",
   "box": "ending",
   "jp": "[col=02]呪[x00]",
-  "en": "",
+  "en": "[col=02]curse",
   "slots": [
    "m49.006"
   ]
