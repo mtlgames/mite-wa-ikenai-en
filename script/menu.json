@@ -1101,7 +1101,7 @@
   "id": "m45.014",
   "box": "photo_story",
   "jp": "文化祭でやるライブも[n]間近になってきたので、[y][n]僕は一生懸命ベースを[n]練習していました。[y][n]指から汗と鉄の[n]混じったような匂いが[n]するのは、もう[n]慣れっこでしたが、[y][n]この日は何か、[y]やけに[n]けだるい気がしました。[p]いつもやっている曲の[n]はずなのに、[y][n]途中で運指が乱れたり、[y][n]声がかすれたり…[y][n]しまいには、[n]後ろから[y]うるさい…[y]と[n]声が聞こえた気がして、[y][n]練習を早めに[n]切り上げました。[x00]",
-  "en": "Our gig at the school festival was getting close,[y] so I was practicing hard on my bass.[y] I was already used to my fingers smelling of sweat and iron,[y] but that day, for some reason,[y] I felt strangely sluggish.[p]It was a song we always play,[y] and yet my fingering fell apart halfway through,[y] my voice went hoarse…[y] And in the end, I thought I heard a voice behind me.[y] “Too loud…”[y] it said,[y] so I cut practice short.",
+  "en": "Our gig at the school festival was getting close,[y] so I was practicing hard on my bass.[y] I was already used to my fingers smelling of sweat and iron,[y] but that day, for some reason,[y] I felt strangely sluggish.[p]It was a song we always play,[y] and yet my fingering fell apart halfway through[y] and my voice went hoarse…[y] And in the end, I thought I heard a voice behind me.[y] “Too loud…”[y] it said,[y] so I cut practice short.",
   "slots": [
    "m45.014"
   ]
@@ -1254,7 +1254,7 @@
   "id": "m45.031",
   "box": "photo_story",
   "jp": "学校の帰り道。[y][n]クラスメートに[n]イタズラ電話をかける。[y][n]彼女の友達が[y][n]面白がって携帯で撮る。[p]電話が繋がった。[y][n]次の瞬間、[y][n]聞いたことのない[n]呻き声が聞こえた。[y][n]次は[y]お前の番だ、[y]と。[x00]",
-  "en": "On the way home from school.[y] A girl makes a prank call to a classmate.[y] Her friend[y] thinks it's funny and snaps a photo with her phone.[p]The call went through.[y] The next moment,[y] an unfamiliar, groaning voice came over the line.[y] “Next,[y] it's your turn,”[y] it said.",
+  "en": "On the way home from school.[y] A girl makes a prank call to a classmate.[y] Her friend[y] thinks it's funny and snaps a photo with her phone.[p]The call goes through.[y] The next moment,[y] an unfamiliar, groaning voice comes over the line.[y] “Next,[y] it's your turn,”[y] it says.",
   "slots": [
    "m45.031"
   ]
@@ -2790,7 +2790,7 @@
   "id": "m46.099",
   "box": "whisper",
   "jp": "[nop][n][nop][n][nop][n][nop][n][sp10]我が帰する塚を崇めよ[x00]",
-  "en": "[n][n][n][n]Revere the mound[n]to which I return",
+  "en": "[n][n][n][n]Revere the mound[n]to which I return.",
   "slots": [
    "m46.099"
   ]
@@ -3006,7 +3006,7 @@
   "id": "m47.015",
   "box": "photo_after",
   "jp": "あいつが突然に[n]写真を撮れって[n]言い出したんですよ。[n]仕方なく駐車場で[n]写真撮りましたよ。[n]やばい写真でしょ？[n]なのに、これ見て[n]あいつ、すげー[n]嬉しそうに笑ってて、[n]気持ち悪かったですよ。[x00]",
-  "en": "So out of nowhere he's all, take my picture. What could I do? I took one, there in the parking lot. Freaky photo, right? But he sees it and he's grinning, like, he's totally thrilled. Creeped me out.",
+  "en": "So out of nowhere he's all, “Take my picture.” What could I do? I took one, there in the parking lot. Freaky photo, right? But he sees it and he's grinning, like, he's totally thrilled. Creeped me out.",
   "slots": [
    "m47.015"
   ]
@@ -3429,7 +3429,7 @@
   "id": "m47.062",
   "box": "photo_after",
   "jp": "写真は物件案内用に[n]撮ったものです。[n]職業柄、近辺の[n]うわさはいろいろと[n]入ってくるのですが、[n]まさか本当に写るとは[n]思っていませんでした。[n]物件を案内する時には[n]このことは秘密に[n]してありますけど…[x00]",
-  "en": "I took this photo to use for showing a property. In my line of work you pick up all kinds of rumors about the neighborhood, but I never thought anything would really show up in a picture. I do keep this a secret, though, when I'm showing people the property…",
+  "en": "I took this photo for a property listing. In my line of work you pick up all kinds of rumors about the neighborhood, but I never thought anything would really show up in a picture. I do keep this a secret, though, when I'm showing people the property…",
   "slots": [
    "m47.062"
   ]
@@ -3501,7 +3501,7 @@
   "id": "m47.070",
   "box": "photo_after",
   "jp": "小学校で催された[n]映写会の時の様子です。[n]他の人から聞いた噂を[n]信じたくないのですが、[n]どうも前夫の子供達を[n]あんまり可愛がって[n]いなかったとか…[x00]",
-  "en": "This was at a film showing held at the elementary school. I don't want to believe the rumors I've heard from other people, but they say she was never very loving to her first husband's children…",
+  "en": "This was at a film showing held at the elementary school. I don't want to believe the rumors I've heard from other people, but they say she was never very loving to the children she had with her first husband…",
   "slots": [
    "m47.070"
   ]
@@ -3510,7 +3510,7 @@
   "id": "m47.071",
   "box": "photo_after",
   "jp": "メリーゴーラウンドに[n]乗った後、[n]友人の背中は真っ赤に[n]はれてしまいました。[n]今でも、恐ろしい[n]顔をした女の霊が[n]抱きついてくる夢を[n]見るそうです。[x00]",
-  "en": "After riding the merry-go-round, my friend's back swelled up bright red. Even now, they still dream that the ghost of a woman with a terrifying face comes and clings to them.",
+  "en": "After my friend rode the merry-go-round, their back swelled up bright red. Even now, they still dream that the ghost of a woman with a terrifying face comes and clings to them.",
   "slots": [
    "m47.071"
   ]
@@ -3573,7 +3573,7 @@
   "id": "m47.078",
   "box": "photo_after",
   "jp": "私は電気製品の中に[n]霊が閉じ込められる[n]話は知っていました。[n]でも、こうして写真を[n]目の当たりにすると、[n]手がガクガク震えます。[n]近所で起きた[n]拉致監禁事件の[n]犯罪者にそっくりな[n]霊が写っていたのです。[x00]",
-  "en": "I'd heard stories about ghosts getting trapped inside electronics. But now that I'm looking at this photo with my own eyes, my hands won't stop shaking. The ghost in it looks exactly like the culprit from a kidnapping case in my neighborhood.",
+  "en": "I'd heard stories about ghosts getting trapped inside electronics. But now that I'm looking at this photo with my own eyes, my hands won't stop shaking. The ghost in it looks exactly like the kidnapper who kept someone locked up in my neighborhood.",
   "slots": [
    "m47.078"
   ]

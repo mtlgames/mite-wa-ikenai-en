@@ -99,6 +99,11 @@ SCENES.error_load = { call = { 0x2004244, 1 }, flag = 0x204c4d8 }
 SCENES.error_broken = { call = { 0x2003dc0, 0 }, flag = 0x204c4d4 }
 -- the whisper (mainlist 46) a solved photo shows: successDirect.c's opener
 SCENES.photo_whisper = { call = { 0x20131bc, 0 }, flag = 0x204c580 }
+-- the cards after a wrong mark (missWindow.c), which the game picks at random per kind: patch the pick. miss_toomuch
+-- is in the archive, but no kind picks it
+for name, first in pairs({ wrong = 0x1a, notthere = 0x1d, notenough = 0x20, more = 0x23, toomuch = 0x26, over = 0x29 }) do
+  SCENES["miss_" .. name] = { call = { 0x201bc1c, 0, 0x80 }, flag = 0x204c638, patch = { 0x201ba3c, 0xe3a04000 + first } }
+end
 -- the "time's up" screen alone (timeUp.c)
 SCENES.time_up = { call = { 0x201fc28, 0 }, flag = 0x204c64c }
 -- the photo list (plistCtrl.c), five titles a page: the album in the story (photos 0-99), and the menu's locked
@@ -133,6 +138,12 @@ if SCENE and SCENE ~= "" then
   else
     local p = tostring(SCENE):match("^photo(%d+)$") -- photo<N>: that photo's title, story and daub screen
     scene = p and photo({ photo = tonumber(p), step = WAIT.title }) or SCENES[SCENE]
+    -- solved<N>: photo N's explanation; whisper<N>: the N-th whisper (mainlist 46)
+    local s, w = tostring(SCENE):match("^solved(%d+)$"), tostring(SCENE):match("^whisper(%d+)$")
+    if s then -- save bit 1: no map screens (they come first for every tenth photo)
+      scene = photo({ photo = tonumber(s), step = WAIT.explanation, branch = ENTER.explanation, save = { [8] = 2, [9] = 1 } })
+    end
+    if w then scene = { call = { 0x20131bc, tonumber(w) }, flag = 0x204c580 } end
     if not scene then error("warp.lua: no scene " .. tostring(SCENE)) end
   end
 end
@@ -167,18 +178,20 @@ local function patch_scene()
   if scene.photo then word(PHOTO_PICK, 0xe3a00000 + scene.photo) end
   if scene.branch then word(PHOTO_BRANCH, branch(0xeb000000, PHOTO_BRANCH, scene.branch)) end
   for offset, value in pairs(scene.save or {}) do memory.writebyte(SAVE + offset, value) end
+  if scene.patch then word(scene.patch[1], scene.patch[2]) end
   if scene.call then
     local fn, arg = scene.call[1], scene.call[2]
     word(CALL, 0xe92d4008)        -- init: push {r3, lr}
     word(CALL + 4, 0xe3a00000 + arg) -- mov r0, #arg
-    word(CALL + 8, branch(0xeb000000, CALL + 8, fn))
-    word(CALL + 12, 0xe8bd8008)   -- pop {r3, pc}
-    word(CALL + 16, 0xe3a00000)   -- main: mov r0, #0 (keep running)
-    word(CALL + 20, 0xe12fff1e)   -- bx lr (also the exit)
+    word(CALL + 8, 0xe3a01000 + (scene.call[3] or 0)) -- mov r1, #arg
+    word(CALL + 12, branch(0xeb000000, CALL + 12, fn))
+    word(CALL + 16, 0xe8bd8008)   -- pop {r3, pc}
+    word(CALL + 20, 0xe3a00000)   -- main: mov r0, #0 (keep running)
+    word(CALL + 24, 0xe12fff1e)   -- bx lr (also the exit)
     local entry = TABLE + STRIDE * scene.mod + 0x40
     word(entry, CALL)
-    word(entry + 4, CALL + 16)
-    word(entry + 8, CALL + 20)
+    word(entry + 4, CALL + 20)
+    word(entry + 8, CALL + 24)
   end
 end
 

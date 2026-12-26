@@ -3,7 +3,7 @@
     python -X utf8 tools/review.py batch b001 b002 ..      work/qa/review/<batch>.md, from the batch's pairs file
     python -X utf8 tools/review.py story NAME ..           work/qa/review/story/<name>.md, from
                                                            work/qa/story/chapters/<name>.txt (batches.py chapters)
-    --agent SPEC   default antigravity:gemini-4-neon-high   --jobs N   default 5
+    --agent SPEC   default codex   --jobs N   default 5
 
 A review is kept only when it ends with the number of entries it was given. Exit 1 if one failed.
 """
@@ -19,7 +19,7 @@ from skill import SKILL
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'work/qa/review'
 CHAPTERS = ROOT / 'work/qa/story/chapters'
-AGENT = 'antigravity:gemini-4-neon-high'
+AGENT = 'codex'  # docs/decisions.md D20
 
 
 def read(path):

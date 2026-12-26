@@ -1,0 +1,11 @@
+m48.010	空欄 ("blank"), a placeholder: the map screens are the ten entries 0-9 (photo 10, 20 .. 100)
+m48.011	空欄 ("blank"), a placeholder: the map screens are the ten entries 0-9 (photo 10, 20 .. 100)
+m48.012	空欄 ("blank"), a placeholder: the map screens are the ten entries 0-9 (photo 10, 20 .. 100)
+m48.013	空欄 ("blank"), a placeholder: the map screens are the ten entries 0-9 (photo 10, 20 .. 100)
+m48.014	空欄 ("blank"), a placeholder: the map screens are the ten entries 0-9 (photo 10, 20 .. 100)
+m48.015	空欄 ("blank"), a placeholder: the map screens are the ten entries 0-9 (photo 10, 20 .. 100)
+m48.016	空欄 ("blank"), a placeholder: the map screens are the ten entries 0-9 (photo 10, 20 .. 100)
+m48.017	空欄 ("blank"), a placeholder: the map screens are the ten entries 0-9 (photo 10, 20 .. 100)
+m48.018	空欄 ("blank"), a placeholder: the map screens are the ten entries 0-9 (photo 10, 20 .. 100)
+m48.019	空欄 ("blank"), a placeholder: the map screens are the ten entries 0-9 (photo 10, 20 .. 100)
+m49.006	the ending takes strings 0-5 only (congratulations.c, the ten calls of 0x200508c): this one is never fetched

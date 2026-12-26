@@ -373,7 +373,7 @@ def look_again(s):
 @sheet('mainlist_0113', 'mainlist_0116', 'mainlist_0119')
 def erase_notes(s):
     lines = {'mainlist_0113': [],
-             'mainlist_0116': ['Once erased, the data', 'can never be', 'recovered.'],
+             'mainlist_0116': ['Once erased,', 'the data can never', 'be recovered.'],
              'mainlist_0119': ['Erasing the save data.', 'Do not turn off the power', 'or remove the DS Card.']}[s.name]
     h, w = s.px.shape
     s.px[:] = 0
@@ -381,7 +381,8 @@ def erase_notes(s):
         write(s, (0, 0, w, 40), ['Erasing the data deletes', 'everything you have saved.'], 'serif', 15, step=19)
         write(s, (0, 40, w - 16, 40), ['You can then paint over the', 'Ghost Photos from the start.'], 'serif', 15, step=19)
         return
-    write(s, (0, 0, w, h), lines, 'serif', 15, step=19)
+    left = 8 if s.name == 'mainlist_0116' else 0  # its screen shows it 4 px left of the middle
+    write(s, (left, 0, w - left, h), lines, 'serif', 15, step=19)
 
 
 @sheet('mainlist_0122')
@@ -408,16 +409,16 @@ def list_marks(s):
 def content_warning(s):
     grey, red = 15, 7
     s.px[:] = 1
-    white = paragraph(['This game contains', 'violent and grotesque', 'imagery.'], 'serif', 20)
+    lines = ['This game contains scenes', 'that are violent', 'and grotesque.']
+    white = paragraph(lines, 'serif', 20)
     on = place(white, (0, 0, 192, 64), s.px.shape) > 0
     s.px[on] = grey
-    line = plain('violent and grotesque', 'serif')
-    left = (192 - white.shape[1]) // 2 + (white.shape[1] - line.shape[1]) // 2
-    first = plain('violent', 'serif').shape[1]
-    last = plain('grotesque', 'serif').shape[1]
     row = np.zeros_like(on)
-    row[24:42, left:left + first] = True
-    row[24:42, left + line.shape[1] - last:left + line.shape[1]] = True
+    for line, word, top in ((lines[1], 'violent', 24), (lines[2], 'grotesque', 44)):
+        whole = plain(line, 'serif').shape[1]
+        left = (192 - white.shape[1]) // 2 + (white.shape[1] - whole) // 2
+        end = whole - (plain('.', 'serif').shape[1] if line.endswith('.') else 0)
+        row[top:top + 18, left + end - plain(word, 'serif').shape[1] - 1:left + end] = True
     s.px[on & row] = red
 
 

@@ -18,6 +18,11 @@ shot per row in `work/states/`). Beyond that list:
   player to touch a spot in the room.
 - `photo<N>`: photo N (0-99): title, story, daub screen. N = 9, 19 .. 99 shows the map screen first (`place0`-`9`).
 
+- `solved<N>`: photo N's explanation; `whisper<N>`: whisper N (0-101); `miss_wrong`, `miss_notthere`, `miss_notenough`,
+  `miss_more`, `miss_toomuch`, `miss_over`: the cards after a wrong stroke.
+
+Every string and every screen of a build, as review sheets: `tools/cover.py`, `tools/qa_tour.py` (`docs/qa.md`).
+
 Several scenes at once, on one sheet: `python -X utf8 tools/tour.py ROM --out DIR SCENE[:FRAMES] ..` (or `--all`).
 Test ROMs: `python -X utf8 tools/marker.py` (every string shows its id and fills its box: build/marker.nds),
 `--torture` (every glyph: torture.nds), `--stress` (2.5 times the Japanese length: stress.nds).

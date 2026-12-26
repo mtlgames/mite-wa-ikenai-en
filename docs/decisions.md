@@ -28,3 +28,4 @@ D6, not asked: the owner may overrule them.
 | D17 | 2026-12-26 | Drawn text | keep the brush style, plain font | Brush lettering (Kaushan Script) in the original's ink, glow and place; small labels in a pixel font. The title logo stays Japanese (survey, phase 1) |
 | D18 | 2026-12-26 | Review agent | the skill's default, the harness's | Same as D8: `antigravity:gemini-4-neon-high`, repeated in the harness prompt |
 | D19 | 2026-12-26 | Staff roll names | leave Japanese, romanize | Romanized, as D3 asks for English credits. Characters were read by matching the game's brush font; readings are the usual ones, so a person's own spelling may differ (least sure: Ryuta Taniya, Haibin Gong, the narrator Ryoei, Eisai Hirata, Taekuzu Misu) |
+| D20 | 2026-12-26 | Review agent from phase 8 on | the skill's default, the harness's | `codex` (its own default model): the harness prompt names it and says it wins over D8 and D18 |

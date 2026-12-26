@@ -824,7 +824,7 @@
   "id": "ev0007.02",
   "box": "story",
   "jp": "[n]　　　　[col=04][spd=00]＜＜自分の部屋＞＞[spd1][col=00][p]僕「ふぁぁあ・・・あぁそうか、引越[n]　　してきたんだったな」[p]つい昨日、僕達はこの家に引越してき[n]た。[p]と言っても前の家からそれほど遠くな[n]い場所にある。[p]どうして引越すのか聞いてみると、父[n]さんの仕事の都合らしい。[p]近いのだから引越さなくてもいいので[n]はと思ったが仕方がない。[p]ただ、片付けのことを考えるととても[n]悲しい。[p]そろそろ起きるか。",
-  "en": "[n][c][col=04][spd=00]<<My Room>>[spd1][col=00][p]Me: “Yaaawn… Oh, right. We moved, didn't we.”[p]We'd moved into this house just yesterday.[p]Not that it's far from the old one.[p]When I asked why we were moving, they said it was for Dad's job.[p]If it's that close, why move at all? But nobody asked me.[p]Still, the thought of all that unpacking made me want to cry.[p]Guess I'd better get up.",
+  "en": "[n][c][col=04][spd=00]<<My Room>>[spd1][col=00][p]Me: “Yaaawn… Oh, right. We moved, didn't we?”[p]We'd moved into this house just yesterday.[p]Not that it's far from the old one.[p]When I asked why we were moving, they said it was for Dad's job.[p]If it's that close, why move at all? But nobody asked me.[p]Still, the thought of all that unpacking made me want to cry.[p]Guess I'd better get up.",
   "slots": [
    "ev0007.02"
   ]
@@ -5702,7 +5702,7 @@
   "id": "ev0819.01",
   "box": "story",
   "jp": "[n]　　　　[col=04][spd=00]＜＜ダイニング＞＞[spd1][col=00][p]僕「ご馳走様」[p]妹「ごちそうさまー」[p]母「お粗末様」[p]妹「今日の料理はよくおばあちゃんが[n]　　作ってくれたよね」[p]母「そうね、おばあちゃんの得意料理[n]　　ね。そうそう、明日おばあちゃん[n]　　の家に行ってくるわね」[p]妹「そうなんだ。なにかあるの？」[p]母「これと言った用事は無いんだけど[n]　　ね。顔見せてくるの」[p]妹「そっかー。あれ？　お兄ちゃん、[n]　　なんか顔色悪くない？」[p]僕「[w=28]ちょっとだるいかも・・・」[p]母「無理しないで早く休んでね」[p]部屋に戻るか・・・",
-  "en": "[n][c][col=04][spd=00]<<Dining Room>>[spd1][col=00][p]Me: “Thanks, that was great.”[p]Yukari: “Thanks, that was greaaat!”[p]Mom: “Glad you liked it.”[p]Yukari: “Grandma used to make this for us all the time, didn't she?”[p]Mom: “She did, it's her specialty. Oh, that's right. I'm going over to Grandma's tomorrow.”[p]Yukari: “Oh yeah? Is something up?”[p]Mom: “No, nothing in particular. I just want to drop in and say hello.”[p]Yukari: “Oh, okay. Huh? Onii-chan, don't you look kinda pale?”[p]Me: “[w=28]I do feel a bit run-down…”[p]Mom: “Don't push yourself, honey. Get to bed early.”[p]Guess I'll go back to my room…",
+  "en": "[n][c][col=04][spd=00]<<Dining Room>>[spd1][col=00][p]Me: “Thanks, that was great.”[p]Yukari: “Thanks, that was greaaat!”[p]Mom: “Glad you liked it.”[p]Yukari: “Grandma used to make this for us all the time, didn't she?”[p]Mom: “She did. It's her specialty. Oh, that's right. I'm going over to Grandma's tomorrow.”[p]Yukari: “Oh yeah? Is something up?”[p]Mom: “No, nothing in particular. I just want to drop in and say hello.”[p]Yukari: “Oh, okay. Huh? Onii-chan, don't you look kinda pale?”[p]Me: “[w=28]I do feel a bit run-down…”[p]Mom: “Don't push yourself, honey. Get to bed early.”[p]Guess I'll go back to my room…",
   "slots": [
    "ev0819.01"
   ]
@@ -7042,7 +7042,7 @@
   "id": "ev1189.02",
   "box": "story",
   "jp": "[n]　　　　　[sp][col=04][spd=00]＜＜寝室＞＞[spd1][col=00][p][w=1e]母「あら、どうしたの？　そんな青っ[n]　　白い顔して」[p]僕「父さんが・・・父さんがおかしい[n]　　んだ！」[p]母「おかしい？　何を言ってるの？」[p]僕「いいから早く隠れないと・・・」",
-  "en": "[n][c][col=04][spd=00]<<Bedroom>>[spd1][col=00][p][w=1e]Mom: “Oh dear, what's wrong? You're white as a sheet.”[p]Me: “It's Dad… Dad's gone crazy!”[p]Mom: “Crazy? What are you talking about, honey?”[p]Me: “Never mind that, we have to hide, quick…”",
+  "en": "[n][c][col=04][spd=00]<<Bedroom>>[spd1][col=00][p][w=1e]Mom: “Oh dear, what's wrong? You're white as a sheet.”[p]Me: “It's Dad… Dad's gone crazy!”[p]Mom: “Crazy? What are you talking about, honey?”[p]Me: “Never mind that! We have to hide, quick…”",
   "slots": [
    "ev1189.02"
   ]
@@ -7195,7 +7195,7 @@
   "id": "ev1219.01",
   "box": "story",
   "jp": "[n]　　　　　[sp][col=04][spd=00]＜＜階段＞＞[spd1][col=00][p]階段は前の家に比べて狭くて急な感じ[n]がする。",
-  "en": "[n][c][col=04][spd=00]<<Stairs>>[spd1][col=00][p]The stairs felt narrow and steep compared to our old house.",
+  "en": "[n][c][col=04][spd=00]<<Stairs>>[spd1][col=00][p]The stairs felt narrower and steeper than the ones in our old house.",
   "slots": [
    "ev1219.01"
   ]

@@ -17,6 +17,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 - Review:   `python -X utf8 tools/review.py story CHAPTER .. --jobs 14` (after `batches.py chapters`; about 5 minutes, run it in the background; verdicts: `qa_gate.py verdict`)
 - Phase 6 check: `python -X utf8 tools/check_translation.py` (a changed line voids its chapter's verdict until it is reviewed again)
 - Phase 7 check: `python -X utf8 tools/check_insert.py` (check.py, `tools/romcheck.py`: only the allowed files, entries and ARM9 ranges change, polish list, phase 6 check)
+- Phase 8 check: `python -X utf8 tools/check_qa.py`; the QA round after a rebuild (coverage, sheets, reviews): `docs/qa.md`
 - Release:  `python -X utf8 tools/release.py --version X.Y` (patch + verify; written in phase 9; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 - Hooks:    `git config core.hooksPath tools/hooks` (once per clone)

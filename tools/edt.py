@@ -14,8 +14,8 @@ def is_edt(data):
     return data[:4] == b'EDT\x00'
 
 
-def _slots(data):
-    """Offsets in data of the operand words that point at a label."""
+def _groups(data):
+    """Per choice opcode, the offsets in data of the operand words that point at its labels."""
     code, args, _, sections = struct.unpack_from('<4I', data, 8)
     out = []
     for off in struct.unpack_from(f'<{sections}I', data, 24):
@@ -23,8 +23,18 @@ def _slots(data):
         count = struct.unpack_from('<I', data, start + 8)[0]
         for k in range(count):
             op, arg = struct.unpack_from('<II', data, start + 12 + 8 * k)
-            out += [args + 4 * (arg + i) for i in range(CHOICE_OPS.get(op, 0))]
+            if op in CHOICE_OPS:
+                out.append([args + 4 * (arg + i) for i in range(CHOICE_OPS[op])])
     return out
+
+
+def _slots(data):
+    return [slot for group in _groups(data) for slot in group]
+
+
+def choices(data):
+    """The word offsets of each choice's labels, in button order."""
+    return [[struct.unpack_from('<I', data, slot)[0] for slot in group] for group in _groups(data)]
 
 
 def labels(data):
