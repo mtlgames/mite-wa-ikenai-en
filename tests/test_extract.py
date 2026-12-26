@@ -1,6 +1,4 @@
 """Phase 4: the script holds the game's text exactly, and all of it."""
-import re
-
 import pytest
 
 import edt
@@ -8,17 +6,6 @@ import extract
 import insert
 import textfmt
 from packfile import read_packfile
-
-# two or more kana in a run of Japanese characters: prose or a label, not a stray byte pair
-JAPANESE = re.compile(rb'(?:\x82[\x9f-\xf1]|\x83[\x40-\x96]|[\x88-\x9f\xe0-\xea][\x40-\x7e\x80-\xfc]'
-                      rb'|\x81[\x40-\x49\x5b\x75-\x78]){3,}')
-
-
-def japanese(data):
-    for m in JAPANESE.finditer(data):
-        if sum('぀' <= c <= 'ヿ' for c in m.group().decode('cp932', 'ignore')) >= 2:
-            yield m.start()
-
 
 @pytest.fixture(scope='module')
 def rom():
@@ -93,7 +80,7 @@ def test_all_japanese_is_accounted_for(rom):
             elif textfmt.offsets(entry) is not None:
                 if arc == 'evt_eventlist' or (arc == 'mainlist' and i in extract.MAINLIST):
                     continue
-            stray += [f'{arc} {i} +{at:#x}' for at in japanese(entry)]
+            stray += [f'{arc} {i} +{at:#x}' for at in extract.japanese_runs(entry)]
     assert not stray
 
 
@@ -101,7 +88,7 @@ def test_arm9_japanese_is_accounted_for(rom):
     code = bytes(rom.loadArm9().sections[0].data)
     covered = [(a - extract.ARM9_BASE, a - extract.ARM9_BASE + len(extract.arm9_string(code, a)))
                for a in extract.ARM9_STRINGS]
-    stray = [hex(extract.ARM9_BASE + at) for at in japanese(code)
+    stray = [hex(extract.ARM9_BASE + at) for at in extract.japanese_runs(code)
              if not any(lo <= at < hi for lo, hi in covered)]
     # 0x2030faa is machine code that happens to decode
     assert stray == ['0x2030faa']

@@ -9,7 +9,8 @@ offsets (romdiff.py on the images) say nothing: this compares the built ROM with
 - archive entries: identical, except the ones script/*.json names by slot, the redrawn sheets and the staff roll;
   and every redrawn sheet really is different (it was re-imported);
 - ARM9: same size, and bytes differ only inside tools/arm9_ranges.txt (romdiff.py);
-- icon banner: only the title's text and its CRC.
+- icon banner: only the title's text and its CRC;
+- no Japanese left in the built ROM's text or ARM9 (drawn text is checked in the emulator, phase 8).
 """
 import re
 import sys
@@ -17,11 +18,15 @@ from pathlib import Path
 
 import ndspy.rom
 
+import batches
 import build
+import edt
+import extract
 import gfxsheet
 import insert
 import romdiff
 import staffroll
+import textfmt
 from packfile import Archive
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -79,8 +84,36 @@ def differing(a, b):
     return runs
 
 
+def leftover(rom):
+    """Japanese in the built ROM: any kana or kanji in a text block's strings or a choice label, and any run of two or
+    more kana (extract.japanese_runs) elsewhere in the archives the game shows and in the ARM9."""
+    out = []
+    for fid, data in enumerate(rom.files):
+        name = rom.filenames.filenameOf(fid) or ''
+        arc = name.removeprefix('packfile/').removesuffix('.dat')
+        if not name.startswith('packfile/') or arc in extract.UNUSED:
+            continue
+        for i, entry in enumerate(Archive(data)):
+            if entry[:1] == b'R':  # Nitro graphics
+                continue
+            strings = []
+            if edt.is_edt(entry):
+                strings = list(edt.labels(entry).values())
+                entry = entry[:int.from_bytes(entry[16:20], 'little')]  # code and operands, the labels are above
+            elif textfmt.offsets(entry) is not None and \
+                    (arc == 'evt_eventlist' or arc == 'mainlist' and i in extract.MAINLIST):
+                strings, entry = [textfmt.split_tail(s)[0] for s in textfmt.strings(entry)], b''
+            out += [f'{arc} {i}: {textfmt.decode(s)!r}' for s in strings
+                    if batches.JAPANESE.search(batches.TOKEN.sub('', textfmt.decode(s)))]
+            out += [f'{arc} {i} +{at:#x}' for at in extract.japanese_runs(entry)]
+    code = bytes(rom.loadArm9().sections[0].data)
+    # 0x2030faa is machine code that happens to decode
+    out += [f'arm9 {extract.ARM9_BASE + at:#x}' for at in extract.japanese_runs(code) if at != 0x30faa]
+    return out
+
+
 def main():
-    old = ndspy.rom.NintendoDSRom(build.ORIGINAL.read_bytes())
+    old =ndspy.rom.NintendoDSRom(build.ORIGINAL.read_bytes())
     new = ndspy.rom.NintendoDSRom(build.english())
     if '--ranges' in sys.argv:
         for lo, hi in differing(old.arm9, new.arm9):
@@ -123,6 +156,7 @@ def main():
     a, b = old.iconBanner, new.iconBanner
     if len(a) != len(b) or a[:2] + a[4:0x240] + a[0x840:] != b[:2] + b[4:0x240] + b[0x840:]:
         errors.append('the icon banner differs outside its titles')
+    errors += [f'Japanese left: {where}' for where in leftover(new)]
 
     if errors:
         sys.exit('\n'.join(errors))

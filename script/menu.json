@@ -984,7 +984,7 @@
   "id": "m45.001",
   "box": "photo_story",
   "jp": "誰か[y]助けて…[y][n]骨のきしむような音が[y][n]自分の首から聞こえる。[y][n]今にも[n]ボキッと[n]折れそうで[y]怖い…[x00]",
-  "en": "Someone…[y] help me…[y] A sound like creaking bones[y] is coming from my own neck.[y] It feels like it's about to snap.[y] I'm scared…",
+  "en": "Someone…[y] help me…[y] A sound like creaking bones[y] is coming from my own neck.[y] It feels like it's about to snap at any second.[y] I'm scared…",
   "slots": [
    "m45.001"
   ]
@@ -1344,7 +1344,7 @@
   "id": "m45.041",
   "box": "photo_story",
   "jp": "閉店準備をはじめた[n]新人店員。[y][n]古い型の試遊台を[n]中に入れようとすると、[y][n]まだ、遊びたい…[y]と、[y][n]子供の声が[y][n]聞こえた気がした。[p]電源を落としたはずの[n]画面が、[y]パチンと点く。[y][n]動揺する店員をよそに[y][n]店長は試遊台を[n]元の位置に戻して[y][n]寂しげに[y]つぶやいた。[y][n]このままでいい、[y]と。[x00]",
-  "en": "A new clerk starts closing up the shop.[y] As he goes to bring in an old demo machine,[y] “I still want to play…”[y] He thinks[y] he hears[y] a child say.[p]The screen, which should be switched off,[y] snaps on.[y] Paying no mind to the shaken clerk,[y] the manager puts the machine back where it was[y] and sadly[y] murmurs,[y] “It's fine[y] the way it is.”",
+  "en": "A new clerk starts closing up the shop.[y] He goes to bring in an old demo machine.[y] “I still want to play…”[y] He thinks[y] he hears[y] a child's voice.[p]The screen, which should be switched off,[y] snaps on.[y] Paying no mind to the shaken clerk,[y] the manager puts the machine back where it was[y] and sadly[y] murmurs,[y] “It's fine[y] the way it is.”",
   "slots": [
    "m45.041"
   ]
@@ -1506,7 +1506,7 @@
   "id": "m45.059",
   "box": "photo_story",
   "jp": "私の家の周辺には[y][n]踏切が二つ[y]あります。[y][n]自宅から少し距離が[n]ある踏切は[y]至って[n]普通なのです。[p]でも、[w=64][w=1e]自宅の窓から[n]見える踏切では、[y][n]電車がかなり頻繁に[y][n]急ブレーキを[n]かけるらしいのです。[y][n]その踏切内には、[y][n]人影一つも[y][n]ないはずなのに…[x00]",
-  "en": "Near my house[y] there are two[y] railroad crossings.[y] The one a little farther off[y] is perfectly ordinary.[p]But[w=64][w=1e] at the one I can see from my window,[y] trains very often[y] slam on their brakes, it seems.[y] And yet on that crossing,[y] there can't be[y] a single soul…",
+  "en": "Near my house[y] there are two[y] railroad crossings.[y] The one a little farther off[y] is perfectly ordinary.[p]But[w=64][w=1e] at the one I can see from my window,[y] trains very often[y] slam on their brakes, it seems.[y] And yet on that crossing,[y] there can't be[y] a single person…",
   "slots": [
    "m45.059"
   ]

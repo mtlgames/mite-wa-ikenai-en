@@ -71,6 +71,16 @@ def test_wrap_breaks_at_spaces_and_counts_codes():
     assert layout.width('[x=10]a[col=02]b', 'serif') == 16 + layout.width('ab', 'serif')
 
 
+def test_wrap_is_balanced_so_no_word_is_left_alone():
+    box = layout.BOXES['story']
+    text = 'mm ' * 20 + 'mm.'
+    while len(layout.greedy(text, box.font, box.width)[-1].split()) != 1:
+        text = 'mm ' + text
+    lines = layout.wrap_line(text, box)
+    assert len(lines) == len(layout.greedy(text, box.font, box.width))
+    assert len(lines[-1].split()) > 1 and ' '.join(lines) == text
+
+
 def test_a_clearing_code_is_followed_by_the_two_bytes_it_skips():
     for text in ('a[clr]b', 'a[clr][n]b'):
         assert layout.render(text, 'story') == 'a[clr][n]b'

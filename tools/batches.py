@@ -293,27 +293,41 @@ def problems(entry, en, terms):
     if entry.get("box") in LISTS and len(lines(en)) != len(lines(jp)):  # a reflow joined records: blank rows in game
         out.append(f"list has {len(lines(en))} lines, JP {len(lines(jp))}")
         return out + width_problems(entry, en)
-    return out + width_problems(entry, en) + stub(en, jp)
+    return out + width_problems(entry, en) + stub(en, jp, entry.get("box"))
 
 
 def free(token):
     return token in FREE or token.startswith("[x=")
 
 
-def stub(en, jp=""):
+def shown_pages(en, box):
+    """The lines of each page as the build wraps them; the whole text as one page where the build wraps nothing."""
+    if box in layout.BOXES:
+        try:
+            return [page for _, page in layout.pages(layout.render(en, box))]
+        except ValueError:  # a character the font lacks: problems() reports it
+            pass
+    return [[en]]
+
+
+def stub(en, jp="", box=None):
     """An orphaned last word of a wrapped paragraph ("vũ / trụ."). Not one: a line holding a variable (it draws a
     name or number), punctuation only ("...."), a line after a finished sentence, one not starting lowercase (a cry
     "Huh?", a name, a line under a speaker label), or a fixed layout whose JP last line is as short ("Attack / up")."""
-    shown = [line.strip() for line in lines(re.sub(VARIABLE, "\0", en)) if line.strip()]
-    if len(shown) < 2 or len(shown[-1]) >= STUB:
-        return []
     jp_shown = [line.strip(BLANK) for line in lines(jp) if line.strip(BLANK)]
     if len(jp_shown) > 1 and len(jp_shown[-1]) <= STUB:
         return []
-    last, prev = shown[-1], shown[-2]
-    if "\0" in last or not re.search(r"\w", last) or prev[-1] in ".!?…‼:" or not last[0].islower():
-        return []
-    return [f"stub last line {last!r}"]
+    out = []
+    for page in shown_pages(en, box):
+        text = re.sub(VARIABLE, "\0", "\n".join(page))
+        shown = [line.strip() for line in lines(text) if line.strip()]
+        if len(shown) < 2 or len(shown[-1]) >= STUB:
+            continue
+        last, prev = shown[-1], shown[-2]
+        if "\0" in last or not re.search(r"\w", last) or prev[-1] in ".!?…‼:" or not last[0].islower():
+            continue
+        out.append(f"stub last line {last!r}")
+    return out
 
 
 def index():

@@ -9,6 +9,7 @@ Ids: ev0007.02 (evt_eventlist entry 7, string 2), ch0058.00 (EDT entry 58, label
 entry 45, string 1), a9.2045dbc (ARM9 address).
 """
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -33,6 +34,16 @@ UNUSED = {'kanlist': 'no kanlist path in the ARM9', 'evt_event_test_list': "the 
 # drawn nowhere: the text block of an event that says nothing
 DUMMY = {'ダミーデータです': 'This is dummy data.'}
 FILES = ('story', 'choices', 'menu', 'system')
+JAPANESE = re.compile(rb'(?:\x82[\x9f-\xf1]|\x83[\x40-\x96]|[\x88-\x9f\xe0-\xea][\x40-\x7e\x80-\xfc]'
+                      rb'|\x81[\x40-\x49\x5b\x75-\x78]){3,}')
+
+
+def japanese_runs(data):
+    """Offsets of runs of Japanese characters with two or more kana in them (the middle dot, punctuation that English
+    keeps, is not one): prose or a label, not a stray byte pair."""
+    for m in JAPANESE.finditer(data):
+        if sum('\u3040' <= c <= '\u30ff' and c != '\u30fb' for c in m.group().decode('cp932', 'ignore')) >= 2:
+            yield m.start()
 
 
 def load_rom():

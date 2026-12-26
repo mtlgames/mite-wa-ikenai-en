@@ -15,7 +15,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
   (`tools/staffroll.py`), the DS menu title (`tools/build.py`).
   Phase 7 (insert, fit, check): polish list applied and ticked (`docs/polish.md`), story pass redone,
   `tools/romcheck.py` (the build changes only allowed files, entries and ARM9 ranges, `tools/arm9_ranges.txt`),
-  one command: `tools/check_insert.py`.
+  one command: `tools/check_insert.py`. Phase 7 review findings fixed: balanced wrap (`tools/layout.py`), the stub
+  lint reads wrapped pages, `tools/check.py` also runs lint, `romcheck.py` (with a leftover-Japanese scan of the built
+  ROM) and `boxcheck.py --no-emu`, the three missed polish items applied.
 - **Next:** Phase 8: tour every scene of `tools/debug/scenes.tsv` in the English build, visual-QA verdicts through the
   review agent, `textcover.py`, stress saves.
 - **Not proven yet:** the narrated pages were checked for layout, not by listening that voice and English text stay in

@@ -66,14 +66,28 @@ def width(text, font):
     return total
 
 
-def wrap_line(line, box):
+def greedy(line, font, limit):
     out, now = [], ''
     for word in re.split(r'( +)', line):
-        if now and not word.isspace() and width(now + word, box.font) > box.width:
+        if now and not word.isspace() and width(now + word, font) > limit:
             out.append(now.rstrip(' '))
             now = ''
         now += word
     return out + [now]
+
+
+def wrap_line(line, box):
+    """Balanced wrap: as few lines as the box width gives, at the narrowest width that keeps that count, so no word
+    is left alone on the last line."""
+    rows = len(greedy(line, box.font, box.width))
+    low, high = 1, box.width
+    while rows > 1 and low < high:
+        middle = (low + high) // 2
+        if len(greedy(line, box.font, middle)) > rows:
+            low = middle + 1
+        else:
+            high = middle
+    return greedy(line, box.font, high)
 
 
 def pages(text):

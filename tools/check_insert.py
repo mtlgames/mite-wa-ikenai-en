@@ -2,9 +2,9 @@
 
     python -X utf8 tools/check_insert.py
 
-- check.py: every test (identity, extract, engine, graphics, staff roll) and the text lint with its control codes;
-- romcheck.py: the build changes nothing outside the allowed files, entries and ARM9 ranges, and re-imports every
-  redrawn sheet;
+- check.py: every test (identity, extract, engine, graphics, staff roll), the text lint with its control codes, the
+  box widths, and romcheck.py: the build changes nothing outside the allowed files, entries and ARM9 ranges,
+  re-imports every redrawn sheet and leaves no Japanese;
 - docs/polish.md fully ticked;
 - check_translation.py: the story pass is on the text as it is now.
 """
@@ -28,7 +28,7 @@ def polished():
 
 
 def main():
-    ok = [run('tools/check.py'), run('tools/romcheck.py'), polished(), run('tools/check_translation.py')]
+    ok = [run('tools/check.py'), polished(), run('tools/check_translation.py')]
     print('insert ok' if all(ok) else 'insert: NOT done')
     sys.exit(not all(ok))
 
