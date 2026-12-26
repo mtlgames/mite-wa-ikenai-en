@@ -9,6 +9,7 @@ import re
 from pathlib import Path
 
 import ndspy.rom
+from ndspy import _common
 
 import engine
 import fonts
@@ -25,6 +26,7 @@ from packfile import write_packfile
 ROOT = Path(__file__).resolve().parents[1]
 ORIGINAL = ROOT / 'rom/Mite wa Ikenai.nds'
 OUTPUT = ROOT / 'build/mitehaikenai_en.nds'
+TITLE = 'Mite wa Ikenai\nDimple'  # the DS menu's text for the game
 TIME_UP, NEXT, CURSE, LOCKED = 0x2045dc0, 0x2045e14, 0x2045f3c, 0x2046168
 
 
@@ -50,6 +52,15 @@ def build(changes=None, recompress=False, edit=None):
     if edit:
         edit(rom)
     return ndsrom.save(rom, orig)
+
+
+def banner(data, title):
+    """The ROM's icon banner with title in all six language slots (0x240, 128 UTF-16 units each) and a new CRC."""
+    text = title.encode('utf-16-le')
+    if len(text) > 0xfe:
+        raise ValueError('the banner title does not fit')
+    out = data[:0x240] + text.ljust(0x100, b'\0') * 6 + data[0x840:]
+    return out[:2] + _common.crc16(out[0x20:0x840]).to_bytes(2, 'little') + out[4:]
 
 
 def english(entries=None):
@@ -78,6 +89,7 @@ def english(entries=None):
             raise ValueError('the locked title does not fit its slot')
         code[LOCKED - ARM9_BASE:LOCKED - ARM9_BASE + len(locked)] = locked
         new.arm9 = bytes(code)
+        new.iconBanner = banner(new.iconBanner, TITLE)
         engine.apply(new, {'time_up': system[TIME_UP], 'next': system[NEXT], 'curse': curse.groups()})
 
     return build(changes, edit=edit)

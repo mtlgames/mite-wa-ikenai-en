@@ -130,3 +130,8 @@ def test_the_english_build_changes_no_other_file():
     changed = {old.filenames.filenameOf(i) for i, (a, b) in enumerate(zip(old.files, new.files)) if a != b}
     assert changed == {'packfile/evt_eventlist.dat', 'packfile/evt_imglist.dat', 'packfile/mainlist.dat', 'font/font_tate.NFTR',
                        'font/font_yoko.NFTR', 'font/sjisCode.NFTR'}
+    # the DS menu's text: the six titles and their CRC, not the icon
+    a, b = old.iconBanner, new.iconBanner
+    assert (a[:2], a[4:0x240], a[0x840:]) == (b[:2], b[4:0x240], b[0x840:])
+    assert build.banner(a, 'みてはいけない\nディンプル') == a
+    assert all(b[at:at + 0x100].decode('utf-16-le').rstrip('\0') == build.TITLE for at in range(0x240, 0x840, 0x100))

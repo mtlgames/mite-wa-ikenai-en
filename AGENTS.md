@@ -12,6 +12,10 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 - Debug check: `python -X utf8 tools/debug/check.py [rom]` (every scene, edited saves, viewer; regenerates `work/states/`)
 - Boxes:    `python -X utf8 tools/boxcheck.py` (width gate, 40 s: marker ROM shots against the font tables, English against `tools/layout.py`; `--no-emu` for the text half)
 - Tour:     `python -X utf8 tools/tour.py <rom> --out work/qa/tour SCENE[:FRAMES] ..` (one sheet; test ROMs: `tools/marker.py [--torture|--stress]`)
+- Text:     `python -X utf8 tools/batches.py lint` (all of `script/`); change lines with `batches.py fix FILE.tsv --since none` (`id<TAB>new English`), never by hand in the .json
+- Graphics: `python -X utf8 tools/gfx.py [SHEET ..]` redraws `gfx/*.png`; `tools/staffroll.py --en` renders the credits (the build draws both in)
+- Review:   `python -X utf8 tools/review.py story CHAPTER .. --jobs 14` (after `batches.py chapters`; about 5 minutes, run it in the background; verdicts: `qa_gate.py verdict`)
+- Phase 6 check: `python -X utf8 tools/check_translation.py` (a changed line voids its chapter's verdict until it is reviewed again)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (patch + verify; written in phase 9; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 - Hooks:    `git config core.hooksPath tools/hooks` (once per clone)

@@ -3,7 +3,7 @@
 From `python -X utf8 tools/gfxdump.py` (every RGCN/RCSN/RECN in every archive, 548 renders, contact sheets in
 `work/gfx/dump/`). Id = archive and packfile entry of the tile file (RGCN); its palette and screen/cell entries are
 in `work/gfx/dump/index.tsv`. Formats: standard Nitro NCGR/NCLR/NCSR/NCER/NANR, 4 bpp and 8 bpp, some NCGR with the
-linear (bitmap) flag. Status column is filled in phase 6/7.
+linear (bitmap) flag.
 
 ## Must be redrawn in English
 
@@ -26,14 +26,14 @@ text with tiles that are blank only in the Japanese: `gfxsheet.overlay_screen` p
 | mainlist 39 | ぬりすぎ... | story card |
 | mainlist 42 | でてる... | story card |
 | mainlist 53 | 全てよむ, 次をよむ, もう一回, 次をみる, 写真をみる, もどる, おわる, 読みおわり | button sheet |
-| mainlist 64, 67 | confirm dialog text (本当に...) | render is garbled: find the right screen/tiles first |
+| mainlist 64, 67 | confirm dialog text (本当に...) | 64 本当にいいの？, 67 答えをみたい？ |
 | mainlist 70 | 初期化してもよろしいですか? | |
 | mainlist 73 | はい, いいえ | buttons |
 | mainlist 83 | まだみる..., もうみない | vertical buttons |
-| mainlist 113, 116 | data erase warnings | render is partial: confirm in game |
+| mainlist 113, 116 | data erase warnings | two paragraphs in separate blocks |
 | mainlist 119 | セーブデータを初期化中です... | |
 | mainlist 122 | 初期化中... | |
-| mainlist 138 | small labels beside digits (終 etc.) | check zoomed |
+| mainlist 138 | small labels beside digits (終 etc.) | |
 | mainlist 161 | content warning | boot screen |
 | mainlist 164 | 心霊写真, ノロイの家, オプション, これは? | title menu |
 | mainlist 171 | データの初期化, 操作の説明 | options menu |
@@ -46,7 +46,7 @@ text with tiles that are blank only in the Japanese: `gfxsheet.overlay_screen` p
 | evt_imglist 571, 573 | floor plan: room names, 間取り図, 行きたい場所はどこですか? | |
 | evt_imglist 577 | 終了 | the floor plan's exit splat; missed by the first survey |
 | mainlist 144-148 | the staff roll: job titles, names, submitters | 234 small bitmaps without a file header, so the dump never showed them; drawn by `tools/staffroll.py` at build time (format in its docstring), `tests/test_staffroll.py` |
-| NDS banner | game title | ROM icon banner, not a packfile: phase 7, in `tools/build.py` |
+| NDS banner | game title | the DS menu's text, six language slots; `banner()` in `tools/build.py`. The icon has no text |
 
 Not redrawn: evt_imglist 533 (an earlier 本当に? dialog) and 563 (an earlier floor plan, with 洋室 and LDK) are drafts. No code
 or event refers to them (the table at 0x2046554 lists 557-561; the plan code loads 571, 573 and 577).
@@ -55,8 +55,7 @@ or event refers to them (the table at 0x2046554 lists 557-561; the plan code loa
 
 - mainlist 155, 158: the みてはいけない logo. There is no official English title (D5 keeps the Japanese logo then).
 - Writing inside photos and painted art: street and shop signs (mainlist 888 and the photo set), gravestone
-  inscriptions (732, 790), talismans and ofuda (evt_imglist item icons), wall writing in evt_imglist 19 (decide in
-  phase 6 whether it needs a subtitle).
+  inscriptions (732, 790), talismans and ofuda (evt_imglist item icons), wall writing in evt_imglist 19 (see below).
 - evt_imglist 7 already reads FIN. The 仮 ("placeholder") stamps on some rooms look unused.
 - samplesList and testlist art is SDK sample or test data.
 

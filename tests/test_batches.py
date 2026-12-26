@@ -1,5 +1,6 @@
 """tools/batches.py: the parts fitted to this game (story order, codes, box fit) and the merge path."""
 import json
+import re
 
 import batches
 import pytest
@@ -22,6 +23,18 @@ def test_every_story_event_starts_in_the_room_its_place_names():
             if e['jp'].startswith('[n]') and f'＜＜{jp}＞＞' in e['jp'][:40]:
                 seen += batches.place(e).endswith(en)
     assert seen > 100
+
+
+def test_a_line_shared_by_several_events_names_no_room_of_its_own():
+    """One text shows in up to 67 events, in different rooms: a room the Japanese leaves out would be wrong in most."""
+    rooms = {'hallway': '廊下', 'kitchen': '台所|キッチン', 'bedroom': '寝室', 'bathroom': '風呂|洗面|トイレ|浴室',
+             'stairs': '階段', 'entryway': '玄関', 'entrance': '玄関', 'dining': 'ダイニング|食堂', 'basement': '地下'}
+    shared = [e for e in batches.ordered() if len({slot.split('.')[0] for slot in e['slots']}) > 1]
+    assert len(shared) > 30
+    for e in shared:
+        for en, jp in rooms.items():
+            named = re.search(rf'\b{en}\b', e['en'], re.I)
+            assert not named or re.search(jp, e['jp']), f'{e["id"]}: {en}'
 
 
 @pytest.mark.parametrize('jp, en, word', [

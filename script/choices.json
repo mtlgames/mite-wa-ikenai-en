@@ -367,7 +367,7 @@
   "id": "ch0822.00",
   "box": "choice",
   "jp": "反対する",
-  "en": "Object",
+  "en": "Disapprove",
   "slots": [
    "ch0822.00"
   ]
@@ -376,7 +376,7 @@
   "id": "ch0822.03",
   "box": "choice",
   "jp": "賛成する",
-  "en": "Agree",
+  "en": "Approve",
   "slots": [
    "ch0822.03"
   ]

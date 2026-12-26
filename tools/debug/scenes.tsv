@@ -24,6 +24,7 @@ photo_congrats	0x2007d00=1	900
 photo_whisper	0x2007d00=1	600
 time_up	0x2007d00=1	400
 photolist	0x2007d00=1	600
+photolist_locked	0x2007d00=1	600
 bonuslist	0x2007d00=1	600
 photoviewer	0x2007d00=1	600
 photo50	0x2007d00=1	600

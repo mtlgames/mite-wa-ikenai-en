@@ -109,6 +109,8 @@ for bit = 0x76 + 100, 0x76 + 107 do
   BONUS[at] = (BONUS[at] or 0) + 2 ^ (bit % 8)
 end
 SCENES.photolist = { call = { 0x2021d6c, 0 }, flag = 0x204c66c, save = ALL_SOLVED }
+-- the same with photos 2-9 and on unsolved: their titles are masked
+SCENES.photolist_locked = { call = { 0x2021d6c, 0 }, flag = 0x204c66c, save = { [9] = 1, [22] = 0xc0 } }
 SCENES.bonuslist = { call = { 0x2021d6c, 1 }, flag = 0x204c66c, save = BONUS }
 -- picking a title opens the photo's viewer (viewerEx.c)
 SCENES.photoviewer = { call = { 0x200a52c, 0 }, flag = 0x204c544, save = ALL_SOLVED }

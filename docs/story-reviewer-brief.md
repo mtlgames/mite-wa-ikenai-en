@@ -19,6 +19,9 @@ Codes: `[n]` new line, `[p]` page turn, `[y]` the voice waits, `[w=..]` pause, `
 ## Rulings already made (don't report them)
 Yukari says "Onii-chan"; Mom "honey"/"sweetie" or nothing; Dad "son". Labels `Me:`, `Yukari:`, `Mom:`, `Dad:`, `Woman:`, `???:`.
 Masked places ("O Prefecture", "T*kyo Tower"). Past tense for narration. Katakana voices in capitals.
+Counts and codes are checked by tests (`[y]` pauses match line by line, characters exist in the fonts): judge words only.
+Two engine strings look odd on purpose: `a9.2046168` (`・・・・・・・・`) is the dotted line shown for a photo not solved yet, and
+`a9.2045f3c` needs its `[col=02]..[col=0f]` part, which the build turns into the red word of the curse.
 
 ## Judge, across the whole chapter
 - Continuity: setups, callbacks and references back are kept and worded alike; who knows what stays coherent; nothing gives
