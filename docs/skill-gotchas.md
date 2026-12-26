@@ -29,3 +29,6 @@ One line each: the skill reference file it belongs in, then the fact.
 - emulator-qa.md §Hooks: DeSmuME with skipped rendering leaves the last frame undrawn (black `final.png`, false smoke failure): draw a few frames before stopping, and use `--smoke` only on runs that cannot end on a fade.
 - emulator-qa.md §Text coverage: an EMU slot shared by several projects makes a 6-minute tour take 13; chain nothing behind it that needs no emulator.
 - emulator-qa.md §Visual QA: to show that text keeps pace with a voice nobody can hear, play the same scenes on both ROMs and compare their length in frames (`tools/voicecheck.py`).
+- emulator-qa.md §Agent playtest: a warp into one event leaves story progress unset, so later rooms never fire and playtesters cover almost nothing. Set the game's own progress (a save plus a patch of the current-step function, `tools/lua/story.lua`) instead.
+- graphics.md §Edit and re-import: 4x6 misc-fixed draws m, w and N as the same shape as H; use 8 px Helvetica, or draw 5 px m and w.
+- pipeline.md §Release: a `release/` line in .gitignore also ignores `docs/release/`; keep the zip's README elsewhere.
