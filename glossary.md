@@ -48,7 +48,8 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | バターガール加藤 | Butter Girl Kato | | quiz choice, step 81 | Katou |
 
 ## Rooms and places
-Room headings `＜＜...＞＞` become `<<...>>` in title case. The house plan drawing uses the same names.
+Room headings `＜＜...＞＞` become `<<...>>` in title case. The house plan drawing uses the same names, except
+`Bath` and `Hall`, whose cells on the drawing are too small for the full word (16 and 24 px).
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
 | 自分の部屋＞＞ | <<My Room>> | | heading; prose: my room | |
@@ -207,7 +208,7 @@ the reader sees at once what it is, and that it is masked. Where only a letter i
 - みてはいけない inside the text (photos 5, 49, 79, 100): photo 100 names the game, so “Mite wa Ikenai”; elsewhere translate it ("things you must not see").
 
 ### Masked and blanked words
-- ××県××市 = "XX City, XX Prefecture"; ××くん = "XX-kun"; 午前×時頃 = "around X a.m." (step 7). × is not in the fonts.
+- ××県××市 = "XX City, XX Prefecture"; ××くん = plain "XX" in the newsreader's English, "XX-kun" elsewhere; 午前×時頃 = "around X a.m." (step 7). × is not in the fonts.
 - 鬼○米英 (photo 58) = "the Anglo-American d*vils". Letters for people: Ｓ子 = S-ko, Ｋ君 = K-kun, Ａ君 = A-kun, Ｍちゃん = M-chan, Ｋさん = K-san, ＡとＨ = A and H.
 - Letters only: Ａ港 = Port A, Ｎ小学校 = N Elementary School, Ｋ村 = K Village, Ｓ区 = S Ward, Ｍ線 = the M Line, Ｍ沢ダム = M Dam.
 - Tokyo names that are not masked keep their usual English: Hamamatsucho, Shiba Park, Shinjuku, Ginza Line, Gaienmae, Musashi-Sakai, Keio Line, Inokashira-dori, Sangenjaya, Setagaya, Shibuya, Otemachi, Edo Castle; Hideyoshi Toyotomi, the Hojo clan, Lord Kira.

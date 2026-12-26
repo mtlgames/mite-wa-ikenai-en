@@ -289,6 +289,9 @@ def card_blue(s):
     path = {'mainlist_0027': [(22, 20), (55, 60), (90, 95), (85, 140), (92, 178)],
             'mainlist_0030': [(15, 15), (40, 55), (75, 85), (100, 125), (118, 160), (128, 190)]}[s.name]
     cv2.polylines(zone, [np.array(path)], False, 1, 66)
+    if s.name == 'mainlist_0027':  # the two dots of the second letter stand out to the right, over the face
+        dots = [(98, 76), (112, 69), (128, 69), (130, 92), (120, 100), (120, 117), (102, 117)]
+        cv2.fillPoly(zone, [np.array(dots)], 1)
     rgb = s.rgb[s.px]
     bright = rgb.max(-1) > 34
     inpaint(s, grow(zone.astype(bool) & bright, 2) & (cv2.dilate(zone, np.ones((5, 5))) > 0), 5)
@@ -421,7 +424,7 @@ def content_warning(s):
 @sheet('mainlist_0164')
 def title_menu(s):
     label(s, (0, 128, 136, 64), [['Ghost Photos']], 30)
-    label(s, (0, 192, 128, 64), [['Cursed House']], 30)
+    label(s, (0, 192, 128, 64), [['The Cursed House'], ['The Cursed', 'House']], 30)
     label(s, (144, 168, 96, 48), [['Options']], 26)
     label(s, (144, 216, 96, 40), [["What's This?"]], 24)
 
@@ -466,15 +469,16 @@ def command_icons(s):
 
 # ---- how-to pictures (192 x 144, 8 bpp) ----
 
-def caption(s, old, box, text, align='l'):
-    """Grey letters with a dark red shadow; old: the rectangle of the Japanese caption."""
-    x, y, w, h = old
-    rgb = s.rgb[s.px]
-    mask = np.zeros(s.px.shape, bool)
-    part = rgb[y:y + h, x:x + w]
-    mask[y:y + h, x:x + w] = (part.min(-1) > 62) & (part.min(-1) < 190) & (part.max(-1) - part.min(-1) < 60) | \
-        (part[..., 0] > 40) & (part[..., 1] < 22)
-    inpaint(s, grow(mask, 1), 3)
+def caption(s, old, box, text, align='l', clean=True):
+    """Grey letters with a dark red shadow; old: the rectangle of the Japanese caption, painted over if clean."""
+    if clean:
+        x, y, w, h = old
+        rgb = s.rgb[s.px]
+        mask = np.zeros(s.px.shape, bool)
+        part = rgb[y:y + h, x:x + w]
+        mask[y:y + h, x:x + w] = (part.min(-1) > 62) & (part.min(-1) < 190) & (part.max(-1) - part.min(-1) < 60) | \
+            (part[..., 0] > 40) & (part[..., 1] < 22)
+        inpaint(s, grow(mask, 1), 3)
     ink = paragraph([text], 'serif', 18, align)
     on = place(ink, box, s.px.shape) > 0
     s.px[np.roll(on, (1, 1), (0, 1)) | np.roll(on, 1, 0)] = s.nearest(np.array([[70., 14, 14]]))[0]
@@ -501,12 +505,34 @@ def howto_zoom(s):
 
 @sheet('mainlist_0811', 'mainlist_0814', 'mainlist_0817', 'mainlist_0820')
 def howto_buttons(s):
-    old, box, text = {'mainlist_0811': ((92, 128, 100, 16), (89, 126, 103, 18), 'Command Button'),
-                      'mainlist_0814': ((0, 96, 101, 16), (2, 95, 98, 18), 'Zoom Button'),
-                      'mainlist_0817': ((94, 74, 98, 16), (94, 73, 98, 18), 'Paint Button'),
-                      'mainlist_0820': ((0, 19, 101, 13), (2, 12, 92, 18), 'Give Up Button')}[s.name]
-    caption(s, old, box, text)
+    old, other, box, text = {
+        'mainlist_0811': ((92, 128, 100, 16), 'mainlist_0814', (89, 126, 103, 18), 'Command Button'),
+        'mainlist_0814': ((0, 97, 101, 13), 'mainlist_0820', (2, 95, 80, 18), 'Zoom Button'),
+        'mainlist_0817': ((92, 76, 100, 16), 'mainlist_0820', (94, 73, 98, 18), 'Paint Button'),
+        'mainlist_0820': ((0, 19, 101, 18), 'mainlist_0817', (2, 12, 92, 18), 'Give Up Button')}[s.name]
+    uncover(s, old, Sheet(other))
+    caption(s, old, box, text, clean=False)
     give_up_icon(s, 84, 31)
+
+
+def uncover(s, old, other):
+    """Take what the Japanese caption hid from the sheet of another button: the same picture, its caption elsewhere."""
+    x, y, w, h = old
+    new = other.rgb[other.old]
+    if s.name == 'mainlist_0811':  # the round button wears the colour of the chosen tool: bring it to this sheet's
+        shown = np.s_[110:127, 81:104]
+        a = np.c_[new[shown].reshape(-1, 3), np.ones(17 * 23)]
+        fit = np.linalg.lstsq(a, s.rgb[s.old][shown].reshape(-1, 3), rcond=None)[0]
+        cell = np.s_[110:140, 81:111]
+        new[cell] = np.clip(np.c_[new[cell].reshape(-1, 3), np.ones(30 * 30)] @ fit, 0, 255).reshape(30, 30, 3)
+    else:  # the chosen button has a white icon and white corners
+        top = {'mainlist_0820': 31, 'mainlist_0817': 57, 'mainlist_0814': 83}[s.name]
+        cell = new[top:top + 24, 84:108]
+        cell[1:-1, 1:-1][cell[1:-1, 1:-1].min(-1) > 130] = (246, 238, 238)
+        rows, cols = np.indices((24, 24))
+        edge = np.minimum(rows, 23 - rows), np.minimum(cols, 23 - cols)
+        cell[(np.minimum(*edge) == 0) & (edge[0] < 6) & (edge[1] < 7)] = (255, 255, 255)
+    s.px[y:y + h, x:x + w] = s.nearest(new[y:y + h, x:x + w])
 
 
 @sheet('mainlist_0176')
@@ -524,29 +550,38 @@ def howto_dialogue(s):
 
 @sheet('mainlist_0179')
 def howto_map(s):
-    for box in ((20, 76, 26, 16), (42, 106, 24, 14), (4, 44, 18, 14)):
-        x, y, w, h = box
+    for box in ((20, 76, 26, 16), (42, 106, 24, 14)):
         erase(s, box, lambda p: s.rgb[p].sum(-1) < 330)
+    light = s.rgb[s.px].sum(-1)  # the left end lies in shadow: ink is what is darker than the paper above it
+    floor = np.zeros(s.px.shape, bool)
+    floor[46:58, 8:22] = light[46:58, 8:22] < .85 * np.median(light[41:45, 8:22], 0)
+    inpaint(s, grow(floor, 1), 3)
     brown = s.nearest(np.array([[60., 26, 10]]))[0]
     write(s, (12, 76, 42, 16), ['Bedroom'], 'small', brown)
     write(s, (43, 106, 22, 14), ['Hall'], 'small', brown)
     write(s, (12, 44, 24, 14), ['Floor'], 'small', brown)
-    exit_splat(s, (82, 34, 30, 40), (72, 34, 46, 34), rgb=True)
+    splat = Sheet('evt_imglist_0577')  # the same splash, 58 px further left and 25 px higher
+    clean_splat(splat, 0)
+    ys, xs = np.nonzero(grow(splat.px != splat.old, 1)[:, :64] & (splat.px[:, :64] > 0))
+    s.px[ys + 25, xs + 58] = s.nearest(splat.rgb[splat.px[ys, xs]])
+    exit_splat(s, (72, 34, 46, 34))
 
 
-def exit_splat(s, old, box, rgb=False):
+def clean_splat(s, x):
+    """Take the white letters and their shadow off a splash of blood; its rim and pink shine stay."""
+    box = (x + 25, 10, 27, 32)
+    inside = distance(s.old == 0)[10:42, x + 25:x + 52] > 5
+
+    def letters(p):
+        c = s.rgb[p]
+        return (c[..., 1] > 50) & (c[..., 0] - c[..., 1] < 70) | (c[..., 0] < 75) & inside
+    body = np.bincount(s.old[s.old > 0]).argsort()[::-1][:3]
+    body = [c for c in body if 75 <= s.rgb[c][0] < 130]  # the flat red, not its rim or shine
+    erase(s, box, letters, grow=1, donor=lambda p: np.isin(p, body))
+
+
+def exit_splat(s, box):
     """White letters on a splash of blood."""
-    x, y, w, h = old
-    colours = s.rgb[s.px]
-    letters = np.zeros(s.px.shape, bool)
-    part = colours[y:y + h, x:x + w]
-    letters[y:y + h, x:x + w] = part[..., 1] > 50
-    if rgb:
-        inpaint(s, grow(letters, 1), 3)
-    else:
-        body = np.bincount(s.old[s.old > 0]).argsort()[::-1][:3]
-        body = [c for c in body if 60 < s.rgb[c][0] < 130]  # the flat red, not its rim or shine
-        erase(s, old, lambda p: s.rgb[p][..., 1] > 50, grow=1, donor=lambda p: np.isin(p, body))
     cover = place(brush(['Exit'], 19), box, s.px.shape)
     base = s.rgb[s.px]
     dark = grow(cover > .4, 1)
@@ -559,7 +594,8 @@ def exit_splat(s, old, box, rgb=False):
 @sheet('evt_imglist_0577')
 def map_exit(s):
     for x in (0, 64):
-        exit_splat(s, (x + 25, 10, 24, 32), (x + 17, 14, 42, 26))
+        clean_splat(s, x)
+        exit_splat(s, (x + 17, 14, 42, 26))
 
 
 @sheet('mainlist_0823')
@@ -575,11 +611,17 @@ def howto_confirm(s):
         x, y, w, h = box
         black, red, pale, dark = (s.nearest(np.array([c]))[0] for c in
                                   ([0., 0, 0], [170., 10, 25], [225., 150, 145], [15., 0, 0]))
-        part = s.rgb[s.px[y - 3:y + h + 2, x - 3:x + w + 3]]
+        around = np.s_[y - 6:y + h + 6, x - 7:x + w + 7]
+        part = s.rgb[s.px[around]]
         # the red glow, its pink edge and the dark hole, not the flames or the paper
-        old = (part[..., 1] < 75) | (abs(part[..., 1] - part[..., 2]) < 22) & (part[..., 0] - part[..., 1] > 24)
-        old[4:-4, 1:-1] = True
-        s.px[y - 3:y + h + 2, x - 3:x + w + 3][old] = black
+        old = (part[..., 1] < 60) | (part[..., 0] - part[..., 1] > 24) & (part[..., 1] - part[..., 2] < 8)
+        cross = np.array([[0, 1, 0], [1, 1, 1], [0, 1, 0]], np.uint8)
+        old = cv2.morphologyEx(old.astype(np.uint8), cv2.MORPH_OPEN, cross)
+        _, parts, stats, _ = cv2.connectedComponentsWithStats(old, connectivity=4)
+        hole = (parts == 1 + stats[1:, cv2.CC_STAT_AREA].argmax()).astype(np.uint8)
+        rim, _ = cv2.findContours(hole, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_NONE)
+        old = cv2.drawContours(hole, rim, -1, 1, cv2.FILLED).astype(bool)  # one hole, nothing left inside it
+        s.px[around][old] = black
         ink = place(brush([text], 20), box, s.px.shape)
         away = distance(ink > .5)
         s.px[(away > 0) & (away <= 2.9)] = red
@@ -633,10 +675,13 @@ def floor_plan(s):
              ((174, 114, 44, 14), ['Dining Room'], (166, 112, 58, 18), 'small', {}),
              ((78, 154, 46, 14), ['Floor Plan'], (77, 153, 54, 16), 'sans', {})]
     if basement:
-        rooms += [((144, 43, 30, 12), ['Basement'], (143, 43, 32, 12), 'tiny', dict(shadow=12)),
+        rooms += [((144, 43, 30, 12), ['Basement'], (143, 43, 32, 12), 'tiny', {}),
                   ((178, 54, 22, 11), ['Bedroom'], (164, 64, 36, 10), 'tiny', {})]
     else:
         rooms.append(((156, 50, 24, 13), ['Bedroom'], (146, 48, 46, 16), 'small', {}))
+    # the closets' small mark (押): the same rows a little further right are bare, shelf line included
+    s.px[81:89, 40:47] = s.old[81:89, 47:54]
+    s.px[82:88, 96:102] = s.old[82:88, 102:108]
     s.px[67:77, 102:122] = 12  # the stairs' hatching runs through the label: plain paper there
     for old, lines, box, font, extra in rooms:
         erase(s, old, lambda p: (p > 0) & (p <= 8), grow=1, donor=lambda p: p >= 9)

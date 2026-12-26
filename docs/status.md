@@ -12,7 +12,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   (`tools/boxcheck.py`, `docs/boxes.tsv`).
   Phase 6 (translation): all 1348 entries (`tools/batches.py`), batch reviews (`docs/reviews.tsv`), story pass
   (`tools/review.py`, verdicts in `work/qa/story/`), 37 redrawn sheets (`tools/gfx.py`, `gfx/`), the staff roll
-  (`tools/staffroll.py`), the DS menu title (`tools/build.py`).
+  (`tools/staffroll.py`), the DS menu title (`tools/build.py`). The harness review's findings are fixed (leftover
+  strokes, `The Cursed House` on the title menu, button frames under the how-to captions, closet marks on the plan).
 - **Next:** Phase 7.
   - `docs/polish.md`: 84 Minor findings from the story pass (chapter 9 has two rounds in it, so some repeat). Judge each
     one, tick it, change the line with `batches.py fix`. A changed line voids its chapter's verdict: run

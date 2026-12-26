@@ -4,8 +4,8 @@ The user's rulings on scope, style and trade-offs, newest last. Read before aski
 decision replaces one, mark the old one "replaced by D<n>" instead of deleting it. Binding term spellings live in
 `glossary.md`; this file holds the why.
 
-D1-D9 are the owner's standing answers, given in the run's prompt. D11-D14 were chosen by the agent under D6, not
-asked: the owner may overrule them.
+D1-D9 are the owner's standing answers, given in the run's prompt. D11-D17 and D19 were chosen by the agent under
+D6, not asked: the owner may overrule them.
 
 | # | Date | Question | Options offered | Decision and reason |
 |---|---|---|---|---|
@@ -26,5 +26,5 @@ asked: the owner may overrule them.
 | D15 | 2026-12-26 | How the family addresses the nameless narrator | "Bro", "Big Brother", "Onii-chan" | Yukari: "Onii-chan" (as D1 keeps honorifics; one form from teasing to dying). Mom: "honey"/"sweetie", often dropped. Dad: "son" |
 | D16 | 2026-12-26 | Submitters and masked places | unmask, keep the letters | Masked as in the original: "A.T., O Prefecture", "T*kyo Tower" |
 | D17 | 2026-12-26 | Drawn text | keep the brush style, plain font | Brush lettering (Kaushan Script) in the original's ink, glow and place; small labels in a pixel font. The title logo stays Japanese (survey, phase 1) |
-| D18 | 2026-12-26 | Review agent | the skill's default, the harness's | `antigravity:gemini-4-neon-high`, set by the harness prompt |
+| D18 | 2026-12-26 | Review agent | the skill's default, the harness's | Same as D8: `antigravity:gemini-4-neon-high`, repeated in the harness prompt |
 | D19 | 2026-12-26 | Staff roll names | leave Japanese, romanize | Romanized, as D3 asks for English credits. Characters were read by matching the game's brush font; readings are the usual ones, so a person's own spelling may differ (least sure: Ryuta Taniya, Haibin Gong, the narrator Ryoei, Eisai Hirata, Taekuzu Misu) |
