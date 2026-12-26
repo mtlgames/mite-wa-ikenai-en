@@ -1129,7 +1129,7 @@
   "id": "ev0019.05",
   "box": "story",
   "jp": "何となくラジオをつけたら、ニュース[n]が流れていた。[p][w=28]「地域ニュースをお伝えします」[p]「今日午前×時頃、××県××市の交[n]　差点で交通事故がありました」[p]「この事故により会社員の××さんの[n]　長男、××くん１０歳が亡くなりま[n]　した」[p][w=28]・・・え？[p]××さんって母さんの知り合いでいな[n]かったっけ・・・[p]朝からいないのは、この事故のせいか[n]もしれない。[p]１０歳か・・・やるせなさすぎる。[p][spd=05]・・・・・・[spd1][p]ニュースが終わったようなのでラジオ[n]のスイッチを切った。[wc][x00]",
-  "en": "I switched on the radio for no real reason. The news was on.[p][w=28]“And now for the local news.”[p]“A traffic accident occurred around X a.m. today at a crossing in XX City, XX Prefecture.”[p]“XX, the ten-year-old son of office worker XX, was killed.”[p][w=28]…What?[p]XX-san… Isn't that someone Mom knows?[p]Maybe that accident was why she'd been out since morning.[p]Ten years old… That's just heartbreaking.[p][spd=05]……[spd1][p]The news seemed to be over, so I switched off the radio.[wc]",
+  "en": "I switched on the radio for no real reason. The news was on.[p][w=28]“And now for the local news.”[p]“A traffic accident occurred around X a.m. today at a crossing in XX City, XX Prefecture.”[p]“XX, the ten-year-old son of office worker XX, was killed.”[p][w=28]…What?[p]XX-san… Isn't that someone Mom knows?[p]Maybe that accident is why she's been out since morning.[p]Ten years old… That's just heartbreaking.[p][spd=05]……[spd1][p]The news seemed to be over, so I switched off the radio.[wc]",
   "slots": [
    "ev0019.05"
   ]
@@ -1192,7 +1192,7 @@
   "id": "ev0027.04",
   "box": "story",
   "jp": "妹「あれ、お兄ちゃんが出迎えなんて[n]　　珍しいね」[p][w=3c]母さんから聞いた事の次第をなるべく[n]やわらげて伝えた。[p][w=3c]妹「うそっ！？　大丈夫・・なの！？[n]　　・・・あ、あたしも病院行って来[n]　　ようかな・・・」[p]僕「いや、ダメだ」[p]妹「どうして！？　お兄ちゃんは心配[n]　　じゃないの！？」[p]僕「心配に決まってるだろ。でも父さ[n]　　んと母さんが様子を見に行ってる[n]　　んだ。僕らは待ってればいい」[p]妹「でも・・・」[p][w=28]僕「大丈夫だって、少し体調崩しただ[n]　　けで大したことないさ」[p]僕「父さん達が帰ってくるまで部屋で[n]　　待ってよう」[p]妹「・・・うん」",
-  "en": "Yukari: “Huh? You came to the door to meet me? That's a first, Onii-chan.”[p][w=3c]I told her what I'd heard from Mom, as gently as I could.[p][w=3c]Yukari: “No way!? Is she… okay!? …M-Maybe I should go to the hospital, too…”[p]Me: “No. You stay here.”[p]Yukari: “Why!? Aren't you worried, Onii-chan!?”[p]Me: “Of course I'm worried. But Mom and Dad have gone to see how she is. All we have to do is wait.”[p]Yukari: “But…”[p][w=28]Me: “She'll be fine. She's just a little under the weather, it's nothing serious.”[p]Me: “Let's wait in our rooms until Mom and Dad get back.”[p]Yukari: “…Okay.”",
+  "en": "Yukari: “Huh? You came to the door to meet me? That's a first, Onii-chan.”[p][w=3c]I told her what I'd heard from Mom, as gently as I could.[p][w=3c]Yukari: “No way!? Is she… okay!? …M-Maybe I should go to the hospital, too…”[p]Me: “No. You stay here.”[p]Yukari: “Why!? Aren't you worried, Onii-chan!?”[p]Me: “Of course I'm worried. But Mom and Dad have gone to see how she is. All we have to do is wait.”[p]Yukari: “But…”[p][w=28]Me: “She'll be fine. She's just a little under the weather. It's nothing serious.”[p]Me: “Let's wait in our rooms until Mom and Dad get back.”[p]Yukari: “…Okay.”",
   "slots": [
    "ev0027.04"
   ]
@@ -1201,7 +1201,7 @@
   "id": "ev0027.05",
   "box": "story",
   "jp": "ユカリが帰ってきてから２時間くらい[n]経っただろうか。[p]まだ父さん達から連絡はない。[p]何でもないといいんだが・・・[p][w=3c]ふと本棚にある写真集が気になった。[p][w=14][spd=00][n]　　　　「夏目ナナ写真集」[spd1][p][spd=0f]・・・・・・[spd1]フムフム・・・",
-  "en": "It must have been about two hours since Yukari came home.[p]Still no word from Mom and Dad.[p]I hope it's nothing…[p][w=3c]My eye fell on a photo book on my shelf.[p][w=14][spd=00][n][c]“Nana Natsume Photo Book”[spd1][p][spd=0f]……[spd1]Well, well…",
+  "en": "It must have been about two hours since Yukari came home.[p]Still no word from Mom and Dad.[p]I hope it's nothing…[p][w=3c]My eye fell on a photo book on my shelf.[p][w=14][spd=00][n][c]“Nana Natsume Photo Book”[spd1][p][spd=0f]……[spd1]Mmm-hmm…",
   "slots": [
    "ev0027.05"
   ]
@@ -1219,7 +1219,7 @@
   "id": "ev0027.07",
   "box": "story",
   "jp": "父「ただいま」[p]妹「おばあちゃん、大丈夫なの！？」[p]父「ああ、ちょっと体調が崩れただけ[n]　　だって。命に別状は無いよ」[p]妹「良かった・・・」[p]ユカリは安心して力が抜けたのか、そ[n]の場に座り込み泣きだした。[p]父「何でもないんだ、心配する事はな[n]　　いよ。母さんも付き添ってくれて[n]　　いるし大丈夫だ」[p]妹「・・・うん」",
-  "en": "Dad: “I'm home.”[p]Yukari: “Is Grandma okay!?”[p]Dad: “Yeah. They say she was just feeling a bit unwell. Her life's not in danger.”[p]Yukari: “Thank goodness…”[p]Yukari must have gone weak with relief. She sank to the floor and started to cry.[p]Dad: “It's nothing. No need to worry. Your mom is staying with her, so she'll be fine.”[p]Yukari: “…Okay.”",
+  "en": "Dad: “I'm home.”[p]Yukari: “Is Grandma okay!?”[p]Dad: “Yeah. They say she was just feeling a bit unwell. It's nothing life-threatening.”[p]Yukari: “Thank goodness…”[p]Yukari must have gone weak with relief. She sank to the floor and started to cry.[p]Dad: “It's nothing. No need to worry. Your mom is staying with her, so she'll be fine.”[p]Yukari: “…Okay.”",
   "slots": [
    "ev0027.07"
   ]
@@ -1309,7 +1309,7 @@
   "id": "ev0039.00",
   "box": "story",
   "jp": "[n]　　　　[col=04][spd=00]＜＜自分の部屋＞＞[spd1][col=00][p]ふと、目が覚めてしまった。[p]時計を見ると深夜２時を指している。[p]のどが渇いたな。[w=1e]冷蔵庫になにかあっ[n]たかな？",
-  "en": "[n][c][col=04][spd=00]<<My Room>>[spd1][col=00][p]For some reason, I woke up.[p]The clock said two in the morning.[p]I was thirsty.[w=1e] I wonder if there's anything in the fridge.",
+  "en": "[n][c][col=04][spd=00]<<My Room>>[spd1][col=00][p]I suddenly woke up.[p]The clock said two in the morning.[p]I was thirsty.[w=1e] I wonder if there's anything in the fridge.",
   "slots": [
    "ev0039.00"
   ]
@@ -1789,7 +1789,7 @@
   "id": "ev0083.11",
   "box": "story",
   "jp": "[w=28]妹「[spd=05]あれっ・・・消えちゃった[spd1]」[p]僕「やっぱり・・・今のは座敷童子っ[n]　　てやつじゃないのか・・・？」[p]妹「[spd=05]エッ・・・やだ・・・ビックリし[n]　　ちゃってあんな事・・・」[spd1][p]僕「・・・大丈夫さ。あの子だって分[n]　　かってくれるだろう」[p][w=28]妹「そうだといいんだけど・・・」[p]僕「それじゃ寝るからな」[p]妹「うん、おやすみなさい・・・」",
-  "en": "[w=28]Yukari: “[spd=05]Huh…? He's gone.[spd1]”[p]Me: “Wait… Wasn't that one of those zashiki-warashi…?”[p]Yukari: “[spd=05]What…? Oh no… I was so startled, I went and did that…”[spd1][p]Me: “…It's all right. I'm sure he'll understand.”[p][w=28]Yukari: “I hope so…”[p]Me: “Well, I'm going back to sleep.”[p]Yukari: “Okay. Good night…”",
+  "en": "[w=28]Yukari: “[spd=05]Huh…? He's gone.[spd1]”[p]Me: “Wait… Wasn't that one of those zashiki-warashi…?”[p]Yukari: “[spd=05]What…? Oh no… I just got startled and yelled…”[spd1][p]Me: “…It's all right. I'm sure he'll understand.”[p][w=28]Yukari: “I hope so…”[p]Me: “Well, I'm going back to sleep.”[p]Yukari: “Okay. Good night…”",
   "slots": [
    "ev0083.11"
   ]
@@ -1979,7 +1979,7 @@
   "id": "ev0107.00",
   "box": "story",
   "jp": "[n]　　　　[col=04][spd=00]＜＜自分の部屋＞＞[spd1][col=00][p][w=3c]最近家族の様子がおかしいのが気にな[n]る。[p]怒りっぽいというより・・・気が狂っ[n]たようになる。[p]それも急に・・・発作的な感じだ。[p]誰か１人だけというのならともかく、[n]家族全員というのは何だろう・・・[p][w=28]環境が変わったせいだろうか・・・[p]今日は何も起こらないといいんだが。",
-  "en": "[n][c][col=04][spd=00]<<My Room>>[spd1][col=00][p][w=3c]My family's been acting strange lately, and it worries me.[p]It's not that they're short-tempered… It's more like they go insane.[p]And all of a sudden, too… like some kind of fit.[p]If it were just one of them, maybe. But the whole family? What could it be…?[p][w=28]Is it because of the change of surroundings…?[p]I just hope nothing happens today.",
+  "en": "[n][c][col=04][spd=00]<<My Room>>[spd1][col=00][p][w=3c]My family's been acting strange lately, and it worries me.[p]It's not that they're short-tempered… It's more like they lose their minds.[p]And all of a sudden, too… like some kind of fit.[p]If it were just one of them, maybe. But the whole family? What could it be…?[p][w=28]Is it because of the change of surroundings…?[p]I just hope nothing happens today.",
   "slots": [
    "ev0107.00"
   ]
@@ -2217,7 +2217,7 @@
   "id": "ev0123.01",
   "box": "story",
   "jp": "[spd=03]そうか・・・[w=1e]熱出して寝込んだんだっ[n]け。[spd1][p]母「大丈夫？　[w=1e]でも・・・何か風邪と[n]　　は違うみたいね」[p]妹「そうよね・・・[w=1e]お兄ちゃん、引き[n]　　こもってるし」[p]たしかに・・・[w=1e]普通の風邪にしてはだ[n]るすぎる・・・[p]母「とにかく、ゆっくり休むしかない[n]　　わね」[p]妹「お兄ちゃん、安静にね」",
-  "en": "[spd=03]Oh, right…[w=1e] I came down with a fever and ended up in bed.[spd1][p]Mom: “Are you all right?[w=1e] But… it doesn't seem like a cold, does it?”[p]Yukari: “Yeah, really…[w=1e] I mean, Onii-chan's a total shut-in.”[p]They had a point…[w=1e] I felt much too weak for an ordinary cold…[p]Mom: “Well, all you can do is get plenty of rest.”[p]Yukari: “Take it easy, Onii-chan!”",
+  "en": "[spd=03]Oh, right…[w=1e] I came down with a fever and ended up in bed.[spd1][p]Mom: “Are you all right?[w=1e] But… it doesn't seem like a cold, does it?”[p]Yukari: “Yeah, really…[w=1e] I mean, Onii-chan's a total shut-in.”[p]True…[w=1e] I felt much too weak for an ordinary cold…[p]Mom: “Well, all you can do is get plenty of rest.”[p]Yukari: “Take it easy, Onii-chan!”",
   "slots": [
    "ev0123.01"
   ]
@@ -2290,7 +2290,7 @@
   "id": "ev0135.00",
   "box": "story",
   "jp": "[n]　　　　[col=04][spd=00]＜＜自分の部屋＞＞[spd1][col=00][p]ふと、目が覚めてしまった。[p]時計を見ると、まだ朝７時ぐらいだ。[p]また寝ようと思ったけど、急にトイレ[n]に行きたくなった。",
-  "en": "[n][c][col=04][spd=00]<<My Room>>[spd1][col=00][p]For some reason, I woke up.[p]I looked at the clock. It was still only about seven in the morning.[p]I was going to go back to sleep, but all of a sudden I needed the bathroom.",
+  "en": "[n][c][col=04][spd=00]<<My Room>>[spd1][col=00][p]I suddenly woke up.[p]I looked at the clock. It was still only about seven in the morning.[p]I was going to go back to sleep, but all of a sudden I needed the bathroom.",
   "slots": [
    "ev0135.00"
   ]
@@ -2811,7 +2811,7 @@
   "id": "ev0199.03",
   "box": "story",
   "jp": "[spd=02]ここは・・・僕の部屋・・・[p]今のは・・・[spd1][p][w=3c]？「誰かァー　タスケテーェ！！」[wc2][n][w=28][spd=02]声は窓の外から聞こえた。[spd1][p]？「[spd=00]見るなああぁあ！　[spd1]のろ・・・・[n]　　呪われるゾーッ！！」[wait][x00]",
-  "en": "[spd=02]This is… my room…[p]Then what was that…?[spd1][p][w=3c]???: “Somebodyyy! HELP MEEE!!”[wc2][n][w=28][spd=02]The voice came from outside the window.[spd1][p]???: “[spd=00]Don't loooook! [spd1]Cur…… You'll be cuuursed!!”[wait]",
+  "en": "[spd=02]This is… my room…[p]Then what was that…?[spd1][p][w=3c]???: “Somebodyyy! HELP MEEE!!”[wc2][n][w=28][spd=02]The voice came from outside the window.[spd1][p]???: “[spd=00]Don't loooook! [spd1]You'll be cu…… You'll be cuuursed!!”[wait]",
   "slots": [
    "ev0199.03"
   ]
@@ -3283,7 +3283,7 @@
   "id": "ev0207.42",
   "box": "story",
   "jp": "妹「大丈夫。寝たふりするくらいだか[n]　　ら、ただ眠いだけよ。だよね、お[n]　　兄ちゃん？」[p]母「そうだったの？　じゃあ、ご飯食[n]　　べちゃってちょうだい。お昼から[n]　　用事があるのよ」[p]妹「はーい。いただきま～す」[p]僕「・・・い、いただきます」[p][spd=05]・・・・・・[spd1][p][spd=03]おいしい。[spd1][p][spd=05]・・・・・・[spd1][p]妹「えっ！？　お、お兄ちゃん、なん[n]　　で泣いてるの！？」[p]母「大丈夫？　具合悪いの？」[p]僕「[spd=05]・・・[spd1][w=14]ん、大丈夫。ごめん」[p]元に戻った・・・のかな。[p]夢じゃないかとも思ったが、ユカリに[n]目をぐりっとされて痛かったし、母さ[n]んの料理もおいしい。[p]妹「ホントに大丈夫？？　お兄ちゃん[n]　　が泣いてるのなんて小学校以来で[n]　　びっくりだよ」[p]僕「[spd=05]・・・[spd1][w=1e]余計なこと言うな」[p]母「無理しないでよ」[p]僕「大丈夫だって」[p]母「そう、ならいいんだけど」[p]そう言うと少し安心したみたいだ。[p]神妙な顔つきでこっちを見てた父さん[n]もテレビに向き直ってる。[wc][x00]",
-  "en": "Yukari: “He's fine. He was even playing possum, so he's just sleepy. Right, Onii-chan?”[p]Mom: “Oh, is that all? Then eat up, you two. We have things to do this afternoon.”[p]Yukari: “Okaaay. Let's eat!”[p]Me: “…L-let's eat.”[p][spd=05]……[spd1][p][spd=03]It's good.[spd1][p][spd=05]……[spd1][p]Yukari: “Whaaat!? O-Onii-chan, why are you crying!?”[p]Mom: “Are you all right? Do you feel sick?”[p]Me: “[spd=05]…[spd1][w=14]No, I'm fine. Sorry.”[p]Everything was back to normal… I think.[p]I wondered if it was a dream, but Yukari's jab in the eye had hurt, and Mom's cooking tasted good.[p]Yukari: “Are you really okay?? I haven't seen you cry since, like, elementary school!”[p]Me: “[spd=05]…[spd1][w=1e]Nobody asked you.”[p]Mom: “Don't push yourself, honey.”[p]Me: “I said I'm fine.”[p]Mom: “Well, if you're sure…”[p]With that, she seemed to relax a little.[p]Dad had been watching me with a grave look, but now he turned back to the TV, too.[wc]",
+  "en": "Yukari: “He's fine. He was even playing possum, so he's just sleepy. Right, Onii-chan?”[p]Mom: “Oh, is that all? Then eat up, you two. We have things to do this afternoon.”[p]Yukari: “Okaaay. Let's eat!”[p]Me: “…L-let's eat.”[p][spd=05]……[spd1][p][spd=03]It's good.[spd1][p][spd=05]……[spd1][p]Yukari: “Whaaat!? O-Onii-chan, why are you crying!?”[p]Mom: “Are you all right? Do you feel sick?”[p]Me: “[spd=05]…[spd1][w=14]No, I'm fine. Sorry.”[p]Everything was back to normal… I think.[p]I wondered if it was a dream, but Yukari's jab in the eye had hurt, and Mom's cooking tasted good.[p]Yukari: “Are you really okay? You scared me—I haven't seen you cry since, like, elementary school!”[p]Me: “[spd=05]…[spd1][w=1e]Nobody asked you.”[p]Mom: “Don't push yourself, honey.”[p]Me: “I said I'm fine.”[p]Mom: “Well, if you're sure…”[p]With that, she seemed to relax a little.[p]Dad had been watching me with a grave look, but now he turned back to the TV, too.[wc]",
   "slots": [
    "ev0207.42"
   ]
@@ -3319,7 +3319,7 @@
   "id": "ev0207.46",
   "box": "story",
   "jp": "僕「ユカリの人形な、[w=28]みんなを守って[n]　　くれたんだ」[p]妹「へ？」[p]僕「僕の身代わりになってくれたんだ[n]　　よ」[p]妹「[spd=05]・・・・・・[spd1]」[wc2][n]ユカリはうつむいてしまった。[p]ユカリ達は何があったか覚えてないか[n]ら、意味がわからないか。[p][w=1e]えーと・・・[p]妹「・・・そうなんだ」[p]適当に言い繕う前にユカリが顔をあげ[n]て言った。[p]妹「そっか。よくわかんないけど、あ[n]　　たし達とお兄ちゃんを助けてくれ[n]　　たんだね」[p]僕「あ・・・うん、まぁ・・・」[p]妹「大丈夫！　お兄ちゃんが真顔でこ[n]　　んな冗談言わないのは分かってる[n]　　から！」[p][spd=05]・・・[spd1]それにしても受け入れが早すぎ[n]る気がする・・・[p]やはり将来が少し心配だ・・・[p]妹「かわいそうだけど、そういうこと[n]　　なら褒めてあげたいよ」[p]妹「ありがと、話してくれて。じゃあ[n]　　あの子はちゃんと供養してあげな[n]　　いとね」[p]僕「死ぬほど礼を言っておいてくれ」[p]妹「うん、わかった！」[wc][x00]",
-  "en": "Me: “Your doll…[w=28] She protected us all.”[p]Yukari: “Huh?”[p]Me: “She took my place.”[p]Yukari: “[spd=05]……[spd1]”[wc2][n]Yukari hung her head.[p]She and the others don't remember what happened. It can't make any sense to her.[p][w=1e]Um…[p]Yukari: “…Oh. Okay.”[p]Before I could smooth it over, Yukari looked up and spoke.[p]Yukari: “Okay. I don't really get it, but she saved the rest of us, and you too, right?”[p]Me: “Uh… yeah, well…”[p]Yukari: “It's fine! I know you wouldn't joke about this with a straight face!”[p][spd=05]…[spd1]Still, she accepted that way too fast…[p]I really am a little worried about her future…[p]Yukari: “I feel sorry for her, but if that's what happened, I want to tell her she did great.”[p]Yukari: “Thanks for telling me. I'll have to give her a proper memorial service, then.”[p]Me: “Thank her a million times for me.”[p]Yukari: “Okay, got it!”[wc]",
+  "en": "Me: “Your doll…[w=28] She protected us all.”[p]Yukari: “Huh?”[p]Me: “She took my place.”[p]Yukari: “[spd=05]……[spd1]”[wc2][n]Yukari hung her head.[p]She and the others don't remember what happened. It can't make any sense to her.[p][w=1e]Um…[p]Yukari: “…Oh. I see.”[p]Before I could smooth it over, Yukari looked up and spoke.[p]Yukari: “Okay. I don't really get it, but she saved the rest of us, and you too, right?”[p]Me: “Uh… yeah, well…”[p]Yukari: “It's fine! I know you wouldn't joke about this with a straight face!”[p][spd=05]…[spd1]Still, she accepted that way too fast…[p]I really am a little worried about her future…[p]Yukari: “I feel sorry for her, but if that's what happened, I want to tell her she did great.”[p]Yukari: “Thanks for telling me. I'll have to give her a proper memorial service, then.”[p]Me: “Thank her a million times for me.”[p]Yukari: “Okay, got it!”[wc]",
   "slots": [
    "ev0207.46"
   ]
@@ -3508,7 +3508,7 @@
   "id": "ev0209.01",
   "box": "story",
   "jp": "[n]　　　　[sp][col=04][spd=00]＜＜妹の部屋＞＞[spd1][col=00][p]ここはユカリの部屋。[p]僕の部屋は隣で、引越してきてからは[n]朝早くから片付けをしているようだ。",
-  "en": "[n][c][col=04][spd=00]<<Yukari's Room>>[spd1][col=00][p]This is Yukari's room.[p]Mine is next door. She's been up since early morning, unpacking.",
+  "en": "[n][c][col=04][spd=00]<<Yukari's Room>>[spd1][col=00][p]Yukari's room.[p]Mine was next door, and ever since we moved in she'd been up early unpacking.",
   "slots": [
    "ev0209.01"
   ]
@@ -3725,7 +3725,7 @@
   "id": "ev0249.06",
   "box": "story",
   "jp": "[clr][n]妹「う・・・あれ、お兄ちゃん・・・[n]　　あ・・・寝てたみたい・・・」[p]僕「なんかこの部屋臭わないか？」[p]妹「え、うそ？　・・・う～ん、ずっ[n]　　と部屋にいるから分からないよ」[p]妹「この間キレイにしたばっかりなの[n]　　になぁ・・・」[p][w=3c]確かに見た感じ汚れてるように見えな[n]いのだが・・・",
-  "en": "[clr]Yukari: “Nn… Huh? Onii-chan…? Oh… Guess I fell asleep…”[p]Me: “Doesn't this room smell kind of funny?”[p]Yukari: “Huh, seriously? …Hmm, I've been in here the whole time, so I can't tell.”[p]Yukari: “But I only just cleaned it the other day…”[p][w=3c]It was true that the room didn't look dirty, but…",
+  "en": "[clr]Yukari: “Nn… Huh? Onii-chan…? Oh… Guess I fell asleep…”[p]Me: “Doesn't this room smell kind of funny?”[p]Yukari: “Huh, seriously? …Hmm, I've been in here the whole time, so I can't tell.”[p]Yukari: “But I only just cleaned it the other day…”[p][w=3c]True, the room didn't look dirty, but…",
   "slots": [
    "ev0249.06"
   ]
@@ -3806,7 +3806,7 @@
   "id": "ev0269.01",
   "box": "story",
   "jp": "[n]　　　　[sp][col=04][spd=00]＜＜妹の部屋＞＞[spd1][col=00][p][w=28]妹「・・・うるさい！」[p][w=28]僕の顔を見るなり怒鳴ってきた。[p][w=28]妹「うるさいな！！　勝手に・・・[w=1e]勝[n]　　手に入ってくるな！！　早く出て[n]　　行け！！」[p][w=28]いきなりどうしたんだろうか・・・[p]目は虚ろで、生気を感じられない。[p][w=28]妹「出てい・・・け・・」[p]体に力が入らないのか、ベッドに倒れ[n]こんだ。[p][w=28]妹「・・・・」[p]妹「・・・・あ、お兄ちゃん？　おは[n]　　よう・・・」[p]僕「おい、大丈夫か？」[p]妹「・・・大丈夫？」[p]僕「覚えてないのか？　さっき部屋か[n]　　ら出歩いていたけど・・・」[p]妹「えっ・・・目が覚めたらお兄ちゃ[n]　　んが・・・」[p]僕「急に怒鳴りつけられたし・・・」[p]妹「本当に・・・？」[p][spd=05]・・・・・・[spd1][p]妹「・・・やだ・・・怖いよ・・・」[p]僕「・・・父さん達に話しに行こう」[p]妹「・・・うん」",
-  "en": "[n][c][col=04][spd=00]<<Yukari's Room>>[spd1][col=00][p][w=28]Yukari: “…Shut up!”[p][w=28]She started yelling the moment she saw my face.[p][w=28]Yukari: “Shut up!! Don't…[w=1e] don't just walk in here!! Get out of here!!”[p][w=28]What had gotten into her all of a sudden…?[p]Her eyes were empty. There was no life in them.[p][w=28]Yukari: “Get… out…”[p]The strength seemed to drain out of her, and she collapsed onto the bed.[p][w=28]Yukari: “……”[p]Yukari: “……Oh, Onii-chan? Good morning…”[p]Me: “Hey, are you okay?”[p]Yukari: “…Okay?”[p]Me: “You don't remember? You were wandering around outside your room just now…”[p]Yukari: “Huh…? I woke up, and you were here…”[p]Me: “And you suddenly started yelling at me…”[p]Yukari: “Really…?”[p][spd=05]……[spd1][p]Yukari: “…No… I'm scared…”[p]Me: “…Let's go and tell Mom and Dad.”[p]Yukari: “…Okay.”",
+  "en": "[n][c][col=04][spd=00]<<Yukari's Room>>[spd1][col=00][p][w=28]Yukari: “…Shut up!”[p][w=28]She started yelling the moment she saw my face.[p][w=28]Yukari: “Shut up!! Don't…[w=1e] don't just walk in here!! Get out of here!!”[p][w=28]What had gotten into her all of a sudden…?[p]Her eyes were empty. There was no life in them.[p][w=28]Yukari: “Get… out…”[p]The strength seemed to drain out of her, and she collapsed onto the bed.[p][w=28]Yukari: “……”[p]Yukari: “…Oh, Onii-chan? Good morning…”[p]Me: “Hey, are you okay?”[p]Yukari: “…Okay?”[p]Me: “You don't remember? You were wandering around outside your room just now…”[p]Yukari: “Huh…? I woke up, and you were here…”[p]Me: “And you suddenly started yelling at me…”[p]Yukari: “Really…?”[p][spd=05]……[spd1][p]Yukari: “…No… I'm scared…”[p]Me: “…Let's go and tell Mom and Dad.”[p]Yukari: “…Okay.”",
   "slots": [
    "ev0269.01"
   ]
@@ -3949,7 +3949,7 @@
   "id": "ev0289.05",
   "box": "story",
   "jp": "僕「何だよ！　せっかく拾ってきてあ[n]　　げたのに！」[p]妹「[spd=05]・・・う・・う・・・[spd1]」[p]大声を出したらユカリは泣き始めてし[n]まった。[p]でも今回はユカリが悪い。[p]・・・他の部屋に行こう。",
-  "en": "Me: “What's that for!? I went and picked it up for you!”[p]Yukari: “[spd=05]…Uh… uhh…[spd1]”[p]I'd raised my voice, and now Yukari was crying.[p]But this time it was her own fault.[p]…I'll go to another room.",
+  "en": "Me: “What's that for!? I went and picked it up for you!”[p]Yukari: “[spd=05]…Sniff… sniff…[spd1]”[p]I'd raised my voice, and now Yukari was crying.[p]But this time it was her own fault.[p]…I'll go to another room.",
   "slots": [
    "ev0289.05",
    "ev0289.10"
@@ -4242,7 +4242,7 @@
   "id": "ev0345.06",
   "box": "story",
   "jp": "妹「[spd=05]・・・[spd1][w=14]何勝手に入ってるの？」[p]僕「あぁ・・・ごめん。[w=1e]それよりなん[n]　　だ、このゲーム」[p]妹「[spd=05]・・・[spd1]この間買ったホラーゲーム[n]　　よ。[w=1e]・・・何か？」[p]僕「ひどいゲームだな。会話はおかし[n]　　いし、選択肢に殺すだの殺さない[n]　　だの・・・」[p]妹「[spd=05]・・・[spd1]お兄ちゃんも殺されたいの[n]　　かしら？」[p]僕「・・・は？」[p]妹「勝手に部屋に入って、勝手にゲー[n]　　ム始めて、それでつまらないだな[n]　　んて・・・」[p][spd=05]・・・・・・[spd1][p]・・・しまった、[w=1e]確かに今回は僕がと[n]ても良くないことをしてる気がする。[p]誰だって自分の好きなことを馬鹿にさ[n]れたら、気分が悪くなる・・・[p]僕「[spd=05]・・・[spd1]そうだな[w=1e]・・・ごめん」[p]妹「・・・出てってよ・・・」",
-  "en": "Yukari: “[spd=05]…[spd1][w=14]Who said you could come in here?”[p]Me: “Oh… Sorry.[w=1e] But never mind that, what's with this game?”[p]Yukari: “[spd=05]…[spd1]It is a horror game I bought the other day.[w=1e] …What about it?”[p]Me: “It's awful. The dialogue makes no sense, and all the choices are 'kill' or 'don't kill'…”[p]Yukari: “[spd=05]…[spd1]Would you like to be killed too, Onii-chan?”[p]Me: “…Huh?”[p]Yukari: “You come into my room without asking. You start my game without asking. And then you call it boring…”[p][spd=05]……[spd1][p]…Crap.[w=1e] I think I really am in the wrong this time.[p]Nobody likes having something they love made fun of…[p]Me: “[spd=05]…[spd1]You're right.[w=1e] …Sorry.”[p]Yukari: “…Get out…”",
+  "en": "Yukari: “[spd=05]…[spd1][w=14]Who said you could come in here?”[p]Me: “Oh… Sorry.[w=1e] But never mind that, what's with this game?”[p]Yukari: “[spd=05]…[spd1]It is a horror game I bought the other day.[w=1e] …What about it?”[p]Me: “It's awful. The dialogue is weird, and all the choices are 'kill' or 'don't kill'…”[p]Yukari: “[spd=05]…[spd1]Would you like to be killed too, Onii-chan?”[p]Me: “…Huh?”[p]Yukari: “You come into my room without asking. You start my game without asking. And then you call it boring…”[p][spd=05]……[spd1][p]…Crap.[w=1e] I think I really am in the wrong this time.[p]Nobody likes having something they love made fun of…[p]Me: “[spd=05]…[spd1]You're right.[w=1e] …Sorry.”[p]Yukari: “…Get out…”",
   "slots": [
    "ev0345.06"
   ]
@@ -4606,7 +4606,7 @@
   "id": "ev0393.08",
   "box": "story",
   "jp": "後ろを振り返らないで、脇目も振らず[n]出口へと駆け出した。",
-  "en": "Without a glance behind me, without a glance to either side, I ran for the exit.",
+  "en": "I didn't look back or to either side—I just ran for the exit.",
   "slots": [
    "ev0393.08"
   ]
@@ -5289,7 +5289,7 @@
   "id": "ev0741.05",
   "box": "story",
   "jp": "まだ少し思いつめたような顔をしたま[n]ま父さんは出て行った。[wc][x00]",
-  "en": "Dad left, still looking a little haunted.[wc]",
+  "en": "Dad left, still looking a little troubled.[wc]",
   "slots": [
    "ev0741.05"
   ]
@@ -5325,7 +5325,7 @@
   "id": "ev0741.09",
   "box": "story",
   "jp": "母「・・・あら、気絶しちゃったみた[n]　　い」[p]父「・・・仕方無い。こういうのは体[n]　　に覚えさせないとだめだからな」",
-  "en": "Mom: “…Oh my, he seems to have fainted.”[p]Dad: “…Can't be helped. This kind of thing has to be learned the hard way.”",
+  "en": "Mom: “…Oh my, he seems to have fainted.”[p]Dad: “…Can't be helped. Some lessons only stick if they hurt.”",
   "slots": [
    "ev0741.09"
   ]
@@ -5593,7 +5593,7 @@
   "id": "ev0809.02",
   "box": "story",
   "jp": "[n][sp]　　　　　[col=04][spd=00]＜＜台所＞＞[spd1][col=00][p][w=3c]母「うーん、無いわねぇ～」[p]・・・・・",
-  "en": "[n][c][col=04][spd=00]<<Kitchen>>[spd1][col=00][p][w=3c]Mom: “Hmm, there's nothing here…”[p]……",
+  "en": "[n][c][col=04][spd=00]<<Kitchen>>[spd1][col=00][p][w=3c]Mom: “Hmm, I can't find anything…”[p]……",
   "slots": [
    "ev0809.02"
   ]
@@ -5919,7 +5919,7 @@
   "id": "ev0863.03",
   "box": "story",
   "jp": "　[n]　　　　[col=04][spd=00]＜＜ダイニング＞＞[spd1][col=00][p]僕「起こしてきたよ」[p]母「まだ寝てたの？」[p]僕「いや、死体の真似してた」[p]母「あらあら」[p]妹「お兄ちゃん、ぜ～んぜん驚かない[n]　　んだもん。つまらないよ」[p]僕「あたりまえだ。母さんもう新聞読[n]　　んだ？」[p]母「あ、そうそう。近所の遺体安置所[n]　　から１人の遺体が無くなったみた[n]　　いなの」[p]妹「どういうこと？」[p]母「誰かが持ち出したんじゃないかっ[n]　　て話みたいよ？」[p]妹「黒魔術かな・・・」[p]僕「おまえな・・・」[p]母「原因までは分からないけど、なく[n]　　なったのは中高生ぐらいの女性の[n]　　遺体らしいの」[p]僕「ユカリと同じくらいか・・・」[p]妹「もう。そんな言い方しないでよ」[p]母「あ、ごめんなさいね。食事中なの[n]　　に」[p]僕「おばあちゃんのお見舞いはいつ出[n]　　発？」[p]母「ご飯の片付けが終わったらすぐ出[n]　　るわ。声掛けるから待っててね」[p]部屋で待ってるか。",
-  "en": "[n][c][col=04][spd=00]<<Dining Room>>[spd1][col=00][p]Me: “I got her up.”[p]Mom: “Was she still asleep?”[p]Me: “No, she was pretending to be a corpse.”[p]Mom: “Oh dear.”[p]Yukari: “Onii-chan wasn't scared at aaall. It's no fun.”[p]Me: “Of course I wasn't. Mom, have you read the paper yet?”[p]Mom: “Oh, that's right. It says a body has gone missing from the morgue near here.”[p]Yukari: “Like, how?”[p]Mom: “It sounds like they think someone took it.”[p]Yukari: “Maybe for black magic…”[p]Me: “Oh, come on…”[p]Mom: “They don't know why, but the body that's gone is a girl's, junior high or high school age.”[p]Me: “About the same as Yukari, then…”[p]Yukari: “Hey! Don't put it like that!”[p]Mom: “Oh, I'm sorry. And while we're eating, too.”[p]Me: “When do we leave to see Grandma?”[p]Mom: “As soon as I've cleared the dishes. I'll call you, so just wait until then, okay?”[p]Guess I'll wait in my room.",
+  "en": "[n][c][col=04][spd=00]<<Dining Room>>[spd1][col=00][p]Me: “I got her up.”[p]Mom: “Was she still asleep?”[p]Me: “No, she was pretending to be a corpse.”[p]Mom: “Oh dear.”[p]Yukari: “Onii-chan wasn't scared at aaall. It's no fun.”[p]Me: “Of course I wasn't. Mom, have you read the paper yet?”[p]Mom: “Oh, that's right. It says a body has gone missing from the morgue near here.”[p]Yukari: “Like, how?”[p]Mom: “It sounds like they think someone took it.”[p]Yukari: “Maybe for black magic…”[p]Me: “Oh, come on…”[p]Mom: “They don't know why, but the missing body is a girl's, junior high or high school age.”[p]Me: “About the same as Yukari, then…”[p]Yukari: “Hey! Don't put it like that!”[p]Mom: “Oh, I'm sorry. And while we're eating, too.”[p]Me: “When do we leave to see Grandma?”[p]Mom: “As soon as I've cleared the dishes. I'll call you, so just wait until then, okay?”[p]Guess I'll wait in my room.",
   "slots": [
    "ev0863.03"
   ]
@@ -5946,7 +5946,7 @@
   "id": "ev0875.01",
   "box": "story",
   "jp": "[n]　　　　[col=04][spd=00]＜＜ダイニング＞＞[spd1][col=00][p]父さんと母さんがテレビを見ている。[p]大食いの特集のようだ。[p]父「おはよう。ん・・・ユカリは何で[n]　　泣いているんだ？」[p][w=28]ユカリの部屋での出来事を話した。[wc2][n][w=3c]父「ははは、まさか。お兄ちゃんの勘[n]　　違いだよ」[p]母「ほんとね。今までそんなこと一度[n]　　もなかったわよ」[p]妹「もしかしてお兄ちゃん、あたしの[n]　　ことからかったの！？」[p][w=28]父「まぁ落ち着きなさい。お兄ちゃん[n]　　はここのところ色々あって疲れて[n]　　るんだろう」[p]母「そうねぇ。ゆっくり休みなさい」",
-  "en": "[n][c][col=04][spd=00]<<Dining Room>>[spd1][col=00][p]Mom and Dad were watching TV.[p]It looked like a special on competitive eating.[p]Dad: “Morning. Hm… Why is Yukari crying?”[p][w=28]I told them what had happened in Yukari's room.[wc2][w=3c]Dad: “Ha ha ha, oh, come on. You must be mistaken, son.”[p]Mom: “He's right. She's never done anything like that before.”[p]Yukari: “Wait, Onii-chan, were you just messing with me!?”[p][w=28]Dad: “Now, calm down. Your brother's had a lot going on lately. He must be tired.”[p]Mom: “You're right, dear. Get plenty of rest, honey.”",
+  "en": "[n][c][col=04][spd=00]<<Dining Room>>[spd1][col=00][p]Mom and Dad were watching TV.[p]It looked like a special on competitive eating.[p]Dad: “Morning. Hm… Why is Yukari crying?”[p][w=28]I told them what had happened in Yukari's room.[wc2][w=3c]Dad: “Ha ha ha, come now. You must be mistaken, son.”[p]Mom: “He's right. She's never done anything like that before.”[p]Yukari: “Wait, Onii-chan, were you just messing with me!?”[p][w=28]Dad: “Now, calm down. Your brother's had a lot going on lately. He must be tired.”[p]Mom: “You're right, dear. Get plenty of rest, honey.”",
   "slots": [
    "ev0875.01"
   ]
@@ -5955,7 +5955,7 @@
   "id": "ev0875.02",
   "box": "story",
   "jp": "今までは余程の事が無いと父さん達に[n]相談しなかった。[p]それだから相談したときは２人とも真[n]剣に聞いてくれていたのだが・・・[p][spd=05]・・・・・・[spd1][p]なんか・・・やけ食いしたくなってき[n]た・・・",
-  "en": "I'd never gone to my parents with a problem unless it was something really serious.[p]That was why, when I did, they'd always taken me seriously…[p][spd=05]……[spd1][p]I kind of… feel like stuffing my face now…",
+  "en": "I'd never gone to my parents with a problem unless it was something serious.[p]That was why, when I did, they'd always really listened to me…[p][spd=05]……[spd1][p]I kind of… feel like stuffing my face now…",
   "slots": [
    "ev0875.02"
   ]
@@ -5982,7 +5982,7 @@
   "id": "ev0887.02",
   "box": "story",
   "jp": "[n]　　　　[col=04][spd=00]＜＜ダイニング＞＞[spd1][col=00][p]僕「何見てるの？」[p]母「ん？　ただのニュース番組よ。[w=3c]今[n]　　日はこんなに暑いからどこの海水[n]　　浴場もいっぱいねぇ」[p]僕「これじゃ全然泳げなさそうだな。[n]　　[w=28]プールもどうせ混んだだろうし、[n]　　ユカリもバカだなぁ」[p]母「何言ってるの、どこにも出かけな[n]　　いアンタがおかしいのよ。たまに[n]　　は外出なさい！」[p]僕「いや・・・怒らなくても・・・」[p][w=5a]母「そういえば・・・Ｔ君っていたわ[n]　　ね」[p]僕「Ｔ君？」[p]母「ほら、一緒に海に行ったけど溺れ[n]　　ちゃって[spd=0a]・・・[spd1][w=1e]５歳位だったから[n]　　覚えてないかしらね」[p][w=1e]僕「覚えてないなぁ・・・[w=28]もしかして[n]　　Ｔ君じゃなくて、Ｓ君じゃないか[n]　　な？」[p]母「あぁ～[spd=0a]・・・[spd1][w=28]そうそう！　もう何[n]　　年も前だから忘れちゃうわね」[p][w=3c]僕「まぁ僕は家でゆっくりしてるよ」[p]母「[spd=05]・・・・・・[spd1]」",
-  "en": "[n][c][col=04][spd=00]<<Dining Room>>[spd1][col=00][p]Me: “What are you watching?”[p]Mom: “Hm? Oh, just the news.[w=3c] It's so hot today, every beach is packed.”[p]Me: “Doesn't look like there's any room to swim.[w=28] The pool must've been crowded too. Yukari's an idiot for going.”[p]Mom: “What are you talking about? You're the strange one, never going anywhere. Get out of the house once in a while!”[p]Me: “Okay, okay… You don't have to get mad…”[p][w=5a]Mom: “That reminds me… There was a boy named T-kun, wasn't there?”[p]Me: “T-kun?”[p]Mom: “You know, he came to the beach with us, and he drowned[spd=0a]…[spd1][w=1e] You were about five, so you probably don't remember…”[p][w=1e]Me: “I don't…[w=28] Are you sure it was T-kun? Not S-kun?”[p]Mom: “Ohhh[spd=0a]…[spd1][w=28] Yes, that's it! It was so many years ago, it's easy to forget.”[p][w=3c]Me: “Well, I'm going to take it easy at home.”[p]Mom: “[spd=05]……[spd1]”",
+  "en": "[n][c][col=04][spd=00]<<Dining Room>>[spd1][col=00][p]Me: “What are you watching?”[p]Mom: “Hm? Oh, just the news.[w=3c] It's so hot today, every beach is packed.”[p]Me: “Doesn't look like there's any room to swim.[w=28] The pool must be packed too. Yukari's an idiot for going.”[p]Mom: “What are you talking about? You're the weird one, never going anywhere. Get out of the house once in a while!”[p]Me: “Okay, okay… You don't have to get mad…”[p][w=5a]Mom: “That reminds me… There was a boy named T-kun, wasn't there?”[p]Me: “T-kun?”[p]Mom: “You know, he came to the beach with us, and he drowned[spd=0a]…[spd1][w=1e] You were about five, so you probably don't remember…”[p][w=1e]Me: “I don't…[w=28] Are you sure it was T-kun? Not S-kun?”[p]Mom: “Ohhh[spd=0a]…[spd1][w=28] Yes, that's it! It was so many years ago, it's easy to forget.”[p][w=3c]Me: “Well, I'm going to take it easy at home.”[p]Mom: “[spd=05]……[spd1]”",
   "slots": [
    "ev0887.02"
   ]
@@ -6010,7 +6010,7 @@
   "id": "ev0895.01",
   "box": "story",
   "jp": "[n]　　　　[col=04][spd=00]＜＜ダイニング＞＞[spd1][col=00][p]部屋には異臭が漂っている。[p]何かが腐ったような臭いだ・・・[p][w=28]僕「父さん、何なのこの臭い！？」[p]父「臭い？　何言ってるんだ？」[p]僕「何言ってるって・・・ゲホゲホ」[p]父「ふざけてないで勉強でもしてろ！[n]　　お前は最近オンラインゲームばか[n]　　りやってるらしいじゃないか」[p]僕「まぁ・・・」[p]父「そんな事じゃ良い大学に行ける訳[n]　　ないだろうが・・・」[p][w=28]父さんは臭いに全く気が付いていない[n]様子だ・・・[p][w=28]頭が痛くなってきた。[p]他の部屋へ行こう・・・",
-  "en": "[n][c][col=04][spd=00]<<Dining Room>>[spd1][col=00][p]There was a foul smell in the room.[p]It smelled like something rotten…[p][w=28]Me: “Dad, what is that smell!?”[p]Dad: “Smell? What are you talking about?”[p]Me: “What am I talking about…? Cough, cough!”[p]Dad: “Quit fooling around and go study! I hear all you do lately is play online games.”[p]Me: “Well…”[p]Dad: “You'll never get into a good college that way…”[p][w=28]Dad didn't seem to notice the smell at all…[p][w=28]My head was starting to hurt.[p]I'll go to another room…",
+  "en": "[n][c][col=04][spd=00]<<Dining Room>>[spd1][col=00][p]There was a foul smell in the room.[p]It smelled like something rotten…[p][w=28]Me: “Dad, what is that smell!?”[p]Dad: “Smell? What are you talking about?”[p]Me: “What am I talking about…? Koff, koff…”[p]Dad: “Quit fooling around and go study! I hear all you do lately is play online games.”[p]Me: “Well…”[p]Dad: “You'll never get into a good college that way…”[p][w=28]Dad didn't seem to notice the smell at all…[p][w=28]My head was starting to hurt.[p]I'll go to another room…",
   "slots": [
    "ev0895.01"
   ]
@@ -6263,7 +6263,7 @@
   "id": "ev0971.03",
   "box": "story",
   "jp": "妹「懐かしいでしょ～。片付けしてた[n]　　ら出てきたの。どこ行っちゃった[n]　　のかと思ってたよ」[p]母「ほんと、懐かしいわね。この子で[n]　　遊んでた頃は２人ともまだかわい[n]　　かったわね」[p]妹「ひど～い！　今だってかわいいで[n]　　しょ！」[p]母「ふふ、冗談よ」[p]妹「でも本当によく遊んだよね～。お[n]　　兄ちゃんも覚えてるでしょ？」[p]僕「・・・あ、うん」[p]なんとなく相槌を打ったものの、人形[n]のことよりも、２人がいつも通りな事[n]がなによりうれしかった。[p]妹「でも・・・ごめんね。もう、壊れ[n]　　ちゃったね・・・」[p]母「もうずっと昔のものだからね。仕[n]　　方ないわよ」[p]妹「私達を助けてくれるはずだったん[n]　　だけどね」[p]母「どういうこと？」[p]妹「人形には力が宿るんだよ。この子[n]　　はみんなに大切にされてたから、[n]　　きっと助けてくれるよ」[p]母「ふふ、そうね」[p]妹「もう、本当なんだからね！　でも[n]　　ずっとこのままにしておくのも可[n]　　哀想だから・・・」[p][w=3c]その後は、ずっと３人で話していた。[wc][x00]",
-  "en": "Yukari: “Doesn't it take you back? It turned up while we were cleaning. I was wondering where it went!”[p]Mom: “It really does take me back. You two were still so cute when you used to play with this doll.”[p]Yukari: “Meeean! I'm still cute now!”[p]Mom: “Haha, I'm only teasing.”[p]Yukari: “But we really did play with it a lot, huh? You remember too, right, Onii-chan?”[p]Me: “…Oh, yeah.”[p]I just nodded along. But never mind the doll: what made me happiest was that the two of them were their usual selves.[p]Yukari: “But… I'm sorry. You're all broken now…”[p]Mom: “Well, it's from such a long time ago. It can't be helped.”[p]Yukari: “It was supposed to save us, though.”[p]Mom: “What do you mean?”[p]Yukari: “Dolls have power in them, you know. We all took such good care of this one, I'm sure it'll save us.”[p]Mom: “Haha, I'm sure it will.”[p]Yukari: “Hey, I'm serious! But it'd be sad to just leave it like this forever, so…”[p][w=3c]After that, the three of us just kept on talking.[wc]",
+  "en": "Yukari: “Doesn't it take you back? It turned up while we were cleaning. I was wondering where it went!”[p]Mom: “It really does take me back. You two were still so cute when you used to play with this doll.”[p]Yukari: “Meeean! I'm still cute now!”[p]Mom: “Haha, I'm only teasing.”[p]Yukari: “But we really did play with it a lot, huh? You remember too, right, Onii-chan?”[p]Me: “…Oh, yeah.”[p]I just nodded along. But never mind the doll: what made me happiest was that the two of them were their usual selves.[p]Yukari: “But… I'm sorry. You're all broken now…”[p]Mom: “Well, it's from such a long time ago. You can't expect it to last forever.”[p]Yukari: “It was supposed to save us, though.”[p]Mom: “What do you mean?”[p]Yukari: “Dolls have power in them, you know. We all took such good care of this one, I'm sure it'll save us.”[p]Mom: “Haha, I suppose so.”[p]Yukari: “Hey, I'm serious! But it'd be sad to just leave it like this forever, so…”[p][w=3c]After that, the three of us just kept on talking.[wc]",
   "slots": [
    "ev0971.03"
   ]
@@ -6300,7 +6300,7 @@
   "id": "ev0975.03",
   "box": "story",
   "jp": "[clr][n]僕「・・・父さん。寝室にある日記を[n]　　読んだけど・・・」[p]父「[spd=05]・・・日記？[spd1]」[p]僕「・・・うん。昔、父さんが医者を[n]　　やってた頃の」[p]父「[spd=05]・・・う・・あ・・・あ・ああ[spd1]」[p]僕「・・・父さん？」[p]何か様子がおかしい。急に顔が真っ青[n]になって、何かに怯えるように話し始[n]めた。[p]父「[spd=03]あ・・・う・・・・ゆ、許してく[n]　　れ・・・[spd1]」[p]父「わ、私には・・・どうすることも[n]　　出来なかったんだ・・・」[p]僕「父さん！？」[p]父「し、仕方無かったんだ・・・ちゃ[n]　　んとした設備も無かったし、私も[n]　　医者では無かったんだ！」[p]父「ただ、人が死ぬのが嫌で・・・そ[n]　　れで多少あった知識で医者の真似[n]　　事をしていただけなんだ・・・」[p]僕「どうしたの！？　父さん！」[p]父「[spd=02]それでも・・・助けようとしたの[n]　　に・・・[spd1]」[p]父「[spd=03]毎晩・・・夢にまで・・・[spd1]」[p]・・・夢？[p]父「[spd=05]あ、あれは・・・もう・・・どう[n]　　しようも無かったんだ・・・[spd1]」[p]父「[spd=05]もう・・・許してくれ・・・[spd1]」",
-  "en": "[clr][n]Me: “…Dad. I read the diary in the bedroom…”[p]Dad: “[spd=05]…Diary?[spd1]”[p]Me: “…Yeah. From back when you were a doctor.”[p]Dad: “[spd=05]…Uh… ah… a… aah…[spd1]”[p]Me: “…Dad?”[p]Something was wrong. All at once his face went white, and he began to talk as if he was terrified of something.[p]Dad: “[spd=03]Ah… uh…… P-please, forgive me…[spd1]”[p]Dad: “Th-there was nothing… I could do…”[p]Me: “Dad!?”[p]Dad: “I-It couldn't be helped… I didn't have the proper equipment, and I wasn't even a doctor!”[p]Dad: “I just hated to see people die… I knew a little, so I played at being a doctor. That's all it was…”[p]Me: “What's wrong!? Dad!”[p]Dad: “[spd=02]And still… I tried to help…[spd1]”[p]Dad: “[spd=03]Every night… even in my dreams…[spd1]”[p]…Dreams?[p]Dad: “[spd=05]Th-that was… there was nothing… nothing anyone could do…[spd1]”[p]Dad: “[spd=05]Please… forgive me…[spd1]”",
+  "en": "[clr][n]Me: “…Dad. I read the diary in the bedroom…”[p]Dad: “[spd=05]…Diary?[spd1]”[p]Me: “…Yeah. From back when you were a doctor.”[p]Dad: “[spd=05]…Uh… ah… a… aah…[spd1]”[p]Me: “…Dad?”[p]Something was wrong. All at once his face went white, and he began to talk as if he was terrified of something.[p]Dad: “[spd=03]Ah… uh…… P-please, forgive me…[spd1]”[p]Dad: “Th-there was nothing… I could do…”[p]Me: “Dad!?”[p]Dad: “I-it couldn't be helped… I didn't have the proper equipment, and I wasn't even a doctor!”[p]Dad: “I just hated to see people die… I knew a little, so I played at being a doctor. That's all it was…”[p]Me: “What's wrong!? Dad!”[p]Dad: “[spd=02]And still… I tried to help…[spd1]”[p]Dad: “[spd=03]Every night… even in my dreams…[spd1]”[p]…Dreams?[p]Dad: “[spd=05]Th-that was… there was nothing… nothing anyone could do…[spd1]”[p]Dad: “[spd=05]Please… forgive me…[spd1]”",
   "slots": [
    "ev0975.03",
    "ev0975.10"
@@ -6688,7 +6688,7 @@
   "id": "ev1125.02",
   "box": "story",
   "jp": "妹「[spd=02]お兄ちゃん・・・うう・・・[spd1]」[p]僕「もう大丈夫だ、ユカリ。もう大丈[n]　　夫だから」[p]妹「[spd=05]・・・[spd1][w=1e]うん」[p]僕「ユカリ、一体誰がこんなことをし[n]　　たんだ？」[p]妹「分からない・・・[w=1e]さっきまでずっ[n]　　と寝てたみたい。目が覚めたらも[n]　　う手足が縛られていたの・・・」[p]僕「部屋の前を通ったときは、お父さ[n]　　んって言ってたみたいだけど？」[p]妹「・・・お父さんはこんなことしな[n]　　いよ。それに、今日は朝から居な[n]　　いし・・・」[p]そうだよな・・・[p]妹「あたしお風呂に入ってたはずなの[n]　　に・・・なんで・・・」[p]僕「とりあえず、父さん達が帰ってく[n]　　るまで部屋で大人しくしてるんだ[n]　　ぞ。いいな？」[p]妹「・・・うん」[wc][x00]",
-  "en": "Yukari: “[spd=02]Onii-chan…[spd1]” She was sobbing.[p]Me: “You're okay now, Yukari. It's okay now.”[p]Yukari: “[spd=05]…[spd1][w=1e]Yeah.”[p]Me: “Yukari, who did this to you?”[p]Yukari: “I don't know…[w=1e] I think I was asleep this whole time. When I woke up, my hands and feet were already tied…”[p]Me: “When you passed by my room, it sounded like you were calling for Dad.”[p]Yukari: “…Dad wouldn't do something like this. Besides, he's been gone since this morning…”[p]She's right…[p]Yukari: “I'm sure I was in the bath… So why…?”[p]Me: “Anyway, stay put in your room until Mom and Dad get home. Okay?”[p]Yukari: “…Okay.”[wc]",
+  "en": "Yukari: “[spd=02]Onii-chan…[spd1]” She was sobbing.[p]Me: “You're okay now, Yukari. It's okay now.”[p]Yukari: “[spd=05]…[spd1][w=1e]Yeah.”[p]Me: “Yukari, who did this to you?”[p]Yukari: “I don't know…[w=1e] I think I was asleep this whole time. When I woke up, my hands and feet were already tied…”[p]Me: “When you passed by my room, it sounded like you were saying 'Dad'.”[p]Yukari: “…Dad wouldn't do something like this. Besides, he's been gone since this morning…”[p]She's right…[p]Yukari: “I was in the bath, wasn't I…? So why…?”[p]Me: “Anyway, stay put in your room until Mom and Dad get home. Okay?”[p]Yukari: “…Okay.”[wc]",
   "slots": [
    "ev1125.02"
   ]
@@ -6724,7 +6724,7 @@
   "id": "ev1133.04",
   "box": "story",
   "jp": "妹「あっ、お兄ちゃん！[w=1e]　お母さん、[n]　　お兄ちゃんが倒れてる！」[p]母「早く布団に寝かせないと」",
-  "en": "Yukari: “Ah, Onii-chan![w=1e] Mom, Onii-chan's collapsed!”[p]Mom: “We have to get him into bed, quick.”",
+  "en": "Yukari: “Onii-chan![w=1e] Mom, Onii-chan's collapsed!”[p]Mom: “We have to get him into bed, quick.”",
   "slots": [
    "ev1133.04"
   ]
@@ -6859,7 +6859,7 @@
   "id": "ev1157.02",
   "box": "story",
   "jp": "ベッドの下に何かの入り口がある。[p]鍵が見つかるまで用は無いな。",
-  "en": "There was a hatch leading somewhere under the bed.[p]No point bothering with it until I find the key.",
+  "en": "Under the bed was a hatch leading somewhere.[p]No point bothering with it until I find the key.",
   "slots": [
    "ev1157.02"
   ]
@@ -6969,7 +6969,7 @@
   "id": "ev1177.02",
   "box": "story",
   "jp": "タンスの中を調べていたら１冊のノー[n]トを見つけた。[p]中を見てみると、どうやら父さんの昔[n]の日記のようだ。[p][n]　　　　　　１月１０日[p]「今日はナイフで刺されたという男が[n]　運びこまれてきた」[p]「治療後は意識もしっかりしていて、[n]　命に別状は無さそうだ」[p][spd=05]・・・・・・[spd1][p]父さん、医者だったのか・・・？[p][n]　　　　　　[sp]７月６日[p]「今日は銃で撃たれた男が運びこまれ[n]　れてきた」[p]「出血が酷く危険な状態だったが、手[n]　術は成功し、一命を取り留めた」[p]「どこかの偉い人で、莫大な謝礼を渡[n]　されそうになった」[p]「私は、そういうつもりでやっている[n]　のではない、と受け取らなかった」[p]闇医者というやつか・・・？　でも、[n]お金欲しさでというわけでは無さそう[n]だ。[p]パラパラとめくり最後の患者のページ[n]を読んだ。[p][n]　　　　　　８月２７日[p]「瀕死の女性が運ばれてきた。瀕死と[n]　いうより、生きているほうが不思議[n]　なくらいの重症だった」[p]「しかも、その女性の両目は太い糸の[n]　ようなもので縫われていて、目が開[n]　けられない状態だった」[p]「女性は、くらい・・くらい・・・、[n]　と微かな声で呻いていた」[p]「何とか助けたいと思ったが、全く治[n]　療の効果は現れなかった」[p]「そして女性は死ぬ間際、空中に手を[n]　伸ばした」[p]「せめてもと思い、私はその手を取っ[n]　た」[p]「最後に女性はこう言ったのだった」[p][n]　　　[sp][spd=05][col=02]絶対に許さない！！！[col=00][spd1][p]「そう言って女性は息絶えた」[p]「私はその言葉が忘れられずにいた」[p]「私はただ人を助けたいと思い、医者[n]　の真似事をやっていた」[p]「しかし、その一件が忘れられず、そ[n]　の場から逃げ出してしまった」[p]「その後その女性がどうなったかはわ[n]　からない」[p][spd=05]・・・・・・[spd1][p]おそらく、ここの地下室での出来事だ[n]と思う。[p]父さんが自分の意思で戻ってきたのか[n]どうかはわからない。[p]ただ・・・みんながおかしくなってし[n]まったことに関係あるのかな・・・[p]夢で何度も、会った事もない女が出て[n]きてるし・・・[p][spd=05]・・・・・・[spd1][p]ただ・・・これからどうしたらいいん[n]だろう・・・",
-  "en": "I was searching the dresser when I found a notebook.[p]I looked inside. It seemed to be an old diary of Dad's.[p][n][c]January 10[p]“Today a man was brought in who had been stabbed with a knife.”[p]“After treatment he was fully conscious. His life does not appear to be in danger.”[p][spd=05]……[spd1][p]Dad was a doctor…?[p][n][c]July 6[p]“Today a man was brought in who had been shot with a gun.”[p]“He was bleeding heavily and in critical condition, but the operation was a success and he pulled through.”[p]“He was an important man from somewhere, and he tried to give me an enormous reward.”[p]“I did not accept it. I told him that is not why I do this.”[p]Was he an underground doctor…? But it doesn't sound like he was in it for the money.[p]I flipped through the pages and read the one about his last patient.[p][n][c]August 27[p]“A dying woman was brought in. Her injuries were so severe that it was a wonder she was still alive at all.”[p]“What is more, both her eyes had been sewn shut with something like thick thread. She could not open them.”[p]“In a faint voice the woman was moaning, 'It's dark… so dark…'”[p]“I wanted to save her somehow, but the treatment had no effect at all.”[p]“Then, on the verge of death, the woman reached a hand into the air.”[p]“I took that hand. It was the least I could do.”[p]“At the very end, this is what the woman said.”[p][n][c][spd=05][col=02]I'll never forgive you!!![col=00][spd1][p]“With those words, she died.”[p]“I have not been able to forget what she said.”[p]“I only wanted to help people. That is why I played at being a doctor.”[p]“But I could not forget what had happened, and I ran away from that place.”[p]“I do not know what became of the woman after that.”[p][spd=05]……[spd1][p]This must have happened in the basement here.[p]I don't know whether Dad came back of his own free will.[p]But… does it have something to do with everyone acting so strange…?[p]And there's that woman I've never met, who keeps showing up in my dreams…[p][spd=05]……[spd1][p]But… what am I supposed to do now…?",
+  "en": "I was searching the dresser when I found a notebook.[p]I looked inside. It seemed to be an old diary of Dad's.[p][n][c]January 10[p]“Today a man was brought in who had been stabbed with a knife.”[p]“After treatment he was fully conscious. His life does not appear to be in danger.”[p][spd=05]……[spd1][p]Dad was a doctor…?[p][n][c]July 6[p]“Today a man was brought in who had been shot with a gun.”[p]“He was bleeding heavily and in critical condition, but the operation was a success and he pulled through.”[p]“He was an important man from somewhere, and he tried to give me an enormous reward.”[p]“I did not accept it. I told him that is not why I do this.”[p]Was he an underground doctor…? But it doesn't sound like he was in it for the money.[p]I flipped through the pages and read the one about his last patient.[p][n][c]August 27[p]“A dying woman was brought in. Her injuries were so severe that it was a wonder she was still alive at all.”[p]“What is more, both her eyes had been sewn shut with something like thick thread. She could not open them.”[p]“In a faint voice the woman was moaning, 'It's dark… so dark…'”[p]“I wanted to save her somehow, but the treatment had no effect at all.”[p]“Then, on the verge of death, the woman reached a hand into the air.”[p]“I took that hand. It was the least I could do.”[p]“At the very end, this is what the woman said.”[p][n][c][spd=05][col=02]I'll never forgive you!!![col=00][spd1][p]“With those words, she died.”[p]“I could not forget those words.”[p]“I only wanted to help people. That is why I played at being a doctor.”[p]“But I could not forget what had happened, and I ran away from that place.”[p]“I do not know what became of the woman after that.”[p][spd=05]……[spd1][p]This must have happened in the basement here.[p]I don't know whether Dad came back of his own free will.[p]But… does it have something to do with everyone acting so strange…?[p]And there's that woman I've never met, who keeps showing up in my dreams…[p][spd=05]……[spd1][p]But… what am I supposed to do now…?",
   "slots": [
    "ev1177.02"
   ]
@@ -7015,7 +7015,7 @@
   "id": "ev1181.03",
   "box": "story",
   "jp": "父「お兄ちゃんか、ただいま」[p][w=28]休日出勤のせいか、どことなく疲れた[n]様子が見える。[p]父「仕事が早く片付いて良かったよ。[n]　　しかし本当ならもうちょっと早く[n]　　帰れたんだけどな」[p]父「目の前で電車に飛び込んだやつが[n]　　いてな・・・足止め食ってこの時[n]　　間だ・・・まったく」[p]僕「目の前で！？」[p]父「うむ、死んだやつの眼をつい見て[n]　　しまったんだがな、あれはまだ生[n]　　きていた眼だったな・・・」[p]僕「そういうものを見ると良くない事[n]　　が起こるっていうけど・・・」[p]父「馬鹿馬鹿しい、ユカリみたいにそ[n]　　んな事があると信じてるのか？」[wait][x00]",
-  "en": "Dad: “Oh, it's you, son. I'm home.”[p][w=28]Maybe it was from working on his day off, but he looked a bit worn out.[p]Dad: “I'm glad I got the work done early. Though I should have been home a good deal sooner.”[p]Dad: “Some guy jumped in front of the train, right before my eyes… Held us up until now… Honestly.”[p]Me: “Right before your eyes!?”[p]Dad: “Hm. I caught sight of the dead man's eyes, you know. His eyes were still alive…”[p]Me: “They say bad things happen if you look at something like that…”[p]Dad: “Nonsense. Don't tell me you believe in that sort of thing, like Yukari?”[wait]",
+  "en": "Dad: “Oh, it's you, son. I'm home.”[p][w=28]Maybe it was from working on his day off, but he looked a bit worn out.[p]Dad: “I'm glad I got the work done early. Though I should have been home a good deal sooner.”[p]Dad: “Some guy jumped onto the tracks right in front of me… Held us up until now… Honestly.”[p]Me: “Right in front of you!?”[p]Dad: “Hm. I couldn't help looking at the dead man's eyes, you know. They were still alive…”[p]Me: “They say bad things happen if you look at something like that…”[p]Dad: “Nonsense. Don't tell me you believe in that sort of thing, like Yukari?”[wait]",
   "slots": [
    "ev1181.03"
   ]
@@ -7575,7 +7575,7 @@
   "id": "ev1461.02",
   "box": "story",
   "jp": "[w=28]シャワーからは茶色の水が出てきた。[p]僕「何だ・・・これ・・・」[p][w=28]しばらくすると茶色い水は出てこなく[n]なった。[p][w=3c]とりあえずシャワー浴びた後、母さん[n]に話しにいくか。",
-  "en": "[w=28]Brown water came out of the shower.[p]Me: “What… is this…?”[p][w=28]After a while, the water stopped coming out brown.[p][w=3c]I'd take my shower for now, then go and tell Mom.",
+  "en": "[w=28]Brown water came out of the shower.[p]Me: “What… is this…?”[p][w=28]After a while, the water stopped coming out brown.[p][w=3c]I'll take my shower for now, then go and tell Mom.",
   "slots": [
    "ev1461.02"
   ]
@@ -7974,7 +7974,7 @@
   "id": "ev1679.01",
   "box": "story",
   "jp": "[n]　　　　　[sp][col=04][spd=00]＜＜玄関＞＞[spd1][col=00][p]ユカリと母さんが帰ってきた。[p]何故か２人とも座り込んでいる。[wc2][n]妹「あーやっと着いたー」[p]僕「おかえり。どうしたの？」[p]母「どうしたもこうしたもないわよ」[p]妹「病院のエレベーターに閉じ込めら[n]　　れちゃったんだから」[p]僕「閉じ込められる？　[w=1e]って病院行っ[n]　　てたんだ」[p]母「そう。おばあちゃんがちょっと体[n]　　悪くしちゃったから、そのお見舞[n]　　いにね」[p]妹「それで、帰る時にエレベーターに[n]　　乗ったんだけど、ボタン押す前に[n]　　扉が勝手に閉まっちゃって」[p]母「その後、途中で止まっちゃったの[n]　　よ」[p]妹「緊急ボタンも全然利かないし、し[n]　　ばらくして係の人が助けに来てく[n]　　れて・・・」[p]母「怖かったわねぇ・・・」[p]僕「まぁただの故障だって。落ちない[n]　　で途中で止まったんだからまだ良[n]　　かったんじゃないかな」[p]妹「・・・ううん。[w=14]私聞いたことある[n]　　の」[p]妹「あのエレベーターに閉じ込められ[n]　　た人は、その後良くない事が起こ[n]　　るんだって」[p]僕「良くないことって？」[p]妹「分からないけど・・・」[p]僕「ユカリは都市伝説とか、そういう[n]　　類の本の読みすぎだよ」[p]妹「そうかなぁ・・・」[p]母「[spd=02]もういいわよ、ちょっと疲れたか[n]　　ら横になってくるわね[spd1]」[p]妹「[spd=02]そうね、[w=1e]私もそうしよっと[spd1]」",
-  "en": "[n][c][col=04][spd=00]<<Entrance>>[spd1][col=00][p]Yukari and Mom were back.[p]For some reason, they were both sitting on the floor.[wc2]Yukari: “Ahh, home at laaast.”[p]Me: “Welcome back. What's wrong?”[p]Mom: “Oh, honey, don't even ask.”[p]Yukari: “We got trapped in the hospital elevator!”[p]Me: “Trapped?[w=1e] Wait, you were at the hospital?”[p]Mom: “Yes. Grandma wasn't feeling too well, so we went to visit her.”[p]Yukari: “So we got in to go home, and the doors closed by themselves before we even pushed a button!”[p]Mom: “And after that, it stopped halfway.”[p]Yukari: “The emergency button was totally dead, too, and it was a while before someone came to get us out…”[p]Mom: “That was scary, wasn't it…?”[p]Me: “Well, it was just a malfunction. At least it got stuck halfway and didn't fall, right?”[p]Yukari: “…No.[w=14] I've heard about this.”[p]Yukari: “They say if you get trapped in that elevator, bad things happen to you afterward.”[p]Me: “Bad things? Like what?”[p]Yukari: “I dunno, but…”[p]Me: “Yukari, you read too many books about urban legends and stuff like that.”[p]Yukari: “You think so…?”[p]Mom: “[spd=02]Never mind that. I'm a bit tired, so I'm going to go and lie down.[spd1]”[p]Yukari: “[spd=02]Right.[w=1e] I think I will, too.[spd1]”",
+  "en": "[n][c][col=04][spd=00]<<Entrance>>[spd1][col=00][p]Yukari and Mom were back.[p]For some reason, they were both sitting on the floor.[wc2]Yukari: “Ahh, home at laaast.”[p]Me: “Hey, you're back. What's wrong?”[p]Mom: “Oh, honey, don't even ask.”[p]Yukari: “We got trapped in the hospital elevator!”[p]Me: “Trapped?[w=1e] Wait, you were at the hospital?”[p]Mom: “Yes. Grandma wasn't feeling too well, so we went to visit her.”[p]Yukari: “So we got in to go home, and the doors closed by themselves before we even pushed a button!”[p]Mom: “And after that, it stopped halfway.”[p]Yukari: “The emergency button was totally dead, too, and it was a while before someone came to get us out…”[p]Mom: “That was scary, wasn't it…?”[p]Me: “Well, it was just a malfunction. At least it got stuck halfway and didn't fall, right?”[p]Yukari: “…No.[w=14] I've heard about this.”[p]Yukari: “They say if you get trapped in that elevator, bad things happen to you afterward.”[p]Me: “Bad things? Like what?”[p]Yukari: “I dunno, but…”[p]Me: “Yukari, you read too many books about urban legends and stuff like that.”[p]Yukari: “You think so…?”[p]Mom: “[spd=02]Never mind that. I'm a bit tired, so I'm going to go and lie down.[spd1]”[p]Yukari: “[spd=02]Right.[w=1e] I think I will, too.[spd1]”",
   "slots": [
    "ev1679.01"
   ]
@@ -8073,7 +8073,7 @@
   "id": "ev1707.06",
   "box": "story",
   "jp": "[n]　　　　　[sp][col=04][spd=00]＜＜玄関＞＞[spd1][col=00][p]妹「なーんだお母さんだったの。[w=3c]ドア[n]　　の音が大きくてビックリしちゃっ[n]　　た」[p]母「あら、ごめんなさいね。[w=32]風のせい[n]　　で強く閉まっちゃったわね」[p]僕「どこ行ってたの？」[p]母「買い物に決まってるじゃない。[w=3c]そ[n]　　うそう。近くにあるゲーム屋さん[n]　　に行列ができてたわよ」[p]妹「新作が出たからよ、きっと」[p]母「そうなの？[w=1e]　何だか分からないけ[n]　　ど人がたくさんいてねぇ」[p]母「道路まではみ出てきやしないかし[n]　　らって注意してたら１人男の子が[n]　　飛び出してきちゃって・・・」[p]僕「えっ、それで？」[p]母「それでって、そりゃ注意してるん[n]　　だもの何ともなかったわよ」[p]僕「そうか・・・[w=3c]良かったね」[p][w=5a]妹「[spd=0a]・・・[spd=03]お兄ちゃんのおかげよ」[spd1][p]僕「えっ？」[p][w=3c]母「[spd=03]そうよ、[w=3c]アンタが救ったのよ」[spd1][wc][x00]",
-  "en": "[n][c][col=04][spd=00]<<Entrance>>[spd1][col=00][p]Yukari: “Oh, it's just you, Mom.[w=3c] The door was so loud, it totally scared me.”[p]Mom: “Oh dear, I'm sorry.[w=32] The wind slammed it shut.”[p]Me: “Where did you go?”[p]Mom: “Shopping, of course.[w=3c] Oh, that's right. There was a line outside that game shop nearby.”[p]Yukari: “I bet a new game came out!”[p]Mom: “Is that so?[w=1e] I don't know what it was all about, but there were so many people.”[p]Mom: “I was watching out in case they spilled into the road, when a boy came running out…”[p]Me: “What? And then?”[p]Mom: “And then? Well, I was watching out, so of course nothing happened.”[p]Me: “I see…[w=3c] That's good.”[p][w=5a]Yukari: “[spd=0a]…[spd=03]It is thanks to you, Onii-chan.”[spd1][p]Me: “Huh?”[p][w=3c]Mom: “[spd=03]That's right.[w=3c] You saved him.”[spd1][wc]",
+  "en": "[n][c][col=04][spd=00]<<Entrance>>[spd1][col=00][p]Yukari: “Oh, it's just you, Mom.[w=3c] The door was so loud, it totally scared me.”[p]Mom: “Oh dear, I'm sorry.[w=32] The wind slammed it shut.”[p]Me: “Where did you go?”[p]Mom: “Shopping, of course.[w=3c] Oh, that's right. There was a line outside that game shop nearby.”[p]Yukari: “I bet a new game came out!”[p]Mom: “Is that so?[w=1e] I don't know what it was all about, but there were so many people.”[p]Mom: “I was watching out in case they spilled into the road, when a boy came running out…”[p]Me: “What? And then?”[p]Mom: “And then? Well, I was watching out, so of course nothing happened.”[p]Me: “I see…[w=3c] That's good.”[p][w=5a]Yukari: “[spd=0a]…[spd=03]It is thanks to you, Onii-chan.”[spd1][p]Me: “Huh?”[p][w=3c]Mom: “[spd=03]That is right.[w=3c] You saved him.”[spd1][wc]",
   "slots": [
    "ev1707.06"
   ]
@@ -8254,7 +8254,7 @@
   "id": "ev1763.01",
   "box": "story",
   "jp": "[n]　　　　　[sp][col=04][spd=00]＜＜玄関＞＞[spd1][col=00][p]母さんが靴を履き、父さんが絵画の位[n]置を直していた。[p]母「出掛けてくるわね・・・」[p]父「テレビでも見て大人しくしてるん[n]　　だぞ」",
-  "en": "[n][c][col=04][spd=00]<<Entrance>>[spd1][col=00][p]Mom was putting on her shoes, and Dad was straightening the painting.[p]Mom: “We're going out now…”[p]Dad: “You stay put and watch TV or something.”",
+  "en": "[n][c][col=04][spd=00]<<Entrance>>[spd1][col=00][p]Mom was putting on her shoes, and Dad was straightening the painting.[p]Mom: “We're going out now…”[p]Dad: “Stay out of trouble and watch TV or something.”",
   "slots": [
    "ev1763.01"
   ]
@@ -8335,7 +8335,7 @@
   "id": "ev1795.01",
   "box": "story",
   "jp": "[n]　　　　　[sp][col=04][spd=00]＜＜玄関＞＞[spd1][col=00][p]父さんが電動ノコギリを持っている。[p][w=28]父「お、お兄ちゃん・・・良さそうな[n]　　電動ノコギリがあったから、買っ[n]　　てきちゃったよ」[p][w=28]こんな物何に使うんだ・・・",
-  "en": "[n][c][col=04][spd=00]<<Entrance>>[spd1][col=00][p]Dad was holding a chainsaw.[p][w=28]Dad: “Oh, hey, son… I saw this nice-looking chainsaw, so I went and bought it.”[p][w=28]What was he going to do with a thing like that…?",
+  "en": "[n][c][col=04][spd=00]<<Entrance>>[spd1][col=00][p]Dad was holding a chainsaw.[p][w=28]Dad: “Oh, hey, son… I saw this nice-looking chainsaw, so I went and bought it.”[p][w=28]What's he going to do with a thing like that…?",
   "slots": [
    "ev1795.01"
   ]
@@ -8469,7 +8469,7 @@
   "id": "ev1973.05",
   "box": "story",
   "jp": "[n]　　　　　　ガタンッ！[p]・・・何かに足首を掴まれて転んでし[n]まった。[p]足首を見てみると・・・何かあるよう[n]には見えない。[p]でも、掴まれてる感触はあり、そこは[n]手の形に凹み、だんだんと赤黒いあざ[n]が濃くなってきてる。[p]力を入れても全然振りほどけない。",
-  "en": "[n][c]CLATTER![p]…Something grabbed my ankle, and I fell.[p]I looked at my ankle… There didn't seem to be anything there.[p]But I could feel it holding on. The skin was pressed in, in the shape of a hand, and a dark red bruise was slowly deepening.[p]I pulled as hard as I could, but I couldn't shake it off.",
+  "en": "[n][c]CLATTER![p]…Something grabbed my ankle, and I fell.[p]I looked at my ankle… There didn't seem to be anything there.[p]But I could feel it holding on. The skin sank in the shape of a hand, and a dark red bruise was slowly deepening.[p]I pulled as hard as I could, but I couldn't shake it off.",
   "slots": [
    "ev1973.05"
   ]

@@ -1,0 +1,97 @@
+# ARM9 bytes the build may change (offsets from 0x2000000, inclusive), checked by tools/romcheck.py.
+# Every range is a patch of tools/engine.py (docs/re/engine.md) or a string slot of the ARM9.
+
+# narration typing speed and the space width
+05230-05233
+056a4-056a7
+# newline()
+0573c-0576f
+# the top screens' line pitch and left edge
+103ac-103af
+103b4-103b7
+10ff8-10ffb
+11000-11003
+115f8-115fb
+11600-11603
+13098-1309b
+130a4-130a7
+16260-16263
+1626c-1626f
+19108-1910b
+19110-19113
+1cb74-1cb77
+1cb80-1cb83
+1ee64-1ee67
+1ee70-1ee73
+1f100-1f103
+1f108-1f10b
+1f354-1f357
+1f35c-1f35f
+1f5fc-1f5ff
+1f604-1f607
+# drawn_strings(): the lines the code draws itself, and their literals
+159cc-159cf
+159ec-15a3f
+15a98-15a9b
+161ac-161af
+161cc-1621f
+16368-1636b
+1fa4c-1fa4f
+1fa6c-1fabf
+1fb04-1fb07
+# the ending's retyped lines and scattered curse
+1aad4-1aad7
+1aae0-1aae3
+1ab20-1ab23
+1ab2c-1ab2f
+1ab34-1ab3b
+1ab58-1ab5b
+1ab60-1ab67
+1ac38-1ac3b
+1ac44-1ac47
+1ac4c-1ac53
+1ac7c-1ac7f
+1ac88-1ac8f
+1ad14-1ad17
+1ad20-1ad23
+1ad28-1ad2f
+1ad58-1ad5b
+1ad64-1ad6b
+1ae04-1ae07
+1ae10-1ae13
+1ae18-1ae1f
+1ae48-1ae4b
+1ae54-1ae5b
+1af8c-1af8f
+1af9c-1af9f
+1afdc-1afdf
+1b04c-1b04f
+1b05c-1b05f
+1b09c-1b09f
+1b10c-1b10f
+1b11c-1b11f
+1b15c-1b15f
+1b1cc-1b1cf
+1b1dc-1b1df
+1b21c-1b21f
+1b28c-1b28f
+1b29c-1b29f
+1b2dc-1b2df
+1b37c-1b37f
+1b3b0-1b3b3
+1b3c0-1b42b
+1b4f8-1b4fb
+# list_title()
+22110-2219f
+# choice labels' u16 copies
+27e64-27e67
+27e88-27e8b
+27ef4-27ef7
+27f18-27f1b
+27f38-27f3b
+# number_digits()
+4575c-4576f
+# the curse's three parts, in the old string slots
+45dc0-45dcf
+45f3c-45f47
+46044-46053

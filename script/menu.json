@@ -984,7 +984,7 @@
   "id": "m45.001",
   "box": "photo_story",
   "jp": "誰か[y]助けて…[y][n]骨のきしむような音が[y][n]自分の首から聞こえる。[y][n]今にも[n]ボキッと[n]折れそうで[y]怖い…[x00]",
-  "en": "Someone…[y] help me…[y] A sound like creaking bones[y] is coming from my own neck.[y] It could snap at any moment.[y] I'm scared…",
+  "en": "Someone…[y] help me…[y] A sound like creaking bones[y] is coming from my own neck.[y] It feels like it's about to snap.[y] I'm scared…",
   "slots": [
    "m45.001"
   ]
@@ -993,7 +993,7 @@
   "id": "m45.002",
   "box": "photo_story",
   "jp": "成人式の日に、[y][n]叔母が言いました。[y][n]絶対に先祖供養に[n]行ったほうが良いよ。[y][n]そうじゃないと[n]親のせいでアンタ、[y][n]早く死んじゃうよ！[y][n]なかば強引にお寺に[n]連れて行かれた時に[y][n]撮った写真には…[x00]",
-  "en": "On the day of my coming-of-age ceremony,[y] my aunt said to me,[y] “You really need to go hold a service for your ancestors.[y] If you don't, then thanks to those parents of yours,[y] you'll die young!”[y] She all but dragged me to the temple. And in the photo[y] I took there…",
+  "en": "On the day of my coming-of-age ceremony,[y] my aunt said to me,[y] “You really need to go hold a service for your ancestors.[y] If you don't, then thanks to those parents of yours,[y] you'll die young!”[y] She all but dragged me to the temple,[y] and in the photo I took there…",
   "slots": [
    "m45.002"
   ]
@@ -1083,7 +1083,7 @@
   "id": "m45.012",
   "box": "photo_story",
   "jp": "生まれて初めての[n]スキーにはしゃぐ[n]息子を眺めていた。[y][n]今日も平和な一日で[n]終わるはず。[y][n]そう信じていた…[y][n]だが突然、息子は[n]激しく転倒した上、[y][n]手足を複雑骨折。[y][n]最悪の一日だった。[x00]",
-  "en": "I was watching my son, thrilled to be skiing for the first time in his life.[y] Today would end as one more peaceful day.[y] So I believed…[y] But all of a sudden he took a violent fall,[y] suffering compound fractures in his arms and legs.[y] It was the worst of days.",
+  "en": "I watched my son beaming as he skied for the first time.[y] Today would end as just another peaceful day.[y] That's what I believed…[y] But all of a sudden he took a violent fall,[y] suffering compound fractures in his arms and legs.[y] It was the worst of days.",
   "slots": [
    "m45.012"
   ]
@@ -1092,7 +1092,7 @@
   "id": "m45.013",
   "box": "photo_story",
   "jp": "灯ろう流しが終わった[y][n]翌日の写真です。[y][n]散歩がてらに何枚か[n]撮ったのですが…[y][n]不気味な一枚です。[x00]",
-  "en": "The lantern floating was over.[y] This photo is from the next day.[y] I took a few shots while I was out for a walk…[y] This is an eerie one.",
+  "en": "The floating-lantern ceremony was over.[y] This photo is from the next day.[y] I took a few shots while I was out for a walk…[y] This is an eerie one.",
   "slots": [
    "m45.013"
   ]
@@ -1137,7 +1137,7 @@
   "id": "m45.018",
   "box": "photo_story",
   "jp": "私達の通う大学の[n]地下講堂へ続く通路は[y][n]とてもカビ臭くて、[y][n]陰気な感じがします。[y][n]そこを通る学生達は[y][n]皆、[y]嫌がります。[y][n]嫌がる理由は[y][n]臭いだけでは[n]ないようです…[p]実は昔、[w=64][w=1e]犯罪心理学を[n]教えていた教授が[y][n]生徒を暗闇の中で、[n]殺そうとしたのです。[y][n]彼女の恐怖は霊となり[y][n]講堂に続く通路を[n]彷徨い続け、[y]無差別に[y][n]憑依を続けていると[n]聞いています。[y][n]そして被害は[y]友人にも。[x00]",
-  "en": "At our university, the passage to the underground lecture hall[y] reeks of mold,[y] and it feels gloomy.[y] The students who pass through it,[y] all of them,[y] hate it.[y] And the reason they hate it[y] isn't just the smell, it seems…[p]Long ago, in fact,[w=64][w=1e] a professor who taught criminal psychology[y] tried to kill a student in the dark.[y] Her terror became a ghost.[y] It still wanders the passage to the hall,[y] possessing people[y] at random, or so I've heard.[y] And now it has gotten to[y] a friend of mine.",
+  "en": "At our university, the passage to the underground lecture hall[y] reeks of mold,[y] and it feels gloomy.[y] The students who pass through it,[y] all of them,[y] hate it.[y] And the reason they hate it[y] isn't just the smell, it seems…[p]Long ago, in fact,[w=64][w=1e] a professor who taught criminal psychology[y] tried to kill a female student in the dark.[y] Her terror became a ghost.[y] It still wanders the passage to the hall,[y] possessing people[y] at random, or so I've heard.[y] And now it has claimed[y] a friend of mine.",
   "slots": [
    "m45.018"
   ]
@@ -1164,7 +1164,7 @@
   "id": "m45.021",
   "box": "photo_story",
   "jp": "アパートの一室に[y][n]部屋をかまえていた[n]有名なカルト教団。[y][n]妖しい儀式を[n]夜な夜な繰り返し、[y][n]いけにえとして[y][n]隣室の二人を殺害。[p]これから[n]お見せする写真は、[y][n]その事件現場で[n]撮影された一枚。[x00]",
-  "en": "In one unit of an apartment building,[y] an infamous cult had set itself up.[y] Night after night they repeated their uncanny rituals,[y] and, as a sacrifice,[y] murdered the two people next door.[p]The photo you are about to see[y] was taken at the scene of the crime.",
+  "en": "In one unit of an apartment building,[y] an infamous cult had set itself up.[y] Night after night they repeated their sinister rituals,[y] and, as a sacrifice,[y] murdered the two people next door.[p]The photo you are about to see[y] was taken at the scene of the crime.",
   "slots": [
    "m45.021"
   ]
@@ -1236,7 +1236,7 @@
   "id": "m45.029",
   "box": "photo_story",
   "jp": "著名人が数多く[n]葬られていることでも[n]有名な[y]Ａ山霊園ですが、[y][n]そんなところで[n]肝試しをやったことが[n]あります…[p]そんな最中、[y][n]参加者の一人が[n]写真を撮りました。[y][n]するとその直後…[y][n]霊感の強い友人が[y][n]墓の様々な場所から[y][n]凶悪な何かが出てきて[n]いるような気がする。[y][n]そう[y]呟いたのです…[x00]",
-  "en": "It's famous for the many celebrities buried there:[y] A*yama Cemetery.[y] And in a place like that, we once held a test of courage…[p]In the middle of it,[y] one of the group took a photo.[y] And right after that…[y] a friend who's sensitive to spirits said,[y] “From all over the graveyard,[y] I feel like something vicious is coming out.”[y] The words came out[y] in a mutter…",
+  "en": "It's famous for the many celebrities buried there:[y] A*yama Cemetery.[y] And in a place like that, we once held a test of courage…[p]In the middle of it,[y] one of the group took a photo.[y] And right after that…[y] a friend who's sensitive to spirits—[y] “From all over the graveyard,[y] I feel like something vicious is coming out.”[y] That's what[y] they murmured…",
   "slots": [
    "m45.029"
   ]
@@ -1344,7 +1344,7 @@
   "id": "m45.041",
   "box": "photo_story",
   "jp": "閉店準備をはじめた[n]新人店員。[y][n]古い型の試遊台を[n]中に入れようとすると、[y][n]まだ、遊びたい…[y]と、[y][n]子供の声が[y][n]聞こえた気がした。[p]電源を落としたはずの[n]画面が、[y]パチンと点く。[y][n]動揺する店員をよそに[y][n]店長は試遊台を[n]元の位置に戻して[y][n]寂しげに[y]つぶやいた。[y][n]このままでいい、[y]と。[x00]",
-  "en": "A new clerk starts closing up the shop.[y] As he goes to bring in an old demo machine,[y] “I still want to play…”[y] says[y] a child's voice.[y] Or so he thinks.[p]The screen, which should be switched off,[y] snaps on.[y] Paying no mind to the shaken clerk,[y] the manager puts the machine back where it was[y] and sadly[y] murmurs,[y] “It's fine[y] the way it is.”",
+  "en": "A new clerk starts closing up the shop.[y] As he goes to bring in an old demo machine,[y] “I still want to play…”[y] He thinks[y] he hears[y] a child say.[p]The screen, which should be switched off,[y] snaps on.[y] Paying no mind to the shaken clerk,[y] the manager puts the machine back where it was[y] and sadly[y] murmurs,[y] “It's fine[y] the way it is.”",
   "slots": [
    "m45.041"
   ]
@@ -1371,7 +1371,7 @@
   "id": "m45.044",
   "box": "photo_story",
   "jp": "雑誌の対談が終わり、[y][n]カフェでくつろぐ[n]俳優と女性ライター。[y][n]カメラマンの撮った[n]オフショットに、[y][n]霊が写っているとは[n]思いもよらない、[y][n]楽しい[y]一時間だった。[x00]",
-  "en": "Their magazine interview over,[y] an actor and a woman writer relax in a cafe.[y] That the photographer's candid shot[y] had a ghost in it never crossed their minds.[y] It was[y] a very pleasant hour.",
+  "en": "Their magazine interview over,[y] an actor and a woman writer relaxed in a cafe.[y] Neither dreamed the photographer's candid shot[y] had caught a ghost.[y] It was[y] a pleasant hour.",
   "slots": [
    "m45.044"
   ]
@@ -1425,7 +1425,7 @@
   "id": "m45.050",
   "box": "photo_story",
   "jp": "霊能者の方に[n]みてもらいました。[y][n]五十年以上前の[n]大震災のとき…[y][n]生き埋めになった[y][n]その人たちが[y][n]霊となった今も[n]助けを求めている[n]そうです。[x00]",
-  "en": "I had a psychic take a look at it.[y] In the great earthquake more than fifty years ago…[y] people were buried alive,[y] and those people,[y] even now, as ghosts, are still begging for help. That's what I was told.",
+  "en": "I had a psychic take a look at it.[y] In the great earthquake more than fifty years ago…[y] people were buried alive,[y] and even now as ghosts,[y] they're still begging for help, I was told.",
   "slots": [
    "m45.050"
   ]
@@ -1470,7 +1470,7 @@
   "id": "m45.055",
   "box": "photo_story",
   "jp": "遺産相続に巻き込まれ[y][n]行方不明となった[y][n]さる料亭の後妻。[y][n]料亭には[y]大きな池。[y][n]鯉はエサを求めて[y][n]口をパクパク。[y][n]女は[y]空気を求めて[y][n]口を[y]パク[y]パク…[x00]",
-  "en": "Caught up in a fight over an inheritance,[y] she went missing:[y] the second wife of the owner of a certain traditional restaurant.[y] At the restaurant[y] there is a big pond.[y] The carp, wanting food,[y] open and close their mouths.[y] The woman,[y] wanting air,[y] opened[y] and closed[y] hers…",
+  "en": "Caught up in a fight over an inheritance,[y] she went missing:[y] the second wife of the owner of a certain traditional restaurant.[y] At the restaurant[y] there is a big pond.[y] The carp, wanting food,[y] open and close their mouths.[y] The woman,[y] wanting air,[y] opens[y] and closes[y] hers…",
   "slots": [
    "m45.055"
   ]
@@ -1479,7 +1479,7 @@
   "id": "m45.056",
   "box": "photo_story",
   "jp": "奪った金品を[n]砂の上に集め、[y][n]ジャラジャラと[n]音を立てて数える。[y][n]死してなお、[y][n]金目のものを求め、[n]生者にとりつく。[p]今は墓場ですが、[y][n]この場所には[n]忌まわしき歴史が[n]ありました。[y][n]付近を通る者達を[n]後ろから殴り殺し、[y][n]盗人達が[y]遺体から[n]金目のものを[n]剥ぎ取ったそうです。[x00]",
-  "en": "They heap their loot on the sand[y] and count it, clinking and jingling.[y] Even in death,[y] they crave anything of value, and possess the living to get it.[p]It is a graveyard now,[y] but this place has a horrible history.[y] Passersby were beaten to death from behind,[y] and the thieves[y] stripped the bodies of anything valuable, they say.",
+  "en": "They heap their loot on the sand[y] and count it, clinking and jingling.[y] Even in death,[y] they crave anything of value, and possess the living to get it.[p]It is a graveyard now,[y] but this place has a horrible history.[y] Passersby were beaten to death from behind[y] by thieves,[y] who stripped the bodies of anything valuable, they say.",
   "slots": [
    "m45.056"
   ]
@@ -1506,7 +1506,7 @@
   "id": "m45.059",
   "box": "photo_story",
   "jp": "私の家の周辺には[y][n]踏切が二つ[y]あります。[y][n]自宅から少し距離が[n]ある踏切は[y]至って[n]普通なのです。[p]でも、[w=64][w=1e]自宅の窓から[n]見える踏切では、[y][n]電車がかなり頻繁に[y][n]急ブレーキを[n]かけるらしいのです。[y][n]その踏切内には、[y][n]人影一つも[y][n]ないはずなのに…[x00]",
-  "en": "Near my house[y] there are two[y] railroad crossings.[y] The one a little farther off[y] is perfectly ordinary.[p]But[w=64][w=1e] at the one I can see from my window,[y] trains very often[y] slam on their brakes, it seems.[y] And yet on that crossing[y] there's never a soul[y] to be seen…",
+  "en": "Near my house[y] there are two[y] railroad crossings.[y] The one a little farther off[y] is perfectly ordinary.[p]But[w=64][w=1e] at the one I can see from my window,[y] trains very often[y] slam on their brakes, it seems.[y] And yet on that crossing,[y] there can't be[y] a single soul…",
   "slots": [
    "m45.059"
   ]
@@ -1587,7 +1587,7 @@
   "id": "m45.068",
   "box": "photo_story",
   "jp": "大学の自主制作映画。[y][n]メイキングシーン用に[y][n]写真とビデオの[n]撮影が同時に行われた。[y][n]主人公とヒロインの[n]リハーサルがスタート。[y][n]すると…[p]パパ、タスケテ…[y][n]不意の悲鳴に[y][n]現場が凍り付く。[y][n]周囲に子供の姿はなく[y][n]ビデオデータにも[n]録音されていない。[y][n]だが、[y]メイキング用に[n]撮影した一枚に[y][n]その姿が写っていた。[x00]",
-  "en": "An independent film, made by university students.[y] For the making-of footage,[y] photos and video were being shot at the same time.[y] The hero and the heroine started their rehearsal.[y] And then…[p]DADDY, HELP ME…[y] At the sudden scream,[y] the whole set froze.[y] There was no child anywhere around,[y] and the video had recorded no such voice.[y] And yet,[y] in one of the photos taken for the making-of,[y] there she was.",
+  "en": "An independent film, made by university students.[y] For the making-of footage,[y] photos and video were being shot at the same time.[y] The hero and the heroine started their rehearsal.[y] And then…[p]DADDY, HELP ME…[y] At the sudden scream,[y] the whole set froze.[y] There was no child anywhere around,[y] and the video had recorded no such voice.[y] And yet,[y] in one of the photos taken for the making-of,[y] there the child was.",
   "slots": [
    "m45.068"
   ]
@@ -1605,7 +1605,7 @@
   "id": "m45.070",
   "box": "photo_story",
   "jp": "私の親友に[y]離婚歴が[n]ある人がいます。[y][n]彼女は前の夫の時に[y][n]三つ子を産んで、[y][n]今の夫との間にも[y][n]三つ子をもうけました。[y][n]しばらく会って[n]いませんでしたが、[y][n]六人の子育ては大変[y]と[y][n]電話で聞いていました。[p]そして数年ぶりに[y][n]再会を果たしました。[y][n]最初の三つ子は、[y][n]もう大きくなったから[n]連れて来ないのだと[y][n]勝手に思ってました。[y][n]でも、[y]この写真を見て[y][n]とても嫌な疑念が[n]わいてきました。[x00]",
-  "en": "One of my best friends[y] has been through a divorce.[y] With her first husband[y] she had triplets,[y] and with the husband she has now[y] she had triplets again.[y] I hadn't seen her for a while,[y] though raising six children was hard work,[y] or so[y] she'd told me on the phone.[p]Then, for the first time in years,[y] we finally met again.[y] The first set of triplets[y] must be too big now to tag along,[y] or so I assumed.[y] But[y] when I saw this photo,[y] a horrible suspicion came over me.",
+  "en": "One of my best friends[y] has been through a divorce.[y] With her first husband[y] she had triplets,[y] and with the husband she has now[y] she had triplets again.[y] I hadn't seen her for a while,[y] though raising six children was hard work—[y]that's what[y] she'd told me on the phone.[p]Then, for the first time in years,[y] we finally met again.[y] The first set of triplets[y] must have been too big by then to tag along,[y] or so I assumed.[y] But[y] when I saw this photo,[y] a horrible suspicion came over me.",
   "slots": [
    "m45.070"
   ]
@@ -1650,7 +1650,7 @@
   "id": "m45.075",
   "box": "photo_story",
   "jp": "山奥に年寄りを捨てる。[y][n]現代版のうばすては[y][n]ダムに[y]落とす。[x00]",
-  "en": "Old people, taken deep into the mountains and left to die.[y] In the modern version of the old custom,[y] they are dropped[y] into a dam.",
+  "en": "Old people, taken deep into the mountains and left to die.[y] In the modern version of the old custom,[y] they are thrown[y] off a dam.",
   "slots": [
    "m45.075"
   ]
@@ -1767,7 +1767,7 @@
   "id": "m45.088",
   "box": "photo_story",
   "jp": "何の前触れもなく[y][n]急ブレーキがかけられ、[y][n]私は目が覚めました。[y][n]安全確認を行なう旨の[n]アナウンスが聞こえて、[y][n]周りからは[y]またかよ、[y][n]この地下鉄おかしい…[y][n]終電間際の地下鉄内に[y][n]疲弊しきった溜息が[n]充満していました。[p]そんな中、[y]最後列に[n]もたれかかっていた[n]私は[y]確かに聞きました。[y][n]車内無線に混線した[n]ノイズの中に[y]少年の[n]はっきりとした声を。[y][n]僕の下半身は[y]どこ？[y][n]私の意思とは反して、[y][n]携帯電話のカメラの[n]ボタンは押されました。[x00]",
-  "en": "Without any warning,[y] the train braked hard,[y] and I woke up.[y] An announcement said they were making a safety check.[y] Around me, people grumbled:[y] Not again.[y] There's something wrong with this subway…[y] It was almost the last train of the night,[y] and the car was full of worn-out sighs.[p]In the middle of all that,[y] I was leaning back in the very last row,[y] and I know what I heard.[y] In the static bleeding into the train's radio,[y] there was the clear voice of a boy.[y] The lower half of my body…[y] where is it?[y] Against my own will,[y] my finger pressed the button of my phone's camera.",
+  "en": "Without any warning,[y] the train braked hard,[y] and I woke up.[y] An announcement said they were making a safety check.[y] Around me, people grumbled:[y] “Not again.”[y] “There's something wrong with this subway…”[y] It was almost the last train of the night,[y] and the car was full of worn-out sighs.[p]In the middle of all that,[y] I was leaning back in the very last row,[y] and I know what I heard.[y] In the static bleeding into the train's radio,[y] there was the clear voice of a boy.[y] “The lower half of my body…[y] where is it?”[y] Against my own will,[y] my finger pressed the button of my phone's camera.",
   "slots": [
    "m45.088"
   ]
@@ -1830,7 +1830,7 @@
   "id": "m45.095",
   "box": "photo_story",
   "jp": "死にたい…[y][n]天井より垂らした[n]ロープを首に巻き[y][n]椅子から[y]飛び降りた。[y][n]いいえ、[y]違う…[y][n]本当は[y]死にたくない。[y][n]生に対する執着だけが[n]怨念となり[y][n]その部屋に[y]残っている。[x00]",
-  "en": "I want to die…[y] She put a rope from the ceiling around her neck,[y] and from the chair[y] she jumped.[y] No,[y] I was wrong…[y] I don't really[y] want to die.[y] Only her desperate hold on life became a grudge,[y] and in that room[y] it remains.",
+  "en": "I want to die…[y] She put a rope from the ceiling around her neck,[y] and from the chair[y] she jumped.[y] No,[y] I was wrong…[y] I don't really[y] want to die.[y] Nothing is left but her desperate hold on life, turned into a grudge,[y] and in that room[y] it remains.",
   "slots": [
    "m45.095"
   ]
@@ -1866,7 +1866,7 @@
   "id": "m45.099",
   "box": "photo_story",
   "jp": "都内でも最凶の[n]心霊スポットとして[n]名高い[y]首塚を[n]訪れました。[y][n]決して面白半分の[n]気持ちで[y]写真を[n]撮ってはいけない。[y][n]そんな恐怖を[n]味わわせられる[y][n]一枚です…[x00]",
-  "en": "It is famous as the most dangerous haunted spot in all of Tokyo:[y] I paid a visit to the head mound.[y] Never, ever, just for the fun of it,[y] should you take a photo there.[y] You will taste the terror behind that warning[y] in this one picture…",
+  "en": "I paid a visit to the place notorious as the most dangerous haunted spot in all of Tokyo:[y] the head mound.[y] Never, ever, just for the fun of it,[y] should you take a photo there.[y] You will taste the terror behind that warning[y] in this one picture…",
   "slots": [
    "m45.099"
   ]
@@ -1911,7 +1911,7 @@
   "id": "m45.104",
   "box": "photo_story",
   "jp": "私の友人は、[n]ピンキーストリートが[n]大好きで[y]いろいろ[n]集めています。[sp10][y][n]中でも一番[n]お気に入りの[n]ピンキーを[n]持ちだしては、[y][n]屋内や屋外で写真を[n]撮っていたのです。[p]でも、[y][w=28]ある日…[y][n]自宅マンション五階の[n]ベランダにて[n]撮影していると…[y][n]奇妙なものが[n]写りこんだらしく[y][n]私も見せて[n]もらったのですが…[x00]",
-  "en": "A friend of mine loves Pinky Street dolls[y] and has collected all sorts of them.[y] My friend would take along the Pinky she liked best of all[y] and take photos of it, indoors and outdoors.[p]But[y][w=28] one day…[y] she was taking photos on the balcony of her fifth-floor apartment…[y] Something strange had apparently shown up in the picture,[y] and she let me have a look at it, too…",
+  "en": "A friend of mine loves Pinky Street dolls[y] and has collected all sorts of them.[y] She would take along the Pinky she liked best of all[y] and take photos of it, indoors and outdoors.[p]But[y][w=28] one day…[y] she was taking photos on the balcony of her fifth-floor apartment…[y] Something strange had apparently shown up in the picture,[y] and she let me have a look at it, too…",
   "slots": [
    "m45.104"
   ]
@@ -1920,7 +1920,7 @@
   "id": "m45.105",
   "box": "photo_story",
   "jp": "今はもう故人と[n]なってしまった[y][n]ファミ通編集部の[n]ででおさん。[y][n]病的で[y]何か言動も[n]おかしな方でした。[y][n]いつも誰かに[y][n]見られている気がする。[y][n]そう[y]言っていました。[p]そして彼の遺体は[y][n]頭を手でかきむしった[n]奇妙なポーズで[y][n]発見されました。[y][n]その変なポーズに[n]見覚えがある気がして[y][n]アルバムを探したら[y][n]奇妙な写真が[y][n]出てきました…[x00]",
-  "en": "He is no longer with us:[y] Dedeo-san of the Famitsu editorial team.[y] There was something unhealthy about him,[y] and he said and did some odd things.[y] “I always feel like somebody[y] is watching me.”[y] That[y] was what he used to say.[p]And then his body[y] was found, in a grotesque pose,[y] hands clawing at his head.[y] I had a feeling I'd seen that strange pose before,[y] so I searched through my album,[y] and a bizarre photo[y] turned up…",
+  "en": "He is no longer with us:[y] Dedeo-san of the Famitsu editorial team.[y] There was something unhealthy about him,[y] and he said and did some odd things.[y] “I always feel like somebody[y] is watching me.”[y] That[y] was what he used to say.[p]And then his body[y] was found, in a bizarre pose,[y] hands clawing at his head.[y] I had a feeling I'd seen that strange pose before,[y] so I searched through my album,[y] and an eerie photo[y] turned up…",
   "slots": [
    "m45.105"
   ]
@@ -2880,7 +2880,7 @@
   "id": "m47.001",
   "box": "photo_after",
   "jp": "霊能者が言うには[n]私は前世で[n]折り合いの悪い姑を[n]絞殺したそうです。[n]彼女の怨念が[n]現世の私に[n]ふりかかっていると…[x00]",
-  "en": "According to a psychic, in a past life I strangled a mother-in-law I didn't get along with. And now her grudge has fallen on me in this life…",
+  "en": "According to a psychic, in a past life I strangled a mother-in-law I didn't get along with. And now her grudge has come down on me in this life…",
   "slots": [
    "m47.001"
   ]
@@ -2889,7 +2889,7 @@
   "id": "m47.002",
   "box": "photo_after",
   "jp": "私の両親は、先祖を[n]大切にしなくても[n]バチは当たらないと[n]言い張っています。[n]こんな両親でも、[n]今から供養をすれば、[n]まだ間に合うのか[n]心配です。[x00]",
-  "en": "My parents insist that nobody gets punished for neglecting their ancestors. Even with parents like mine, if I start having services held now, will I still be in time? I'm worried.",
+  "en": "My parents insist that nobody gets punished for neglecting their ancestors. Even with parents like mine, if I start holding services now, will I still be in time? I'm worried.",
   "slots": [
    "m47.002"
   ]
@@ -2925,7 +2925,7 @@
   "id": "m47.006",
   "box": "photo_after",
   "jp": "親戚一同で訪れる[n]毎年恒例の海外旅行も[n]正直、私はあんまり[n]乗り気がしないのです。[n]この港に来るたびに[n]いまわしい事故と[n]原形をとどめていない[n]母親の水死体を[n]思い出して[n]しまいますから…[x00]",
-  "en": "Every year my whole family, relatives and all, takes a trip abroad together. To be honest, I'm never very keen to go. Each time I come to this port, I remember that horrible accident, and my mother's drowned body, no longer recognizable…",
+  "en": "Every year my whole family, relatives and all, takes a trip abroad together. To be honest, I'm never really up for it. Each time I come to this port, I remember that horrible accident, and my mother's drowned body, no longer recognizable…",
   "slots": [
    "m47.006"
   ]
@@ -2934,7 +2934,7 @@
   "id": "m47.007",
   "box": "photo_after",
   "jp": "この場所は、[n]自殺の名所として[n]知られているそうです。[n]友人の手に写ったのは[n]死者の世界へ誘う[n]霊なのでしょうか…[x00]",
-  "en": "I hear this place is well known as a suicide spot. Is that thing on my friend's hand a spirit, luring people to the world of the dead…?",
+  "en": "I hear this place is well known as a suicide spot. Is what appeared on my friend's hand a spirit beckoning people to the world of the dead…?",
   "slots": [
    "m47.007"
   ]
@@ -3087,7 +3087,7 @@
   "id": "m47.024",
   "box": "photo_after",
   "jp": "本当にこんなことは[n]まれだと思うのですが、[n]写真を撮った後に[n]友人の持った[n]ひしゃくの柄は[n]折れてしまいました。[n]そして…[n]次に彼と対面したのは、[n]お墓の前だったのです。[x00]",
-  "en": "I'm sure this sort of thing is very rare, but after I took the photo, the handle of the ladle my friend was holding broke. And then… the next time I went to see him, it was at his grave.",
+  "en": "I'm sure this sort of thing is very rare, but after I took the photo, the handle of the ladle my friend was holding snapped. And then… the next time I went to see him, it was at his grave.",
   "slots": [
    "m47.024"
   ]
@@ -3105,7 +3105,7 @@
   "id": "m47.026",
   "box": "photo_after",
   "jp": "あれから十年。[n]二人は三年前に別れ、[n]それぞれの道を[n]歩んでいるそうです。[n]残念ながら、子供は[n]出来なかったそうです。[x00]",
-  "en": "That was ten years ago. The two of them split up three years back, and I hear they've gone their separate ways. Sadly, I'm told, they were never able to have a child.",
+  "en": "That was ten years ago. The two of them split up three years back, and I hear they've gone their separate ways. Sadly, they were never able to have a child.",
   "slots": [
    "m47.026"
   ]
@@ -3141,7 +3141,7 @@
   "id": "m47.030",
   "box": "photo_after",
   "jp": "もうこの世には[n]いないはずの、[n]彼女の霊でしょうか。[n]私には平穏な家庭を[n]築く資格がないとでも[n]言いたげな表情に[n]思えてなりません。[x00]",
-  "en": "She should no longer be in this world. Is this her spirit? I can't help feeling that the look on her face says I have no right to a peaceful home.",
+  "en": "She's no longer in this world—is this her spirit? I can't help feeling that the look on her face says I have no right to a peaceful home.",
   "slots": [
    "m47.030"
   ]
@@ -3150,7 +3150,7 @@
   "id": "m47.031",
   "box": "photo_after",
   "jp": "電話をかけた友達は[n]あれから、ちょっと[n]おかしくなっちゃって。[n]去年、人を殺して、[n]刑務所に入りました。[n]偶然かもしれませんが[n]刑務所の前には、[n]あの声が聞こえた[n]公衆電話があります。[x00]",
-  "en": "My friend who made the call got kind of weird after that. Last year she killed somebody and went to prison. Maybe it's a coincidence, but right in front of the prison is the pay phone where that voice was heard.",
+  "en": "My friend who made the call got kind of weird after that. Last year she killed somebody and went to prison. Maybe it's a coincidence, but right in front of the prison is the pay phone she heard that voice on.",
   "slots": [
    "m47.031"
   ]
@@ -3186,7 +3186,7 @@
   "id": "m47.035",
   "box": "photo_after",
   "jp": "写真の私の兄は、[n]この海で[n]行方不明になりました。[n]もう思い出したくない[n]夏の出来事です…[x00]",
-  "en": "My big brother, the one in the photo, went missing in these waters. It's a summer I don't want to remember anymore…",
+  "en": "My older brother, the one in the photo, went missing in these waters. It's a summer I don't want to remember anymore…",
   "slots": [
    "m47.035"
   ]
@@ -3393,7 +3393,7 @@
   "id": "m47.058",
   "box": "photo_after",
   "jp": "写真の場所は実は、[n]幽霊屋敷と[n]呼ばれていたようです。[n]入ったら二度と[n]戻って来れない[n]という噂まで[n]立っていたとか…[n]アルバムに入っていた[n]写真を送ります。[x00]",
-  "en": "The place in the photo, it turns out, was known as the House of Ghosts. There was even a rumor that anyone who goes in never comes back… The photo was in an album, and I'm sending it to you.",
+  "en": "The place in the photo, it turns out, was known as the House of Ghosts. There was even a rumor that anyone who goes in never comes back… I found this photo in an album, so I'm sending it in.",
   "slots": [
    "m47.058"
   ]
@@ -3429,7 +3429,7 @@
   "id": "m47.062",
   "box": "photo_after",
   "jp": "写真は物件案内用に[n]撮ったものです。[n]職業柄、近辺の[n]うわさはいろいろと[n]入ってくるのですが、[n]まさか本当に写るとは[n]思っていませんでした。[n]物件を案内する時には[n]このことは秘密に[n]してありますけど…[x00]",
-  "en": "I took this photo to use for showing a property. In my line of work you pick up all kinds of rumors about the neighborhood, but I never thought it would really show up in a picture. I do keep this a secret, though, when I'm showing people the property…",
+  "en": "I took this photo to use for showing a property. In my line of work you pick up all kinds of rumors about the neighborhood, but I never thought anything would really show up in a picture. I do keep this a secret, though, when I'm showing people the property…",
   "slots": [
    "m47.062"
   ]
@@ -3546,7 +3546,7 @@
   "id": "m47.075",
   "box": "photo_after",
   "jp": "サイクリングの途中、[n]Ｍ沢ダムをバックに[n]ロードバイクを[n]撮りました…[n]この心霊の女性は[n]僕に何をうったえて[n]いるのでしょうか？[n]何をすればいいのか[n]わからないのが、[n]正直、怖いですよ。[x00]",
-  "en": "I was out cycling and took a photo of my road bike with M Dam in the background… What is the ghost of this woman trying to tell me? Not knowing what I should do about it is, honestly, the scary part.",
+  "en": "I was out cycling and took a photo of my road bike with M Dam in the background… What is this woman's ghost trying to tell me? Not knowing what I should do about it is, honestly, the scary part.",
   "slots": [
    "m47.075"
   ]
@@ -3573,7 +3573,7 @@
   "id": "m47.078",
   "box": "photo_after",
   "jp": "私は電気製品の中に[n]霊が閉じ込められる[n]話は知っていました。[n]でも、こうして写真を[n]目の当たりにすると、[n]手がガクガク震えます。[n]近所で起きた[n]拉致監禁事件の[n]犯罪者にそっくりな[n]霊が写っていたのです。[x00]",
-  "en": "I'd heard stories about ghosts getting trapped inside electrical appliances. But now that I'm looking at this photo with my own eyes, my hands won't stop shaking. The ghost in it looks exactly like the culprit from a kidnapping case in my neighborhood.",
+  "en": "I'd heard stories about ghosts getting trapped inside electronics. But now that I'm looking at this photo with my own eyes, my hands won't stop shaking. The ghost in it looks exactly like the culprit from a kidnapping case in my neighborhood.",
   "slots": [
    "m47.078"
   ]
@@ -3708,7 +3708,7 @@
   "id": "m47.093",
   "box": "photo_after",
   "jp": "今から二十年前に[n]お金をだまし取って、[n]整形手術を行なった[n]医師がいたそうです。[n]手術後に目の周りが[n]ボロボロになった[n]女性は自殺しました…[n]私は確信しています。[n]自殺した彼女の霊が[n]今でも院内にいると…[x00]",
-  "en": "Twenty years ago, I'm told, there was a doctor who cheated people out of their money for plastic surgery. After her operation, one woman was left with the skin around her eyes in ruins, and she killed herself… I'm certain of it. Her ghost is still in that hospital…",
+  "en": "Twenty years ago, I'm told, there was a doctor who swindled people out of their money with bogus plastic surgery. After her operation, one woman was left with the skin around her eyes in ruins, and she killed herself… I'm certain of it. Her ghost is still in that hospital…",
   "slots": [
    "m47.093"
   ]
@@ -3834,7 +3834,7 @@
   "id": "m47.107",
   "box": "photo_after",
   "jp": "編集長の鼻から[n]ペンは抜けないわ、[n]財布の中のお金は[n]全部ガバスに[n]変わっているわ…[n]毎日徹夜をしている[n]ファミ通編集者達の[n]生霊が、彼をねたんで[n]イタズラしたとしか[n]考えられませんね。[x00]",
-  "en": "The pen won't come out of the Chief's nose, and all the money in his wallet has turned into Gabasu… The Famitsu editors work through the night every single day. The only explanation is that their living ghosts got jealous of him and played a prank.",
+  "en": "The pen wouldn't come out of the Chief's nose, and all the money in his wallet had turned into Gabasu… The Famitsu editors work through the night every single day. The only explanation is that their living ghosts got jealous of him and played a prank.",
   "slots": [
    "m47.107"
   ]
@@ -3852,7 +3852,7 @@
   "id": "m48.001",
   "box": "map",
   "jp": "東京駅から地下鉄で[n]新宿方面へ向かい、[y][n]六駅目で下車。[y][n]外苑東通りを[n]左に曲がり、[y][n]警察署先の小道を[n]しばらく歩いていくと[y][n]右手に鳥居が見える。[p]明治十二年に[n]もらい火をして移転。[y][n]その後、再び[y][n]元の場所に再建された[y][n]都[y]指定旧跡。[y][n]惨殺された女の亡霊が[y][n]夫を呪い[y]復讐をとげる[n]物語の、[y]Ｏ岩さんが[y][n]祭られていることでも[n]有名なスポット。[x00]",
-  "en": "From Tokyo Station, take the subway toward Shinjuku[y] and get off at the sixth stop.[y] Turn left onto Gaien Higashi-dori,[y] and follow the narrow lane past the police station for a while.[y] You will see a torii gate on your right.[p]It moved in 1879, after a fire spread from nearby.[y] Later it returned,[y] rebuilt on its original site,[y] and is now a Tokyo[y] designated historic site.[y] The ghost of a brutally murdered woman[y] curses her husband[y] and takes her revenge: that is the tale[y] of O*wa-san,[y] and this spot is also famous for enshrining her.",
+  "en": "From Tokyo Station, take the subway toward Shinjuku[y] and get off at the sixth stop.[y] Turn left onto Gaien Higashi-dori,[y] and follow the narrow lane past the police station for a while.[y] You will see a torii gate on your right.[p]The shrine moved in 1879, after a fire spread from nearby.[y] Later it returned,[y] rebuilt on its original site,[y] and is now a Tokyo[y] designated historic site.[y] The ghost of a brutally murdered woman[y] curses her husband[y] and takes her revenge: that is the tale[y] of O*wa-san,[y] and this spot is also famous for enshrining her.",
   "slots": [
    "m48.001"
   ]
@@ -3861,7 +3861,7 @@
   "id": "m48.002",
   "box": "map",
   "jp": "地下鉄銀座線に乗り[y][n]外苑前にて下車。[y][n]１ｂ出口から、[y][n]２４６号線沿いに進み、[y][n]最初の信号を[y]右へ。[y][n]すると、[y]左手に消防署、[y][n]その奥に、[y]噂に名高い[n]Ａ山霊園が見えてくる。[p]霊園の近くで[n]若い女性を乗せた[n]タクシー運転手が、[y][n]しばらくして[n]後ろを振り返ると、[y][n]女の姿はなく[y][n]後部座席がびっしょり[n]濡れていた…[y][n]という怪談話の[y][n]元祖として有名な場所。[x00]",
-  "en": "Take the Ginza Line subway[y] and get off at Gaienmae.[y] From exit 1b,[y] follow Route 246,[y] and at the first traffic light[y] turn right.[y] Then,[y] on your left, you will see a fire station,[y] and beyond it,[y] the much-talked-about A*yama Cemetery.[p]A taxi driver picks up a young woman near the cemetery.[y] After a while he looks behind him,[y] and the woman is gone,[y] but the back seat is soaking wet…[y] This is the place famous[y] as the origin of that ghost story.",
+  "en": "Take the Ginza Line subway[y] and get off at Gaienmae.[y] From exit 1b,[y] follow Route 246,[y] and at the first traffic light[y] turn right.[y] Then,[y] on your left, you will see a fire station,[y] and beyond it,[y] the notorious A*yama Cemetery.[p]A taxi driver picks up a young woman near the cemetery.[y] After a while he looks behind him,[y] and the woman is gone,[y] but the back seat is soaking wet…[y] This is the place famous[y] as the origin of that ghost story.",
   "slots": [
    "m48.002"
   ]
@@ -3888,7 +3888,7 @@
   "id": "m48.005",
   "box": "map",
   "jp": "京王線新宿駅から[y][n]各駅停車に乗って、[y][n]Ｄ田橋駅で下車。[y][n]出口のすぐ側に[y][n]一つ目の[y]踏切がある。[y][n]井の頭通りを[n]道なりに西へ進むと、[y][n]右手に[y]Ｏ原稲荷神社。[y][n]そして、[y]二つ目の[n]踏切が見えてくる。[p]踏切は渡らず、[y][n]そのまま西に進むと、[y][n]心霊スポットとして[n]話題に事欠かない[y][n]問題の踏切が[n]見えてくる…[x00]",
-  "en": "From Shinjuku Station on the Keio Line,[y] take a local train[y] and get off at D*itabashi Station.[y] Right beside the exit[y] is the first[y] railroad crossing.[y] Follow Inokashira-dori west,[y] and on your right[y] is O*ara Inari Shrine.[y] Then[y] a second crossing comes into view.[p]Don't go over it.[y] Keep heading west,[y] and you will see the crossing in question,[y] a haunted spot that people never stop talking about…",
+  "en": "From Shinjuku Station on the Keio Line,[y] take a local train[y] and get off at D*itabashi Station.[y] Right beside the exit[y] is the first[y] railroad crossing.[y] Follow Inokashira-dori west,[y] and on your right[y] is O*ara Inari Shrine.[y] Then[y] a second crossing comes into view.[p]Don't cross it.[y] Keep heading west,[y] and you will see the crossing in question,[y] a haunted spot that people never stop talking about…",
   "slots": [
    "m48.005"
   ]
@@ -4032,7 +4032,7 @@
   "id": "m50.002",
   "box": "howto",
   "jp": "タッチスクリーンに[n]炎が上がるまで[n]動かさずに[n]タッチし続け、[n]スライドを行うと[n]塗りつぶしが[n]始まります。[n]タッチをやめると、[n]塗りつぶしは終わり、[n]炎も消えます。[x00]",
-  "en": "Touch the Touch Screen and hold still until a flame rises. Then slide the stylus to start painting. When you stop touching the screen, the painting ends and the flame goes out.",
+  "en": "Touch the Touch Screen and keep the stylus still until a flame rises. Then slide the stylus to start painting. When you stop touching the screen, painting stops and the flame goes out.",
   "slots": [
    "m50.002"
   ]
@@ -4086,7 +4086,7 @@
   "id": "m50.008",
   "box": "howto",
   "jp": "塗りつぶしボタンを[n]タッチすると、[n]コマンドボタンが[n]赤く光ります。[n]その状態で[n]写真をタッチすると、[n]塗りつぶしが[n]始まります。[x00]",
-  "en": "Touch the Paint Button and the Command Button glows red. While the Command Button is red, touch the photo to start painting.",
+  "en": "Touch the Paint Button and the Command Button glows red. While it glows red, touch the photo to start painting.",
   "slots": [
    "m50.008"
   ]
@@ -4104,7 +4104,7 @@
   "id": "m50.010",
   "box": "howto",
   "jp": "以上であそびかたの[n]説明を終わります。[n]もう一回説明を[n]見る場合は、[n]「もう一回」を[n]タッチしてください。[n][n]あそびかたの説明は、[n]オプションから[n]見ることもできます。[x00]",
-  "en": "This is the end of How to Play. To view these instructions again, touch “Once More”.[n][n]You can also find How to Play in Options.",
+  "en": "That concludes How to Play. To view these instructions again, touch “Once More”.[n][n]You can also find How to Play in Options.",
   "slots": [
    "m50.010"
   ]
@@ -4122,7 +4122,7 @@
   "id": "m51.001",
   "box": "intro",
   "jp": "新居に引っ越してきた[n]家族をおそう怪奇現象。[n]平凡な一軒家で[n]一体何が…[n]次々とふりかかる[n]不可思議な現象を[n]貴方も体験して下さい。[x00]",
-  "en": "Strange events strike a family that has just moved into a new home. What on earth is happening in this ordinary house…? One mysterious phenomenon follows another. Come and experience them for yourself.",
+  "en": "Strange events strike a family that has just moved into a new home. Just what is happening in this ordinary house…? Mysterious occurrences follow one after another. Come and experience them for yourself.",
   "slots": [
    "m51.001"
   ]

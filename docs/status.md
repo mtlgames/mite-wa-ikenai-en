@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check: not started. Everything is translated, reviewed and already in the build.
+- **Phase:** 8. QA in the emulator: not started.
 - **Done:** Phase 0 (setup). Phase 1 (recon): `docs/re/`. Phase 2 (debug tool): `tools/debug/`, `docs/debug.md`.
   Phase 3 (identity build): `tools/build.py`, `tests/test_identity.py`. Phase 4 (extract): `script/*.json`,
   `tools/extract.py`, `tools/insert.py`.
@@ -12,14 +12,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
   (`tools/boxcheck.py`, `docs/boxes.tsv`).
   Phase 6 (translation): all 1348 entries (`tools/batches.py`), batch reviews (`docs/reviews.tsv`), story pass
   (`tools/review.py`, verdicts in `work/qa/story/`), 37 redrawn sheets (`tools/gfx.py`, `gfx/`), the staff roll
-  (`tools/staffroll.py`), the DS menu title (`tools/build.py`). The harness review's findings are fixed (leftover
-  strokes, `The Cursed House` on the title menu, button frames under the how-to captions, closet marks on the plan).
-- **Next:** Phase 7.
-  - `docs/polish.md`: 84 Minor findings from the story pass (chapter 9 has two rounds in it, so some repeat). Judge each
-    one, tick it, change the line with `batches.py fix`. A changed line voids its chapter's verdict: run
-    `tools/review.py story` on those chapters again and record it, or `tools/check_translation.py` (phase 6's check)
-    fails. Make all the changes first, then review once.
-  - `romdiff.py` for writes outside the allowed ranges (copy it into `tools/`), then one command for the whole check.
+  (`tools/staffroll.py`), the DS menu title (`tools/build.py`).
+  Phase 7 (insert, fit, check): polish list applied and ticked (`docs/polish.md`), story pass redone,
+  `tools/romcheck.py` (the build changes only allowed files, entries and ARM9 ranges, `tools/arm9_ranges.txt`),
+  one command: `tools/check_insert.py`.
+- **Next:** Phase 8: tour every scene of `tools/debug/scenes.tsv` in the English build, visual-QA verdicts through the
+  review agent, `textcover.py`, stress saves.
 - **Not proven yet:** the narrated pages were checked for layout, not by listening that voice and English text stay in
   step (phase 8).
 - **Open bugs:** none.
