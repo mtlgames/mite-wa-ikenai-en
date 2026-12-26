@@ -1,7 +1,8 @@
-# <Game title> English translation
+# Mite wa Ikenai (みてはいけない) English translation
 
-Unofficial English fan translation of **<Game title>** (<platform>, <publisher>, <year>): the source text and tools
-that build the patch.
+Unofficial English fan translation of **Mite wa Ikenai** (Nintendo DS, Dimple, 2008): the source text and tools that
+build the patch. A horror adventure in two modes: a family's haunted new house, and 100 "ghost photos" where you rub
+the spirit out with the stylus.
 
 **Just want to play?** Download the patch from [Releases](../../releases) and follow its README. This repository holds
 no game data you can play; you need your own dump of the Japanese game.
@@ -13,13 +14,35 @@ helps most.
 
 | Part | Status |
 |---|---|
-| <Dialogue / story> | <Translated> |
-| <Menus, items, skills, system messages> | <Translated> |
-| <Title screen, logos, graphics with text> | <Translated / Left in Japanese> |
-| <Name entry> | <Translated / Japanese kana only> |
-| <Songs, voiced lines, credits roll> | <Left in Japanese> |
+| Story, ghost photo stories, choices | Translated |
+| Menus, system messages | Translated |
+| Text drawn as graphics (menus, cards, labels, floor plan) | Translated |
+| Staff roll | Translated (names romanized) |
+| DS menu title | Translated |
+| Title logo | Left in Japanese (there is no official English logo) |
+| Voiced narration | Japanese audio, English text |
 
-Known issues: <none known / see [Issues](../../issues)>.
+The game has no name entry. Known issues: see [Issues](../../issues).
+
+## Base ROM
+
+Mite wa Ikenai (Japan), game code `CNLJ`, unmodified dump.
+
+| | |
+|---|---|
+| Size | 67,108,864 bytes |
+| CRC32 | `9DAC2AD9` |
+| MD5 | `69b4861439468eae0c818cf8393b8014` |
+| SHA-1 | `c24052b114df1ba0c26d60bf4c535e42511b87bf` |
+
+Apply the `.xdelta` patch from the release with [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher) or:
+
+```sh
+xdelta3 -d -s "Mite wa Ikenai.nds" MiteWaIkenai_EN_v1.0.xdelta "Mite wa Ikenai (EN).nds"
+```
+
+Tested in DeSmuME, from a cold boot. Start the patched game fresh: a savestate made on the Japanese game keeps the
+Japanese text and pictures in memory (in-game saves are fine). It has not been tested on real hardware.
 
 ## What's here
 
@@ -41,13 +64,15 @@ Needs Python 3.12+ with `pip install ndspy numpy pillow keystone-engine capstone
 Japanese game. (`tools/gfx.py`, which redraws `gfx/*.png`, also needs `opencv-python`.)
 
 ```sh
-git clone https://github.com/minhnhattonthat/<repo>
-cd <repo>
-# copy your dump to: rom/<file>
-#   (<size> bytes, SHA-1 <sha1>; the build refuses any other dump, see rom.sha1)
-python -X utf8 tools/build.py                          # -> build/<game>_en.<ext>
+git clone https://github.com/mtlgames/mite-wa-ikenai-en
+cd mite-wa-ikenai-en
+# copy your dump to: rom/Mite wa Ikenai.nds
+#   (67,108,864 bytes, SHA-1 c24052b114df1ba0c26d60bf4c535e42511b87bf; the build refuses any other dump, see rom.sha1)
+python -X utf8 tools/build.py                          # -> build/mitehaikenai_en.nds
 python -X utf8 tools/check.py                          # tests + text lint
 ```
+
+`tools/check.py` and the release script also use the translate-retro-game skill's tools (`tools/skill.py`).
 
 ## Support
 
@@ -57,9 +82,9 @@ If you enjoy this translation, you can support my work on Ko-fi:
 
 ## Licence
 
-Tools and English translation: MIT. The original Japanese text in `script/` is <publisher>'s and is included only so
-the translation can be checked against it. <Game title> is (c) <publisher>; this project is not affiliated with them.
-Do not share patched ROMs.
+Tools and English translation: MIT. The original Japanese text in `script/` is Dimple's and is included only so the
+translation can be checked against it. Mite wa Ikenai is (c) Dimple; this project is not affiliated with them. Do not
+share patched ROMs.
 
 The English fonts are Times 14 and Helvetica 10 from the X.Org adobe-75dpi set, Copyright 1984-1989, 1994 Adobe
 Systems Incorporated, Copyright 1988, 1994 Digital Equipment Corporation; full notice in

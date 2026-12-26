@@ -108,10 +108,13 @@ def bitmap_font(name):
         return fonts.serif(), 16
     if name == 'sans':
         return fonts.sans(), 11
-    return {code: g for code, g in fonts.glyphs({'small': 'helvR08', 'tiny': '4x6'}[name], *{
-        'small': (8, 11), 'tiny': (5, 7)}[name], {
-        '\u201c': '"', '\u201d': '"', '\u2018': "'", '\u2019': "'"} | ({'\u2026': '.', '\u2014': '-'})).items()}, \
-        {'small': 11, 'tiny': 7}[name]
+    glyphs = dict(fonts.glyphs({'small': 'helvR08', 'tiny': '4x6'}[name], *{'small': (8, 11), 'tiny': (5, 7)}[name], {
+        '\u201c': '"', '\u201d': '"', '\u2018': "'", '\u2019': "'"} | ({'\u2026': '.', '\u2014': '-'})))
+    if name == 'tiny':  # 4x6 has no room for m and w: they come out as H. Five columns instead
+        for char, art in (('m', '..... XX.X. X.X.X X.X.X X.X.X ..... .....'),
+                          ('w', '..... X...X X.X.X X.X.X .X.X. ..... .....')):
+            glyphs[ord(char)] = [[int(p == 'X') for p in row] for row in art.split()], 6
+    return glyphs, {'small': 11, 'tiny': 7}[name]
 
 
 def plain(text, name, tight=0):
@@ -539,14 +542,15 @@ def uncover(s, old, other):
 @sheet('mainlist_0176')
 def howto_dialogue(s):
     """Two message boxes of the story, one behind the other."""
-    for (x, y, w, h), lines in (((110, 56, 66, 18), ['Oh\u2026 right.', 'We just moved in.']),
-                                ((15, 87, 86, 14), ['Mom: "Now, now.', 'Will you two eat?"'])):
+    # shortened from the game's own lines; the 4x6 font is unreadable here (m, w and N come out as H)
+    for (x, y, w, h), box, lines in (((110, 56, 66, 18), (110, 54, 68, 20), ['Oh, right.', 'We moved.']),
+                                     ((15, 87, 86, 14), (13, 85, 88, 20), ['Mom: "Do you', 'two want to eat?"'])):
         part = s.rgb[s.px][y:y + h, x:x + w]
         mask = np.zeros(s.px.shape, bool)
         mask[y:y + h, x:x + w] = part.min(-1) > 66
         ink = s.nearest(np.array([[214., 214, 222]]))[0]
         inpaint(s, grow(mask, 1), 3)
-        write(s, (x, y, w, h), lines, 'tiny', ink, step=8, align='l')
+        write(s, box, lines, 'small', ink, step=9, align='l')
 
 
 @sheet('mainlist_0179')

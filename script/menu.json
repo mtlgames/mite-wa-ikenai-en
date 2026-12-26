@@ -1236,7 +1236,7 @@
   "id": "m45.029",
   "box": "photo_story",
   "jp": "著名人が数多く[n]葬られていることでも[n]有名な[y]Ａ山霊園ですが、[y][n]そんなところで[n]肝試しをやったことが[n]あります…[p]そんな最中、[y][n]参加者の一人が[n]写真を撮りました。[y][n]するとその直後…[y][n]霊感の強い友人が[y][n]墓の様々な場所から[y][n]凶悪な何かが出てきて[n]いるような気がする。[y][n]そう[y]呟いたのです…[x00]",
-  "en": "It's famous for the many celebrities buried there:[y] A*yama Cemetery.[y] And in a place like that, we once held a test of courage…[p]In the middle of it,[y] one of the group took a photo.[y] And right after that…[y] a friend who's sensitive to spirits—[y] “From all over the graveyard,[y] I feel like something vicious is coming out.”[y] That's what[y] they murmured…",
+  "en": "It's famous for the many celebrities buried there:[y] A*yama Cemetery.[y] And in a place like that, we once held a test of courage…[p]In the middle of it,[y] one of the group took a photo.[y] And right after that…[y] a friend who's sensitive to spirits[y] murmured,[y] “From all over the graveyard,[y] I feel like something vicious[y] is coming out…”",
   "slots": [
    "m45.029"
   ]
@@ -1389,7 +1389,7 @@
   "id": "m45.046",
   "box": "photo_story",
   "jp": "数年前に[n]火災が起こった[n]マンション。[y][n]今はその爪痕を[n]残すことなく[n]再建された。[p]ただし、[w=64][n]一人逃げ遅れた男が[y][n]よみがえることはない。[y][n]現場で撮影された[n]写真に写った[y][n]影のようなもの。[y][n]それは[y]彼の最期の姿が[n]浮かび上がった[n]ものだろうか。[x00]",
-  "en": "An apartment building where a fire broke out some years ago.[y] It has since been rebuilt, without a trace of the damage.[p]But[w=64] the one man who didn't get out in time[y] will never come back to life.[y] In a photo taken at the scene,[y] something like a shadow.[y] Could it be[y] the man in his final moments, rising into view?",
+  "en": "An apartment building where a fire broke out some years ago.[y] It has since been rebuilt, without a trace of the damage.[p]But[w=64] the one man who didn't get out in time[y] will never come back to life.[y] In a photo taken at the scene,[y] there's something like a shadow.[y] Could it be[y] the man in his final moments, rising into view?",
   "slots": [
    "m45.046"
   ]
@@ -1416,7 +1416,7 @@
   "id": "m45.049",
   "box": "photo_story",
   "jp": "墓参りの時に[n]撮った一枚です。[y][n]その写真には、[y][n]この世のものとは[n]思えない、[y][n]女性らしき霊の姿が[y][n]写っていました…[x00]",
-  "en": "I took this photo while visiting a grave.[y] In the picture,[y] like nothing of this world,[y] the ghost of what seemed to be a woman[y] had appeared…",
+  "en": "I took this photo while visiting a grave.[y] And there, in the picture,[y] was something not of this world:[y] the ghost of what seemed to be a woman[y] had appeared…",
   "slots": [
    "m45.049"
   ]
@@ -1578,7 +1578,7 @@
   "id": "m45.067",
   "box": "photo_story",
   "jp": "人口が少ないことでも[n]有名な[y]Ｋ村出身の男。[y][n]彼は知っていた…[y][n]つり橋が唯一の[y][n]出入り口であることを。[p]彼は、[y]実家の両親へ[n]挨拶に行く名目で[y][n]婚約者を[y]連れ出した。[y][n]そして、[y]逃げ場のない[n]橋の上から[y][n]彼女を突き落とす。[x00]",
-  "en": "Known for its tiny population,[y] K Village is where this man was born.[y] He knew…[y] that the rope bridge was the only[y] way in or out.[p]He told her[y] they were going to pay his parents a visit,[y] and so he lured his fiancee[y] out there.[y] And then,[y] on the bridge, where she had nowhere to run,[y] he pushed her off.",
+  "en": "Known for its tiny population,[y][n]K Village is where this man was born.[y] He knew…[y] that the rope bridge was the only[y] way in or out.[p]He told her[y] they were going to pay his parents a visit,[y] and so he lured his fiancee[y] out there.[y] And then,[y] on the bridge, where she had nowhere to run,[y] he pushed her off.",
   "slots": [
    "m45.067"
   ]

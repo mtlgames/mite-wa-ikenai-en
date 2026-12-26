@@ -66,6 +66,17 @@ CASES = {
 }
 
 
+def story(data, step):
+    """The story reached `step` (0x2024d3c: the step is the run of set bits from 8, capped by the photos solved;
+    bit 0x267+n marks step n entered)."""
+    out = edit(data, solved=range(100), tutorial_seen=True, intro_seen=True)
+    for n in range(step - 1):
+        set_bit(out, 8 + n)
+        set_bit(out, 0x267 + n)
+    out[CHECKSUM] = checksum(out)
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('base')
@@ -75,8 +86,11 @@ def main():
     ap.add_argument('--solved', help='A-B, photos to mark solved')
     ap.add_argument('--tutorial-seen', action='store_true')
     ap.add_argument('--intro-seen', action='store_true')
+    ap.add_argument('--story', type=int, metavar='STEP', help='story at the start of this step (1-101)')
     args = ap.parse_args()
     data, footer = load(args.base)
+    if args.story:
+        data = story(data, args.story)
     if args.cases:
         Path(args.out).mkdir(parents=True, exist_ok=True)
         for name, fields in CASES.items():

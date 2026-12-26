@@ -1634,7 +1634,7 @@
   "id": "ev0071.03",
   "box": "story",
   "jp": "[clr][n]僕「・・・[spd=03][w=1e]もしもし？」[spd1][p]？「[spd=05]・・・・・」[spd1][p]僕「・・・[w=1e]もしもーし？」[p]？「[spd=05]・・・今日の・・・深夜・・・２[n]　　時・・お前・は・・・死・・・[spd1]」[p][n]　　　　　　　プツッ[w=1e][clr][n][w=3c][spd=05]・・・[spd1]何だ？[p]いたずらか・・・？[p]こんなことするのは、ユカリしか居な[n]いだろう・・・[wc][x00]",
-  "en": "[clr]Me: “…[spd=03][w=1e]Hello?”[spd1][p]???: “[spd=05]……”[spd1][p]Me: “…[w=1e]Hellooo?”[p]???: “[spd=05]…Tonight… at… 2 a.m.… you… will… d…[spd1]”[p][n][c]Click.[w=1e][clr][w=3c][spd=05]…[spd1]What was that?[p]A prank…?[p]Only Yukari would pull something like this…[wc]",
+  "en": "[clr]Me: “…[spd=03][w=1e]Hello?”[spd1][p]???: “[spd=05]……”[spd1][p]Me: “…[w=1e]Hellooo?”[p]???: “[spd=05]…Tonight… at…[n]2 a.m.… you… will… d…[spd1]”[p][n][c]Click.[w=1e][clr][w=3c][spd=05]…[spd1]What was that?[p]A prank…?[p]Only Yukari would pull something like this…[wc]",
   "slots": [
    "ev0071.03"
   ]

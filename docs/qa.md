@@ -31,6 +31,11 @@ Two checks beside the round:
   paper (`saveinit`, `quit_confirm`, `photo_giveup`, `photo_askanswer`), `0,0,256,192 --bg 0,0,0` for the notes on the
   top screen (`saveinit`, `saveinit_again`, `saveinit_run`).
 
+## Agent playtest (phase 9)
+
+A story chapter: `tools/debug/save.py .. --story N` plus `tools/lua/story.lua` (holds step N); a photo range:
+`--photo N`. Saves survive rebuilds. Brief: `docs/playtester-brief.md`; findings and rulings: `docs/bugs.md`.
+
 ## How coverage works
 
 `tools/debug/read.lua` watches the three text contexts (`docs/re/engine.md`) in RAM, logs each string set there, shoots
