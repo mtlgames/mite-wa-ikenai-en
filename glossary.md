@@ -210,7 +210,7 @@ the reader sees at once what it is, and that it is masked. Where only a letter i
 - ××県××市 = "XX City, XX Prefecture"; ××くん = "XX-kun"; 午前×時頃 = "around X a.m." (step 7). × is not in the fonts.
 - 鬼○米英 (photo 58) = "the Anglo-American d*vils". Letters for people: Ｓ子 = S-ko, Ｋ君 = K-kun, Ａ君 = A-kun, Ｍちゃん = M-chan, Ｋさん = K-san, ＡとＨ = A and H.
 - Letters only: Ａ港 = Port A, Ｎ小学校 = N Elementary School, Ｋ村 = K Village, Ｓ区 = S Ward, Ｍ線 = the M Line, Ｍ沢ダム = M Dam.
-- Tokyo names that are not masked keep their usual English: Hamamatsucho, Shibaura Park, Shinjuku, Ginza Line, Gaienmae, Musashi-Sakai, Keio Line, Inokashira-dori, Sangenjaya, Setagaya, Shibuya, Otemachi, Edo Castle; Hideyoshi Toyotomi, the Hojo clan, Lord Kira.
+- Tokyo names that are not masked keep their usual English: Hamamatsucho, Shiba Park, Shinjuku, Ginza Line, Gaienmae, Musashi-Sakai, Keio Line, Inokashira-dori, Sangenjaya, Setagaya, Shibuya, Otemachi, Edo Castle; Hideyoshi Toyotomi, the Hojo clan, Lord Kira.
 
 ### Names that occur once
 - ででおさん = Dedeo-san, ガバス = Gabasu (Famitsu's joke money), ピンキーストリート = Pinky Street, a Pinky, 邪神ヘバーン = the evil god Hebarn, シータ溝の口店 = the Theta shop in Mizonokuchi, ハナ = Hana, 香織 = Kaori.
@@ -229,3 +229,15 @@ the reader sees at once what it is, and that it is masked. Where only a letter i
 - 1階 1st Floor, 2階 2nd Floor, 行きたい場所はどこですか？ Where do you want to go?
 
 ## Decisions from earlier batches
+Reported by the translators, used the same way since:
+- Story: 入り口 (under the bed) = hatch; 招き猫 = lucky cat; 闇医者 = underground doctor; 死の予言 = death prophecy;
+  はんてん = padded hanten jacket; 遺産相続 = inheritance; 下駄箱 = shoe cupboard; 時代劇 = period drama;
+  灯篭の様な = like a paper lantern; カビ臭い = smells moldy; いわくがある = have some kind of history;
+  人形には力が宿る = Dolls have power in them; 気が付くと自室に居た = The next thing I knew, I was in my own room.
+- Book titles, step 51: “Introduction to the Occult”, “Urban Legends”, “Ghost Photo Special”, “Cursed Doll Special”,
+  “Directory of Exorcism Tools”; step 1: “Nana Natsume Photo Book”.
+- Places: 外苑東通り = Gaien Higashi-dori; 人見街道 = Hitomi Kaido; 世田谷通り口 = Setagaya-dori exit; 両国 = Ryogoku;
+  東京体育館 = Tokyo Metropolitan Gymnasium; 国立競技場 = National Stadium.
+- Photos: 試遊台 = demo machine; 幽霊屋敷 = House of Ghosts; ご神体 = sacred object; 交通公園 = traffic park; 祟り = divine
+  wrath; 鬼王 = Demon King; 戦国時代 = Warring States period; 落武者 = defeated samurai; 遊女 = courtesan; 大名 = feudal lord;
+  キャバクラ = hostess club; 字一色 = All Honors, 大四喜 = Big Four Winds, ダブル役満 = double yakuman, ロン = ron.

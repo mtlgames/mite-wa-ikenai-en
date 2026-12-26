@@ -37,8 +37,8 @@ Known issues: <none known / see [Issues](../../issues)>.
 
 ## Build your own patched ROM
 
-Needs Python 3.12+ with `pip install ndspy pillow keystone-engine capstone pytest`, and your own dump of the Japanese
-game.
+Needs Python 3.12+ with `pip install ndspy numpy pillow keystone-engine capstone pytest`, and your own dump of the
+Japanese game. (`tools/gfx.py`, which redraws `gfx/*.png`, also needs `opencv-python`.)
 
 ```sh
 git clone https://github.com/minhnhattonthat/<repo>

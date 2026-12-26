@@ -135,7 +135,7 @@ def overlay_screen(screen, data):
 
 @cache
 def redrawn():
-    """{archive: {entry: data}} of every picture in gfx/ (and the screens around it), for the build."""
+    """{archive: {entry: data}} of every picture in gfx/ and the screens around them, for the build."""
     out = {}
     for path in sorted((ROOT / 'gfx').glob('*.png')):
         name, n = path.stem.rsplit('_', 1)

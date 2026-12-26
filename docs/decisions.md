@@ -27,3 +27,4 @@ asked: the owner may overrule them.
 | D16 | 2026-12-26 | Submitters and masked places | unmask, keep the letters | Masked as in the original: "A.T., O Prefecture", "T*kyo Tower" |
 | D17 | 2026-12-26 | Drawn text | keep the brush style, plain font | Brush lettering (Kaushan Script) in the original's ink, glow and place; small labels in a pixel font. The title logo stays Japanese (survey, phase 1) |
 | D18 | 2026-12-26 | Review agent | the skill's default, the harness's | `antigravity:gemini-4-neon-high`, set by the harness prompt |
+| D19 | 2026-12-26 | Staff roll names | leave Japanese, romanize | Romanized, as D3 asks for English credits. Characters were read by matching the game's brush font; readings are the usual ones, so a person's own spelling may differ (least sure: Ryuta Taniya, Haibin Gong, the narrator Ryoei, Eisai Hirata, Taekuzu Misu) |

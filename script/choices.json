@@ -3,7 +3,7 @@
   "id": "ch0058.00",
   "box": "choice",
   "jp": "入る",
-  "en": "",
+  "en": "Take a bath",
   "slots": [
    "ch0058.00",
    "ch0368.00",
@@ -14,7 +14,7 @@
   "id": "ch0058.02",
   "box": "choice",
   "jp": "入らない",
-  "en": "",
+  "en": "Don't take a bath",
   "slots": [
    "ch0058.02"
   ]
@@ -23,7 +23,7 @@
   "id": "ch0070.00",
   "box": "choice",
   "jp": "電話に出る",
-  "en": "",
+  "en": "Answer the phone",
   "slots": [
    "ch0070.00"
   ]
@@ -32,7 +32,7 @@
   "id": "ch0070.03",
   "box": "choice",
   "jp": "無視する",
-  "en": "",
+  "en": "Ignore it",
   "slots": [
    "ch0070.03"
   ]
@@ -41,7 +41,7 @@
   "id": "ch0198.00",
   "box": "choice",
   "jp": "窓の外を見る",
-  "en": "",
+  "en": "Look out the window",
   "slots": [
    "ch0198.00"
   ]
@@ -50,7 +50,7 @@
   "id": "ch0198.04",
   "box": "choice",
   "jp": "・・み・・る",
-  "en": "",
+  "en": "…L…ook…",
   "slots": [
    "ch0198.04"
   ]
@@ -59,7 +59,7 @@
   "id": "ch0218.00",
   "box": "choice",
   "jp": "からかう",
-  "en": "",
+  "en": "Tease her",
   "slots": [
    "ch0218.00"
   ]
@@ -68,7 +68,7 @@
   "id": "ch0218.03",
   "box": "choice",
   "jp": "話を信じる",
-  "en": "",
+  "en": "Believe her",
   "slots": [
    "ch0218.03"
   ]
@@ -77,7 +77,7 @@
   "id": "ch0228.00",
   "box": "choice",
   "jp": "受け取る",
-  "en": "",
+  "en": "Take it",
   "slots": [
    "ch0228.00"
   ]
@@ -86,7 +86,7 @@
   "id": "ch0228.03",
   "box": "choice",
   "jp": "受け取らない",
-  "en": "",
+  "en": "Don't take it",
   "slots": [
    "ch0228.03"
   ]
@@ -95,7 +95,7 @@
   "id": "ch0248.00",
   "box": "choice",
   "jp": "起こす",
-  "en": "",
+  "en": "Wake her up",
   "slots": [
    "ch0248.00"
   ]
@@ -104,7 +104,7 @@
   "id": "ch0248.02",
   "box": "choice",
   "jp": "そっとしておく",
-  "en": "",
+  "en": "Let her sleep",
   "slots": [
    "ch0248.02"
   ]
@@ -113,7 +113,7 @@
   "id": "ch0272.00",
   "box": "choice",
   "jp": "ケータイの履歴を確認",
-  "en": "",
+  "en": "Check the call history on her phone",
   "slots": [
    "ch0272.00"
   ]
@@ -122,7 +122,7 @@
   "id": "ch0272.06",
   "box": "choice",
   "jp": "死の予言",
-  "en": "",
+  "en": "The death prophecy",
   "slots": [
    "ch0272.06"
   ]
@@ -131,7 +131,7 @@
   "id": "ch0308.00",
   "box": "choice",
   "jp": "いつも通りに",
-  "en": "",
+  "en": "Act the same as always",
   "slots": [
    "ch0308.00"
   ]
@@ -140,7 +140,7 @@
   "id": "ch0308.04",
   "box": "choice",
   "jp": "慎重に",
-  "en": "",
+  "en": "Be careful",
   "slots": [
    "ch0308.04"
   ]
@@ -149,7 +149,7 @@
   "id": "ch0328.00",
   "box": "choice",
   "jp": "めくる",
-  "en": "",
+  "en": "Peel it back",
   "slots": [
    "ch0328.00"
   ]
@@ -158,7 +158,7 @@
   "id": "ch0328.02",
   "box": "choice",
   "jp": "めくらない",
-  "en": "",
+  "en": "Leave it",
   "slots": [
    "ch0328.02"
   ]
@@ -167,7 +167,7 @@
   "id": "ch0348.00",
   "box": "choice",
   "jp": "呼んでみる",
-  "en": "",
+  "en": "Call her name",
   "slots": [
    "ch0348.00"
   ]
@@ -176,7 +176,7 @@
   "id": "ch0348.03",
   "box": "choice",
   "jp": "聞いてみる",
-  "en": "",
+  "en": "Ask her",
   "slots": [
    "ch0348.03"
   ]
@@ -185,7 +185,7 @@
   "id": "ch0368.02",
   "box": "choice",
   "jp": "止めておく",
-  "en": "",
+  "en": "Better not",
   "slots": [
    "ch0368.02",
    "ch0368.07",
@@ -198,7 +198,7 @@
   "id": "ch0388.00",
   "box": "choice",
   "jp": "抱き上げる",
-  "en": "",
+  "en": "Pick it up",
   "slots": [
    "ch0388.00",
    "ch0388.06",
@@ -209,7 +209,7 @@
   "id": "ch0392.00",
   "box": "choice",
   "jp": "攻勢に出る",
-  "en": "",
+  "en": "Go on the attack",
   "slots": [
    "ch0392.00"
   ]
@@ -218,7 +218,7 @@
   "id": "ch0392.03",
   "box": "choice",
   "jp": "様子を見る",
-  "en": "",
+  "en": "Wait and see",
   "slots": [
    "ch0392.03"
   ]
@@ -227,7 +227,7 @@
   "id": "ch0570.00",
   "box": "choice",
   "jp": "エスポワール加藤",
-  "en": "",
+  "en": "Espoir Kato",
   "slots": [
    "ch0570.00"
   ]
@@ -236,7 +236,7 @@
   "id": "ch0570.05",
   "box": "choice",
   "jp": "バカタール加藤",
-  "en": "",
+  "en": "Bakatar Kato",
   "slots": [
    "ch0570.05"
   ]
@@ -245,7 +245,7 @@
   "id": "ch0570.09",
   "box": "choice",
   "jp": "バターガール加藤",
-  "en": "",
+  "en": "Butter Girl Kato",
   "slots": [
    "ch0570.09"
   ]
@@ -254,7 +254,7 @@
   "id": "ch0712.00",
   "box": "choice",
   "jp": "みんなの様子について聞く",
-  "en": "",
+  "en": "Ask how everyone's been acting",
   "slots": [
    "ch0712.00"
   ]
@@ -263,7 +263,7 @@
   "id": "ch0712.07",
   "box": "choice",
   "jp": "晩ご飯について聞く",
-  "en": "",
+  "en": "Ask about dinner",
   "slots": [
    "ch0712.07"
   ]
@@ -272,7 +272,7 @@
   "id": "ch0712.12",
   "box": "choice",
   "jp": "さらに尋ねる",
-  "en": "",
+  "en": "Keep asking",
   "slots": [
    "ch0712.12"
   ]
@@ -281,7 +281,7 @@
   "id": "ch0712.16",
   "box": "choice",
   "jp": "もうやめておく",
-  "en": "",
+  "en": "Leave it at that",
   "slots": [
    "ch0712.16"
   ]
@@ -290,7 +290,7 @@
   "id": "ch0732.00",
   "box": "choice",
   "jp": "どかす",
-  "en": "",
+  "en": "Move it",
   "slots": [
    "ch0732.00"
   ]
@@ -299,7 +299,7 @@
   "id": "ch0732.02",
   "box": "choice",
   "jp": "何もしない",
-  "en": "",
+  "en": "Do nothing",
   "slots": [
    "ch0732.02"
   ]
@@ -308,7 +308,7 @@
   "id": "ch0740.00",
   "box": "choice",
   "jp": "父さんが心配で",
-  "en": "",
+  "en": "I was worried about you, Dad",
   "slots": [
    "ch0740.00"
   ]
@@ -317,7 +317,7 @@
   "id": "ch0740.04",
   "box": "choice",
   "jp": "ごめんなさい",
-  "en": "",
+  "en": "I'm sorry",
   "slots": [
    "ch0740.04"
   ]
@@ -326,7 +326,7 @@
   "id": "ch0772.00",
   "box": "choice",
   "jp": "日記について話す",
-  "en": "",
+  "en": "Talk about the diary",
   "slots": [
    "ch0772.00",
    "ch0772.09"
@@ -336,7 +336,7 @@
   "id": "ch0772.05",
   "box": "choice",
   "jp": "何も聞かない",
-  "en": "",
+  "en": "Don't ask anything",
   "slots": [
    "ch0772.05",
    "ch0772.14",
@@ -348,7 +348,7 @@
   "id": "ch0814.00",
   "box": "choice",
   "jp": "朝食を食べる",
-  "en": "",
+  "en": "Eat breakfast",
   "slots": [
    "ch0814.00"
   ]
@@ -357,7 +357,7 @@
   "id": "ch0814.04",
   "box": "choice",
   "jp": "食べない",
-  "en": "",
+  "en": "Don't eat",
   "slots": [
    "ch0814.04",
    "ch0954.02"
@@ -367,7 +367,7 @@
   "id": "ch0822.00",
   "box": "choice",
   "jp": "反対する",
-  "en": "",
+  "en": "Object",
   "slots": [
    "ch0822.00"
   ]
@@ -376,7 +376,7 @@
   "id": "ch0822.03",
   "box": "choice",
   "jp": "賛成する",
-  "en": "",
+  "en": "Agree",
   "slots": [
    "ch0822.03"
   ]
@@ -385,7 +385,7 @@
   "id": "ch0850.00",
   "box": "choice",
   "jp": "驚かない",
-  "en": "",
+  "en": "Not shocked",
   "slots": [
    "ch0850.00"
   ]
@@ -394,7 +394,7 @@
   "id": "ch0850.03",
   "box": "choice",
   "jp": "驚く",
-  "en": "",
+  "en": "Shocked",
   "slots": [
    "ch0850.03"
   ]
@@ -403,7 +403,7 @@
   "id": "ch0954.00",
   "box": "choice",
   "jp": "食べる",
-  "en": "",
+  "en": "Eat it",
   "slots": [
    "ch0954.00"
   ]
@@ -412,7 +412,7 @@
   "id": "ch0974.00",
   "box": "choice",
   "jp": "日記について聞いてみる",
-  "en": "",
+  "en": "Ask about the diary",
   "slots": [
    "ch0974.00",
    "ch0974.10"
@@ -422,7 +422,7 @@
   "id": "ch1018.00",
   "box": "choice",
   "jp": "順調",
-  "en": "",
+  "en": "Going well",
   "slots": [
    "ch1018.00"
   ]
@@ -431,7 +431,7 @@
   "id": "ch1018.02",
   "box": "choice",
   "jp": "まだまだ",
-  "en": "",
+  "en": "Not even close",
   "slots": [
    "ch1018.02"
   ]
@@ -440,7 +440,7 @@
   "id": "ch1180.00",
   "box": "choice",
   "jp": "信じている",
-  "en": "",
+  "en": "I believe in it",
   "slots": [
    "ch1180.00"
   ]
@@ -449,7 +449,7 @@
   "id": "ch1180.03",
   "box": "choice",
   "jp": "信じていない",
-  "en": "",
+  "en": "I don't believe in it",
   "slots": [
    "ch1180.03"
   ]
@@ -458,7 +458,7 @@
   "id": "ch1354.00",
   "box": "choice",
   "jp": "殺す",
-  "en": "",
+  "en": "Kill",
   "slots": [
    "ch1354.00"
   ]
@@ -467,7 +467,7 @@
   "id": "ch1354.02",
   "box": "choice",
   "jp": "殺される",
-  "en": "",
+  "en": "Be killed",
   "slots": [
    "ch1354.02"
   ]
@@ -476,7 +476,7 @@
   "id": "ch1394.00",
   "box": "choice",
   "jp": "謝る",
-  "en": "",
+  "en": "Apologize",
   "slots": [
    "ch1394.00"
   ]
@@ -485,7 +485,7 @@
   "id": "ch1394.02",
   "box": "choice",
   "jp": "知らない",
-  "en": "",
+  "en": "Say I don't know",
   "slots": [
    "ch1394.02"
   ]
@@ -494,7 +494,7 @@
   "id": "ch1492.00",
   "box": "choice",
   "jp": "桜の里の湯",
-  "en": "",
+  "en": "Cherry Village Spa",
   "slots": [
    "ch1492.00"
   ]
@@ -503,7 +503,7 @@
   "id": "ch1492.03",
   "box": "choice",
   "jp": "梅の里の湯",
-  "en": "",
+  "en": "Plum Village Spa",
   "slots": [
    "ch1492.03"
   ]
@@ -512,7 +512,7 @@
   "id": "ch1670.00",
   "box": "choice",
   "jp": "２人に話す",
-  "en": "",
+  "en": "Tell them",
   "slots": [
    "ch1670.00"
   ]
@@ -521,7 +521,7 @@
   "id": "ch1670.03",
   "box": "choice",
   "jp": "黙っておく",
-  "en": "",
+  "en": "Keep quiet",
   "slots": [
    "ch1670.03"
   ]
@@ -530,7 +530,7 @@
   "id": "ch1714.00",
   "box": "choice",
   "jp": "「父さん、逃げて！」",
-  "en": "",
+  "en": "“Dad, run!”",
   "slots": [
    "ch1714.00"
   ]
@@ -539,7 +539,7 @@
   "id": "ch1714.06",
   "box": "choice",
   "jp": "黙って父さんを外に、説明は後で！",
-  "en": "",
+  "en": "Just get Dad outside, explain later!",
   "slots": [
    "ch1714.06"
   ]
@@ -548,7 +548,7 @@
   "id": "ch1718.00",
   "box": "choice",
   "jp": "血について聞く",
-  "en": "",
+  "en": "Ask about the blood",
   "slots": [
    "ch1718.00"
   ]
@@ -557,7 +557,7 @@
   "id": "ch1718.04",
   "box": "choice",
   "jp": "怖いから声をかけない",
-  "en": "",
+  "en": "Too scary, don't say anything",
   "slots": [
    "ch1718.04"
   ]
@@ -566,7 +566,7 @@
   "id": "ch1742.00",
   "box": "choice",
   "jp": "ドアスコープを覗く",
-  "en": "",
+  "en": "Look through the peephole",
   "slots": [
    "ch1742.00"
   ]
@@ -575,7 +575,7 @@
   "id": "ch1742.05",
   "box": "choice",
   "jp": "玄関の調査をする",
-  "en": "",
+  "en": "Search the entrance",
   "slots": [
    "ch1742.05"
   ]
@@ -584,7 +584,7 @@
   "id": "ch1794.00",
   "box": "choice",
   "jp": "自室に逃げる",
-  "en": "",
+  "en": "Run to my room",
   "slots": [
    "ch1794.00"
   ]
@@ -593,7 +593,7 @@
   "id": "ch1794.04",
   "box": "choice",
   "jp": "寝室に逃げる",
-  "en": "",
+  "en": "Run to the bedroom",
   "slots": [
    "ch1794.04"
   ]
@@ -602,7 +602,7 @@
   "id": "ch1794.08",
   "box": "choice",
   "jp": "台所に逃げる",
-  "en": "",
+  "en": "Run to the kitchen",
   "slots": [
    "ch1794.08"
   ]
@@ -611,7 +611,7 @@
   "id": "ch1972.00",
   "box": "choice",
   "jp": "そっと立ち去る",
-  "en": "",
+  "en": "Slip away quietly",
   "slots": [
    "ch1972.00"
   ]
@@ -620,7 +620,7 @@
   "id": "ch1972.04",
   "box": "choice",
   "jp": "父さんが居なくなるまで待つ",
-  "en": "",
+  "en": "Wait until Dad is gone",
   "slots": [
    "ch1972.04"
   ]

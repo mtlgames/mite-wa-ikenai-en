@@ -16,6 +16,7 @@ import gfxsheet
 import insert
 import layout
 import ndsrom
+import staffroll
 import textfmt
 from check_rom import check as check_rom
 from extract import ARM9_BASE
@@ -56,7 +57,7 @@ def english(entries=None):
     entries = insert.script() if entries is None else entries
     rom = ndspy.rom.NintendoDSRom(ORIGINAL.read_bytes())
     changes, _ = insert.insert(rom, 'en', entries)
-    for archive, pictures in gfxsheet.redrawn().items():
+    for archive, pictures in [*gfxsheet.redrawn().items(), ('mainlist', staffroll.write(staffroll.english()))]:
         if clash := set(pictures) & set(changes.setdefault(archive, {})):
             raise ValueError(f'{archive} {sorted(clash)}: both text and graphics')
         changes[archive].update(pictures)

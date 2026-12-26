@@ -45,6 +45,7 @@ text with tiles that are blank only in the Japanese: `gfxsheet.overlay_screen` p
 | evt_imglist 558, 559 | 本当に? はい/いいえ | 559 is 558's top 256x192 cut into twelve 64x64 sprites |
 | evt_imglist 571, 573 | floor plan: room names, 間取り図, 行きたい場所はどこですか? | |
 | evt_imglist 577 | 終了 | the floor plan's exit splat; missed by the first survey |
+| mainlist 144-148 | the staff roll: job titles, names, submitters | 234 small bitmaps without a file header, so the dump never showed them; drawn by `tools/staffroll.py` at build time (format in its docstring), `tests/test_staffroll.py` |
 | NDS banner | game title | ROM icon banner, not a packfile: phase 7, in `tools/build.py` |
 
 Not redrawn: evt_imglist 533 (an earlier 本当に? dialog) and 563 (an earlier floor plan, with 洋室 and LDK) are drafts. No code
@@ -58,6 +59,10 @@ or event refers to them (the table at 0x2046554 lists 557-561; the plan code loa
   phase 6 whether it needs a subtitle).
 - evt_imglist 7 already reads FIN. The 仮 ("placeholder") stamps on some rooms look unused.
 - samplesList and testlist art is SDK sample or test data.
+
+Headerless entries looked at and free of text: mainlist 186 and on (6160 bytes: 1 bpp ghost masks of the photos), evt_imglist
+518-531 (24576 bytes: touch areas of the rooms and the floor plan). evt_imglist 19, the blood on Yukari's wall, is broken
+strokes that spell nothing: kept.
 
 ## Not yet checked
 

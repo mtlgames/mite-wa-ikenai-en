@@ -20,3 +20,5 @@ One line each: the skill reference file it belongs in, then the fact.
 - pipeline.md §Marker: an engine may skip a fixed number of bytes after a clear or wait code (here two after `[clr]`, `[wc]`, `[wc2]`): English that starts right after it loses its first letters. Look at what always follows the code in the Japanese.
 - pipeline.md §Identity: an archive reader that unpacks every entry made each build 11 s longer; unpack on first use.
 - translation.md §Batches: colour and speed codes inside a phrase break the glossary match; drop them before matching.
+- graphics.md §Survey: a dump that goes by file magic misses headerless pictures. Here the whole staff roll was raw 8 bpp bitmaps with separate size and position tables. List every entry without a known magic, by size, and play the credits in the original ROM.
+- translation.md §Review: apply the batch reviews' Minor findings before the story pass: any later change voids a chapter's verdict.
