@@ -29,3 +29,4 @@ D6, not asked: the owner may overrule them.
 | D18 | 2026-12-26 | Review agent | the skill's default, the harness's | Same as D8: `antigravity:gemini-4-neon-high`, repeated in the harness prompt |
 | D19 | 2026-12-26 | Staff roll names | leave Japanese, romanize | Romanized, as D3 asks for English credits. Characters were read by matching the game's brush font; readings are the usual ones, so a person's own spelling may differ (least sure: Ryuta Taniya, Haibin Gong, the narrator Ryoei, Eisai Hirata, Taekuzu Misu) |
 | D20 | 2026-12-26 | Review agent from phase 8 on | the skill's default, the harness's | `codex` (its own default model): the harness prompt names it and says it wins over D8 and D18 |
+| D21 | 2026-12-27 | Publishing 1.0 | | The owner asked to publish 1.0, then clean up: repo made public, release `v1.0` created, `tools/clean.py --yes` run. For later versions D9 still holds: publish only when the owner asks |

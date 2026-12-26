@@ -2,7 +2,8 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release: done. Version 1.0 is built and verified in `release/` (xdelta patch and zip), not published.
+- **Phase:** 9. Release: done. Version 1.0 was published on 2026-12-27 as release `v1.0`
+  (https://github.com/mtlgames/mite-wa-ikenai-en/releases/tag/v1.0; the same zip is in `release/`).
 - **Done:** Phase 0 (setup). Phase 1 (recon): `docs/re/`. Phase 2 (debug tool): `tools/debug/`, `docs/debug.md`.
   Phase 3 (identity build): `tools/build.py`, `tests/test_identity.py`. Phase 4 (extract): `script/*.json`,
   `tools/extract.py`, `tools/insert.py`.
@@ -24,7 +25,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   by story length in frames, not by ear). One command: `tools/check_qa.py`.
   Phase 9 (release): `tools/release.py`, agent playtesters on every chapter (findings: `docs/bugs.md`), page
   screenshots, `README.md` and the zip's `docs/zip/README.md`.
-- **Next:** nothing but publishing, which is the owner's call. After any rebuild redo the round in `docs/qa.md` and
+- **Next:** player bug reports (GitHub issues). `tools/clean.py` was run after publishing, so run `tools/build.py` first,
+  and the skill's `fetch_emu.py xdelta3` before a release. After any rebuild redo the round in `docs/qa.md` and
   the story review of changed chapters (`tools/review.py story`): a text fix takes seconds, a change to code, fonts
   or pictures plays all 668 scenes again (13 minutes or more, as the emulator slots are shared with other projects).
 - **Open bugs:** none.
